@@ -29,8 +29,8 @@ window.KIOSK_CONFIG = {
     days: [0, 1, 2, 3, 4, 5, 6],
     open: "10:00",
     close: "19:00",
-    step: 30,
-    buffer: 10             // takarítás/átállás két vendég között (perc)
+    step: 15,              // időpontrács (perc)
+    buffer: 10             // átállás két vendég között (perc) – a meglévő foglalások előtt és után is
   },
 
   bookingDaysAhead: 14,    // hány napra előre lehet foglalni

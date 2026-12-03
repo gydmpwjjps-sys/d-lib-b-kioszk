@@ -277,7 +277,7 @@ ul.rules li::marker{color:var(--arany)}
 const DEF = {
   teamup:{apiKey:"",calendarKey:"",tz:"Europe/Budapest"},
   restaurant:{subcalendarId:0,capacity:36,maxParty:10,days:[3,4,5,6],firstSeating:"12:00",lastSeating:"21:00",step:30,duration:120,defaultParty:4,seating:["inside","terrace"]},
-  massage:{therapists:[],days:[0,1,2,3,4,5,6],open:"10:00",close:"19:00",step:30,buffer:10},
+  massage:{therapists:[],days:[0,1,2,3,4,5,6],open:"10:00",close:"19:00",step:15,buffer:10},
   bookingDaysAhead:14,minLeadMinutes:60,idleSeconds:90,defaultLang:"hu"
 };
 let LS = {}; try { LS = JSON.parse(localStorage.getItem("kioskConfig")||"{}"); } catch(e) {}
@@ -814,8 +814,9 @@ async function slotsFor(b){
   const M=C.massage, ids = M.therapists.length ? M.therapists.map(x=>x.id) : [0];
   const ev=await events(b.day,ids,"massage"), out=[];
   for(let m=hm(M.open); m+b.treat[1] <= hm(M.close); m+=M.step){
-    const s=at(b.day,m), e=at(b.day,m+b.treat[1]+M.buffer);
-    const free = ids.find(id=>!ev.some(x=>(x.subcalendar_ids||[]).includes(id) && overlaps(x,s,e)));
+    // átállási idő mindkét oldalon: a meglévő események előtt és után is legyen M.buffer perc szünet
+    const s=at(b.day,m), sb=at(b.day,m-M.buffer), e=at(b.day,m+b.treat[1]+M.buffer);
+    const free = ids.find(id=>!ev.some(x=>(x.subcalendar_ids||[]).includes(id) && overlaps(x,sb,e)));
     out.push({m, ok: leadOk(s) && free!==undefined, therapist: free});
   }
   return out;
