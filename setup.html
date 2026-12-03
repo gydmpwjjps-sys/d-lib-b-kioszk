@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kioszk beállítás</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Lato:wght@400;700&display=swap">
+<style>
+/*
+VOICE: belső, technikai beállítóoldal a recepciónak; egyszerű, nyugodt.
+IDEA: a Délibáb arculat egyetlen űrlapja.
+PICTURE: maga az űrlap.
+COLOUR and TYPE: termál homok, Burgundy Black, arany vonal; Playfair Display + Lato.
+LAYOUT: egy oszlop, nagy érintési célpontok.
+*/
+:root{--bb:#24191c;--homok:#efeae3;--krem:#f4f1ec;--arany:#c8a15a;--nap:#f0bf42}
+*{box-sizing:border-box}
+body{margin:0;background:var(--homok);color:var(--bb);font:18px/1.55 Lato,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+h1{font:500 38px/1.15 "Playfair Display",Georgia,serif;letter-spacing:.03em;margin:0 0 8px}
+p{margin:8px 0}
+fieldset{border:0;border-top:1px solid var(--arany);margin:30px 0 0;padding:18px 0 0}
+legend{font:700 14px/1 Lato;letter-spacing:.2em;text-transform:uppercase;color:#9a7a3e;padding-right:14px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+small{font-weight:400;color:#5f5853}
+input,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid rgba(36,25,28,.3);border-radius:0;background:#fff}
+textarea{min-height:110px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+button{font:700 15px/1 Lato;letter-spacing:.1em;text-transform:uppercase;min-height:54px;padding:0 24px;border:1px solid var(--nap);background:transparent;color:var(--bb);cursor:pointer}
+button.main{background:var(--nap)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--bb);outline-offset:2px}
+#msg{margin-top:20px;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <h1>Kioszk beállítás</h1>
+  <p>A TeamUp adatok csak ezen a készüléken, a böngésző tárolójában maradnak, nem kerülnek fel a szerverre. Elég egyszer kitölteni a tableten.</p>
+
+  <form id="f">
+    <fieldset><legend>TeamUp</legend>
+      <label for="apiKey">API kulcs</label><input id="apiKey" autocomplete="off">
+      <label for="calendarKey">Naptár-kulcs <small>(a kioszk saját megosztási linkje)</small></label><input id="calendarKey" autocomplete="off">
+    </fieldset>
+    <fieldset><legend>Mirage asztalfoglalás</legend>
+      <label for="rest">Alnaptár azonosító</label><input id="rest" inputmode="numeric">
+      <label for="cap">Férőhely</label><input id="cap" inputmode="numeric" placeholder="36">
+      <label for="seat">Terasz is foglalható <small>(igen / nem)</small></label><input id="seat" placeholder="igen">
+    </fieldset>
+    <fieldset><legend>Masszázs</legend>
+      <label for="th">Masszőrök <small>(soronként: alnaptár azonosító, név)</small></label>
+      <textarea id="th" placeholder="1234567, Anna&#10;1234568, Péter"></textarea>
+      <label for="open">Nyitás – zárás</label><input id="open" placeholder="10:00-19:00">
+    </fieldset>
+    <div class="row">
+      <button class="main" type="submit">Mentés</button>
+      <button type="button" id="del">Beállítások törlése (demó mód)</button>
+      <button type="button" id="go">Vissza a kioszkhoz</button>
+    </div>
+    <p id="msg" role="status"></p>
+  </form>
+</main>
+<script>
+{
+const $ = id => document.getElementById(id);
+let c = {}; try { c = JSON.parse(localStorage.getItem("kioskConfig")||"{}"); } catch(e) {}
+const tu=c.teamup||{}, r=c.restaurant||{}, m=c.massage||{};
+$("apiKey").value=tu.apiKey||""; $("calendarKey").value=tu.calendarKey||"";
+$("rest").value=r.subcalendarId||""; $("cap").value=r.capacity||""; $("seat").value=r.seating?(r.seating.length>1?"igen":"nem"):"";
+$("th").value=(m.therapists||[]).map(x=>x.id+", "+x.name).join("\n");
+$("open").value=m.open?m.open+"-"+m.close:"";
+
+$("f").addEventListener("submit", e=>{
+  e.preventDefault();
+  const out={teamup:{apiKey:$("apiKey").value.trim(),calendarKey:$("calendarKey").value.trim()},restaurant:{},massage:{}};
+  if ($("rest").value.trim()) out.restaurant.subcalendarId=+$("rest").value.trim();
+  if ($("cap").value.trim()) out.restaurant.capacity=+$("cap").value.trim();
+  if ($("seat").value.trim()) out.restaurant.seating=/^n/i.test($("seat").value.trim())?["inside"]:["inside","terrace"];
+  const th=$("th").value.split("\n").map(l=>l.split(",")).filter(a=>a[0].trim()).map(a=>({id:+a[0].trim(),name:(a[1]||"").trim()}));
+  if (th.length) out.massage.therapists=th;
+  const oc=$("open").value.match(/(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})/); if (oc){ out.massage.open=oc[1]; out.massage.close=oc[2]; }
+  try { localStorage.setItem("kioskConfig", JSON.stringify(out)); $("msg").textContent="Elmentve. A kioszk a következő betöltéskor már élesben foglal."; }
+  catch(err){ $("msg").textContent="A mentés nem sikerült: ez a böngésző nem enged tárolást."; }
+});
+$("del").addEventListener("click", ()=>{ try{localStorage.removeItem("kioskConfig");}catch(e){} $("msg").textContent="Törölve. A kioszk demó módban fut."; });
+$("go").addEventListener("click", ()=>{ location.href="index.html"; });
+}
+</script>
+</body>
+</html>

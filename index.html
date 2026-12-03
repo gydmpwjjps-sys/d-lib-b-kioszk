@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Hotel Délibáb kioszk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Lato:wght@300;400;700;900&display=swap">
+<style>
+/*
+VOICE: Hotel Délibáb 2026 arculat – elegáns, meleg, természetes, időtlen; magázó, nyugodt mondatok.
+IDEA: a recepciós pult melletti „concierge-tábla”: termál homok alap, Burgundy Black panel, arany hajszálvonalak.
+PICTURE: a szálloda és a két saját helyszín fotói, szögletes keretben; arany egyvonalas piktogramok.
+COLOUR and TYPE: termal-homok / krem / burgundy-black, tompított arany kiemelés, nap sárga csak foglalásra; Playfair Display + Lato.
+LAYOUT: rögzített 1920×1080 színpad; bal oldalt sötét üdvözlő panel, jobbra 6 szolgáltatás-csempe és alattuk a saját helyszínek sávja.
+*/
+:root{--bb:#24191c;--homok:#efeae3;--krem:#f4f1ec;--grey:#8e8680;--arany:#c8a15a;--nap:#f0bf42;--szoveg2:#5f5853;
+--fc:"Playfair Display",Georgia,"Times New Roman",serif;--fs:Lato,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#120c0e;overflow:hidden}
+body{font:24px/1.55 var(--fs);color:var(--bb);user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:var(--homok);overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;border-radius:0}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--bb);outline-offset:2px}
+h1,h2,h3{margin:0;text-wrap:balance}
+.view{position:absolute;inset:0;display:none}
+.view.on{display:block;animation:in .4s ease-out}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.view.on,#book.on,.tile img,.own img{animation:none!important}}
+.ic{display:block;width:64px;height:64px;flex:none}
+.ic *{fill:none;stroke:var(--arany);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.felirat{font:700 17px/1.3 var(--fs);letter-spacing:.2em;text-transform:uppercase;color:var(--arany);display:flex;align-items:center;gap:22px}
+.felirat::after{content:"";flex:1;height:1px;background:var(--arany);opacity:.7}
+
+/* home */
+#home.on{display:grid;grid-template-columns:560px 1fr}
+.side{background:var(--bb);color:var(--krem);padding:52px 52px 46px;display:flex;flex-direction:column}
+.logo{width:230px;height:230px;align-self:center}
+.welcome{font:500 44px/1.15 var(--fc);letter-spacing:.04em;margin-top:40px;text-align:center}
+.tag{font-weight:300;font-size:22px;line-height:1.55;margin:18px 0 0;text-align:center;opacity:.85}
+.clock{margin-top:auto;text-align:center;font:300 104px/1 var(--fs);letter-spacing:.02em;padding-top:26px;border-top:1px solid rgba(200,161,90,.6)}
+.date{text-align:center;color:var(--arany);font-size:22px;letter-spacing:.06em;margin:12px 0 30px}
+.langs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.lb{height:62px;border:1px solid var(--arany);color:var(--krem);font-size:16px;font-weight:700;letter-spacing:0;padding:0 2px}
+.lb.cur{background:var(--krem);border-color:var(--krem);color:var(--bb)}
+.main{padding:42px 48px 40px 44px;display:grid;grid-template-rows:auto 600px auto 1fr;row-gap:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:20px}
+.tile{position:relative;display:grid;grid-template-rows:150px 1fr;text-align:left;background:var(--krem);overflow:hidden}
+.tile .ph{position:relative;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;animation:drift 26s ease-in-out infinite alternate}
+.tile:nth-child(2n) img{animation-delay:-11s}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.1)}}
+.tile .tx{display:grid;grid-template-columns:64px 1fr;gap:6px 20px;align-items:center;padding:18px 24px 20px}
+.tile h2{font:500 30px/1.15 var(--fc);letter-spacing:.04em}
+.tile p{grid-column:1/-1;margin:0;font-size:19px;line-height:1.4;color:var(--szoveg2)}
+.tile:active,.own:active{transform:scale(.985)}
+.badge{position:absolute;top:0;left:0;background:var(--nap);color:var(--bb);font:700 15px/1 var(--fs);letter-spacing:.15em;text-transform:uppercase;padding:11px 16px}
+.ownrow{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
+.own{position:relative;overflow:hidden;text-align:left;color:var(--krem);background:var(--bb)}
+.own img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92;animation:drift 30s ease-in-out infinite alternate}
+.own::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,25,28,.92) 0%,rgba(36,25,28,.6) 48%,rgba(36,25,28,.05) 100%)}
+.own .tx{position:absolute;z-index:1;left:36px;top:30px;bottom:28px;width:58%;display:flex;flex-direction:column}
+.own .k{font:700 14px/1 var(--fs);letter-spacing:.22em;text-transform:uppercase;color:var(--arany)}
+.own h2{font:500 46px/1.1 var(--fc);letter-spacing:.04em;margin-top:12px}
+.own p{margin:10px 0 0;font-size:20px;line-height:1.45;opacity:.92}
+.own .go{margin-top:auto;align-self:flex-start;border:1px solid var(--arany);color:var(--arany);font:700 16px/1 var(--fs);letter-spacing:.12em;text-transform:uppercase;padding:14px 20px}
+
+/* detail pages */
+.bar{position:absolute;left:0;right:0;top:0;height:112px;display:flex;align-items:center;gap:30px;padding:0 44px;background:var(--krem);border-bottom:1px solid var(--arany);z-index:3}
+.bar h1{font:500 44px/1.1 var(--fc);letter-spacing:.04em;flex:1}
+.btn{height:72px;padding:0 30px;display:inline-flex;align-items:center;justify-content:center;gap:14px;font:700 20px/1 var(--fs);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--nap);color:var(--bb);background:transparent}
+.btn.gold{background:var(--nap);border-color:var(--nap);color:var(--bb)}
+.btn.dark{background:var(--bb);border-color:var(--bb);color:var(--krem)}
+.btn.big{height:92px;font-size:24px;padding:0 44px}
+.btn[disabled]{opacity:.35}
+.mini{display:flex;gap:6px}
+.mini button{width:62px;height:54px;border:1px solid var(--arany);font:700 17px/1 var(--fs);letter-spacing:.1em;text-transform:uppercase}
+.mini button.cur{background:var(--bb);border-color:var(--bb);color:var(--krem)}
+.page{position:absolute;inset:112px 0 0 0;display:grid;grid-template-columns:720px 1fr;grid-template-rows:minmax(0,1fr)}
+.photo{position:relative;overflow:hidden;background:var(--bb)}
+.photo>img{width:100%;height:100%;object-fit:cover}
+.photo .cta{position:absolute;left:44px;right:44px;bottom:44px}
+.content{overflow-y:auto;padding:48px 60px 70px;-webkit-overflow-scrolling:touch}
+.lead{font-weight:300;font-size:28px;line-height:1.5;margin:0 0 34px;max-width:48ch}
+h3{font:700 18px/1.3 var(--fs);letter-spacing:.2em;text-transform:uppercase;color:var(--arany);margin:40px 0 18px;display:flex;align-items:center;gap:20px}
+h3::after{content:"";flex:1;height:1px;background:var(--arany);opacity:.6}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--krem);padding:24px 28px}
+.card b{display:block;font:500 26px/1.25 var(--fc);letter-spacing:.03em}
+.card .meta{color:var(--szoveg2);font-size:19px;margin-top:6px;line-height:1.4}
+.card .big{font:700 30px/1.1 var(--fc);letter-spacing:.02em;margin-top:10px;white-space:nowrap}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:12px 34px;font-size:23px;margin:0}
+.hours dt{color:var(--szoveg2)}.hours dd{margin:0;font-weight:700}
+ul.rules{margin:0;padding-left:26px;font-size:21px;line-height:1.5}
+ul.rules li{margin:6px 0}
+ul.rules li::marker{color:var(--arany)}
+.note{color:var(--szoveg2);font-size:20px;line-height:1.5;margin-top:24px}
+.about{font-size:22px;line-height:1.6;margin:26px 0 0}
+.tr{display:flex;align-items:center;gap:22px;width:100%;text-align:left;padding:20px 26px;background:var(--krem);margin-bottom:10px}
+.tr .n{flex:1;font:500 25px/1.25 var(--fc);letter-spacing:.02em}
+.tr .n .d{display:block;font:400 18px/1.4 var(--fs);color:var(--szoveg2);margin-top:4px;letter-spacing:0;white-space:normal}
+.tr>.d{color:var(--szoveg2);font-size:21px;white-space:nowrap}
+.tr .p{font:700 26px/1 var(--fc);white-space:nowrap;min-width:150px;text-align:right}
+.tr .go{background:var(--nap);color:var(--bb);padding:14px 18px;font:700 16px/1 var(--fs);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.venue{display:grid;grid-template-columns:260px 1fr;gap:28px;background:var(--krem);margin-bottom:16px}
+.venue img{width:100%;height:100%;min-height:200px;object-fit:cover}
+.venue .vt{padding:22px 26px 22px 0}
+.venue b{font:500 28px/1.2 var(--fc);letter-spacing:.03em}
+.venue p{margin:6px 0 10px;font-size:20px;line-height:1.45;color:var(--szoveg2)}
+.venue .h{font-size:20px;font-weight:700}
+.venue.solo{grid-template-columns:1fr}.venue.solo .vt{padding:22px 28px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.strip img{width:100%;aspect-ratio:1;object-fit:cover}
+.wide{display:block;width:100%;height:500px;object-fit:cover;margin-top:24px}
+.feat{display:grid;grid-template-columns:64px 1fr;gap:4px 22px;padding:18px 0;border-bottom:1px solid rgba(200,161,90,.5);align-items:center}
+.feat b{font:500 26px/1.2 var(--fc);letter-spacing:.03em}
+.feat span{grid-column:2;font-size:20px;color:var(--szoveg2);line-height:1.4}
+.qr{display:grid;grid-template-columns:230px 1fr;gap:34px;align-items:center;background:var(--krem);padding:28px;margin-top:34px}
+.qr img{width:230px;height:230px}
+.qr b{display:block;font:500 30px/1.2 var(--fc);letter-spacing:.03em}
+.qr p{margin:8px 0 0;font-size:21px;line-height:1.45}
+.qr .u{font-weight:700;margin-top:14px;word-break:break-all}
+.photo.haslogo::before{content:"";position:absolute;inset:0 0 55% 0;background:linear-gradient(180deg,rgba(36,25,28,.8),rgba(36,25,28,0));z-index:1}
+.photo>img.plogo{z-index:2;position:absolute;left:44px;top:44px;width:230px;height:auto;filter:drop-shadow(0 2px 10px rgba(0,0,0,.5))}
+
+/* booking overlay */
+#book{position:absolute;inset:0;background:var(--homok);display:none;z-index:10;grid-template-columns:520px 1fr;grid-template-rows:minmax(0,1fr)}
+#book.on{display:grid;animation:in .3s ease-out}
+.rail{background:var(--bb);color:var(--krem);padding:52px 46px;display:flex;flex-direction:column}
+.rail h2{font:500 38px/1.15 var(--fc);letter-spacing:.04em}
+.steps{list-style:none;padding:0;margin:44px 0 0}
+.steps li{display:flex;align-items:center;gap:18px;font-size:23px;color:var(--grey);padding:12px 0}
+.steps li i{width:46px;height:46px;border-radius:50%;border:1px solid var(--grey);display:grid;place-items:center;font:700 19px/1 var(--fs);font-style:normal;flex:none}
+.steps li.cur{color:var(--krem);font-weight:700}.steps li.cur i{border-color:var(--arany);color:var(--arany)}
+.steps li.done{color:var(--krem)}.steps li.done i{background:var(--arany);border-color:var(--arany);color:var(--bb)}
+.steps li span small{display:block;color:var(--arany);font-size:19px;font-weight:400}
+.rail .foot{margin-top:auto;display:flex;flex-direction:column;gap:14px}
+.rail .btn{border-color:var(--arany);color:var(--krem)}
+.demo{border:1px solid var(--arany);color:var(--arany);padding:12px 16px;font-size:17px}
+.stepwrap{position:relative;min-height:0;padding:56px 64px 150px;overflow-y:auto}
+.q{font:500 50px/1.15 var(--fc);letter-spacing:.03em;margin-bottom:36px}
+.nav{position:absolute;left:520px;right:0;bottom:0;height:136px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;background:linear-gradient(0deg,var(--homok) 70%,rgba(239,234,227,0))}
+.choices{display:grid;gap:14px}
+.c5{grid-template-columns:repeat(5,1fr)}.c7{grid-template-columns:repeat(7,1fr)}.c6{grid-template-columns:repeat(6,1fr)}
+.ch{min-height:120px;background:var(--krem);border:1px solid rgba(36,25,28,.14);font:500 44px/1.1 var(--fc);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px}
+.ch small{font:400 19px/1.3 var(--fs);color:var(--szoveg2)}
+.ch .dn{font-size:44px}
+.ch.sel{background:var(--bb);border-color:var(--bb);color:var(--krem)}.ch.sel small{color:var(--arany)}
+.ch[disabled]{opacity:.3}
+.ch.slot{min-height:96px;font:700 30px/1 var(--fs);letter-spacing:.04em}
+.ch.slot.full{opacity:.28;text-decoration:line-through}
+.tr.sel{background:var(--bb);color:var(--krem)}.tr.sel .d,.tr.sel .n .d{color:var(--arany)}
+.msg{font-size:26px;color:var(--szoveg2);padding:30px 0}
+.msg.err{color:#9b2c2c}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:24px 32px;max-width:1150px}
+.form label{display:flex;flex-direction:column;gap:10px;font-size:21px;font-weight:700;letter-spacing:.03em}
+.form label.w{grid-column:1/-1}
+.form small{color:var(--szoveg2);font-weight:400}
+.form input,.form textarea{font:inherit;font-size:28px;height:82px;border:1px solid rgba(36,25,28,.3);border-radius:0;background:#fff;color:var(--bb);padding:0 24px;user-select:text;-webkit-user-select:text}
+.form textarea{height:120px;padding:16px 24px;resize:none}
+.chk{display:flex!important;flex-direction:row!important;align-items:center;gap:18px;font-weight:400!important}
+.chk input{width:44px;height:44px;flex:none;accent-color:var(--bb)}
+.okbox{display:flex;flex-direction:column;align-items:flex-start;gap:26px;max-width:1000px;padding-top:50px}
+.okbox .ic{width:140px;height:140px}
+.sum{display:grid;grid-template-columns:auto 1fr;gap:12px 36px;font-size:28px}
+.sum dt{color:var(--szoveg2)}.sum dd{margin:0;font-weight:700}
+.gal{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.gnav{position:absolute;left:0;right:0;bottom:0;height:120px;display:flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(0deg,rgba(36,25,28,.75),rgba(36,25,28,0));z-index:2}
+.gnav .dot{width:14px;height:14px;border-radius:50%;border:1px solid var(--krem);padding:0}
+.gnav .dot.on{background:var(--krem)}
+.gnav .ga{width:64px;height:64px;border:1px solid var(--arany);color:var(--krem);font-size:26px;margin:0 18px}
+.photo .cta{z-index:3;bottom:150px}
+.vbtn{height:64px;font-size:17px;padding:0 22px}
+.dist{display:flex;align-items:baseline;gap:16px;margin:40px 0 0}
+.dist b{font:700 56px/1 var(--fc);letter-spacing:.02em}
+.dist span{font-size:22px;color:var(--szoveg2)}
+.map{display:block;width:100%;height:auto;margin-top:18px}
+.map .mr{fill:none;stroke:rgba(36,25,28,.22);stroke-width:3;stroke-linejoin:round}
+.map .mroute{fill:none;stroke:var(--arany);stroke-width:6;stroke-dasharray:14 9;stroke-linecap:round;stroke-linejoin:round}
+.map text{font-family:var(--fs);fill:var(--bb)}
+.map .mt{font-size:21px}.map .mt-big{font:500 28px var(--fc);letter-spacing:.03em}.map .mt-area{font:italic 400 22px var(--fc);fill:#9a7a3e}
+.route{font-size:20px;line-height:1.5;margin:14px 0 0}
+.promo{background:var(--bb);color:var(--krem);padding:34px 38px;margin:0 0 38px}
+.promo .pk{font:700 15px/1 var(--fs);letter-spacing:.2em;text-transform:uppercase;color:var(--arany)}
+.promo h2{font:500 40px/1.15 var(--fc);letter-spacing:.03em;margin-top:14px}
+.promo .pd,#modal .pd{color:var(--arany);font-weight:700;font-size:22px;margin:8px 0 0}
+.promo p{font-size:20px;line-height:1.55;margin:14px 0 0}
+.promo .pf{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:18px;font-size:20px}
+.promo .pf b{font:700 28px/1 var(--fc)}
+.promo .pa{display:flex;align-items:center;gap:30px;margin-top:26px}
+.promo .dl{font-size:19px}
+.own{display:block;cursor:pointer}
+.own .chips{position:absolute;z-index:2;right:22px;top:22px;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.chip{background:var(--krem);color:var(--bb);font:700 16px/1 var(--fs);letter-spacing:.08em;padding:11px 14px}
+.chip.prog{background:var(--arany);color:var(--bb);text-transform:uppercase;letter-spacing:.14em}
+.own .vb{position:absolute;z-index:2;right:22px;bottom:28px;height:56px;font-size:16px;padding:0 20px}
+#modal{position:absolute;inset:0;z-index:20;background:rgba(36,25,28,.72);display:none;align-items:center;justify-content:center}
+#modal.on{display:flex;animation:in .25s ease-out}
+.mbox{position:relative;width:1240px;max-height:960px;background:var(--homok);padding:50px 56px;overflow:auto}
+.mbox h2{font:500 44px/1.15 var(--fc);letter-spacing:.03em}
+.mbox .qr{margin-top:28px}
+.mlogo{width:200px;background:var(--bb);padding:16px 20px;margin-bottom:22px}
+.mx{position:absolute;right:24px;top:24px}
+.fwrap{display:grid;grid-template-columns:1fr 250px;gap:30px;margin-top:24px}
+.fwrap iframe{width:100%;height:720px;border:0;background:#fff}
+.fwrap aside img{width:250px;height:250px}.fwrap aside p{font-size:19px;line-height:1.45}
+.mbox.wide{width:1872px;height:1032px;max-height:none;padding:40px;display:grid;grid-template-columns:360px 1fr;gap:36px;overflow:hidden}
+.mbox.wide #mbody{display:contents}
+.mbox.wide .mx{left:40px;right:auto;top:auto;bottom:40px;width:360px;height:72px}
+.mside h2{font:500 36px/1.15 var(--fc);letter-spacing:.03em}
+.mside p{font-size:20px;line-height:1.5;margin:14px 0 0}
+.mside .qrbig{display:block;width:300px;height:300px;margin-top:26px}
+.mside .u{font-weight:700;word-break:break-all}
+.fscale{position:relative;overflow:hidden;background:#fff}
+.fscale iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#fff}
+.ver{margin-top:14px;text-align:center;font-size:12px;letter-spacing:.1em;color:rgba(244,241,236,.28)}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <section id="home" class="view on">
+    <div class="side">
+      <img class="logo" src="img/logo-krem.svg" alt="Hotel Délibáb, Hajdúszoboszló">
+      <h1 class="welcome" data-t="welcome"></h1>
+      <p class="tag" data-t="tagline"></p>
+      <div class="clock" id="clock">00:00</div>
+      <div class="date" id="date"></div>
+      <div class="langs" id="langs"></div>
+      <div class="ver" id="ver"></div>
+    </div>
+    <div class="main">
+      <div class="felirat" data-t="services"></div>
+      <div class="grid" id="tiles"></div>
+      <div class="felirat" data-t="own" style="margin-top:12px"></div>
+      <div class="ownrow" id="own"></div>
+    </div>
+  </section>
+
+  <section id="detail" class="view">
+    <div class="bar">
+      <button class="btn" id="backBtn">← <span data-t="back"></span></button>
+      <h1 id="dTitle"></h1>
+      <button class="btn gold vbtn" data-villa="1"></button>
+      <div class="mini" id="mini"></div>
+    </div>
+    <div class="page">
+      <div class="photo"><div class="gal" id="gal"></div><div class="gnav" id="gnav"></div><div class="cta" id="dCta"></div></div>
+      <div class="content" id="dBody"></div>
+    </div>
+  </section>
+
+  <div id="modal"><div class="mbox"><button class="btn mx" data-close="1">✕ <span data-t="close"></span></button><div id="mbody"></div></div></div>
+
+  <section id="book">
+    <aside class="rail">
+      <h2 id="bTitle"></h2>
+      <ol class="steps" id="bSteps"></ol>
+      <div class="foot">
+        <div class="demo" id="demoNote" hidden></div>
+        <button class="btn" id="bClose">✕ <span data-t="cancel"></span></button>
+      </div>
+    </aside>
+    <div class="stepwrap" id="bBody"></div>
+    <div class="nav">
+      <button class="btn big" id="bPrev">← <span data-t="back"></span></button>
+      <button class="btn big dark" id="bNext"></button>
+    </div>
+  </section>
+</div>
+
+<script src="config.js" onerror="void 0"></script>
+<script>
+{
+/* ---------------- configuration ---------------- */
+const DEF = {
+  teamup:{apiKey:"",calendarKey:"",tz:"Europe/Budapest"},
+  restaurant:{subcalendarId:0,capacity:36,maxParty:10,days:[3,4,5,6],firstSeating:"12:00",lastSeating:"21:00",step:30,duration:120,defaultParty:4,seating:["inside","terrace"]},
+  massage:{therapists:[],days:[0,1,2,3,4,5,6],open:"10:00",close:"19:00",step:30,buffer:10},
+  bookingDaysAhead:14,minLeadMinutes:60,idleSeconds:90,defaultLang:"hu"
+};
+let LS = {}; try { LS = JSON.parse(localStorage.getItem("kioskConfig")||"{}"); } catch(e) {}
+const U0 = window.KIOSK_CONFIG || {};
+const U = {...U0,...LS,teamup:{...U0.teamup,...LS.teamup},restaurant:{...U0.restaurant,...LS.restaurant},massage:{...U0.massage,...LS.massage}};
+const C = {...DEF,...U,teamup:{...DEF.teamup,...U.teamup},restaurant:{...DEF.restaurant,...U.restaurant},massage:{...DEF.massage,...U.massage}};
+const DEMO = !(C.teamup.apiKey && C.teamup.calendarKey);
+const PHONE = {reception:"+36 52 360 366",booking:"+36 21 3500 777",mirage:"+36 52 898 150"};
+
+/* ---------------- content ---------------- */
+const MASSAGES = [
+  {cat:"fresh",items:[["Calm Harmony Ritual",60,18900],["Deep Release Complete Ritual",45,14900],["Deep Release Focus Ritual",25,9500],["Power Detox Ritual",25,10900],["Velvet Touch Ritual",25,9900],["Sole Energy Ritual",20,7900]]},
+  {cat:"charge",items:[["Eternal Glow Ritual",30,11900],["Zenface Ritual",25,9900]]},
+  {cat:"aroma",items:[["Citrus Vital Ritual",20,8500]]},
+  {cat:"pamper",items:[["Mirage Dream Ritual",80,25900],["Choco Dream Ritual",30,11900],["Ultra Nourish Ritual",45,15900]]}
+];
+const LANGS = ["hu","en","de","pl","sk","ro","uk"];
+const L = {
+hu:{lang:"Magyar",welcome:"Üdvözöljük a Hotel Délibábban",tagline:"Fedezze fel szolgáltatásainkat, és foglaljon néhány érintéssel.",back:"Vissza",cancel:"Mégsem",bookable:"Foglalható",daily:"Naponta",
+t_wellness:"Wellness Oázis",s_wellness:"Gyógyvíz, élménymedence, szaunák",t_massage:"Masszázs",s_massage:"Rituálék 20–80 percben",t_mirage:"Mirage à la carte",s_mirage:"Steak, kézműves pizza, show-konyha",t_dining:"Éttermek és bárok",s_dining:"Reggeli, vacsora, kávézó, bárok",t_medi:"Délibáb MediClinic",s_medi:"Gyógykezelések, reumatológia",t_info:"Információ",s_info:"Nyitvatartás és elérhetőség",
+w_intro:"Saját gyógyvíz két hőfokon, élménymedence és szaunavilág – közvetlen átjáróval a Hungarospába.",pools:"Medencék",saunas:"Szaunák",hours:"Nyitvatartás",rules:"Jó tudni",
+p1:"Élménymedence",p1d:"Nyakzuhany, masszázsfúvókák, pezsgőágy, sodrófolyosó",p2:"Gyógyvizes medence",p2d:"Két hőfokú részre osztva",p3:"Babapancsoló",p3d:"6 éves korig",p4:"Merülőmedence",p4d:"Szauna után",
+s1:"Finn szauna",s2:"Bioszauna",s3:"Gőzkamra",s4:"Pihenőkamra",s4d:"Sótéglákkal",people:"fő",wellness:"Wellness",quiet:"Csendes wellness",
+r1:"A medencéket zárás előtt 30 perccel kérjük elhagyni.",r2:"Orvosi vizsgálat nélkül a gyógyvízben legfeljebb 20 percet ajánlunk.",r3:"Fürdőruha és papucs kötelező, utcai cipő nem viselhető.",
+m_intro:"Válasszon rituálét és szabad időpontot – a foglalás azonnal bekerül a wellness naptárába.",cat_fresh:"Frissítő",cat_charge:"Feltöltő",cat_aroma:"Aromaterápiás",cat_pamper:"Kényeztető",min:"perc",book:"Foglalás",
+m_rule:"14 év alatt és várandósság esetén masszázs nem vehető igénybe; 14–18 év között szülői hozzájárulás szükséges. Érkezzen fürdőruhában vagy köntösben, ékszer nélkül.",
+mi_intro:"Prémium steakek, kézműves pizzák és kreatív fogások a nyitott show-konyhából, a szálloda szívében.",seats:"férőhely",bookTable:"Asztalt foglalok",bookMassage:"Időpontot foglalok",
+d1:"Délibáb Étterem",d1d:"A szálloda főétterme: bőséges reggeli, klasszikus ebédek, magyar és nemzetközi vacsora.",breakfast:"Reggeli (svédasztal)",lunch:"Ebéd (à la carte)",dinner:"Vacsora (svédasztal)",
+d2:"Mirage Kávézó & Bár",d2d:"Napközben kávé és desszert, este koktélbár.",d3:"Retro Bár",d3d:"Csocsó, biliárd, darts, léghoki – a játszóház mellett.",d4:"Kamilla Bár",d4d:"Csendes, angol stílusú bár kávéhoz, borhoz, beszélgetéshez.",seasonal:"Szezonálisan",
+me_intro:"Balneoterápia, gyógytorna, elektro- és fényterápia, valamint reumatológiai szakrendelés a szállodában.",me1:"Alapkezelések",me1d:"Iszappakolás, súlyfürdő, víz alatti sugármasszázs, elektroterápia…",me2:"Teljes gyógymasszázs",me3:"Egyéni gyógytorna",me4:"Reumatológiai vizsgálat",rheum:"Reumatológia",me_book:"Kezelésekre a recepción vagy közvetlenül a MediClinicben lehet jelentkezni.",
+i_address:"Cím",i_reception:"Recepció",i_booking:"Szobafoglalás",i_bookingH:"Szobafoglalás (telefon)",i_mirage:"Mirage étterem",i_email:"E-mail",i_pay:"SZÉP-kártyát elfogadunk.",
+b_table:"Asztalfoglalás – Mirage",b_massage:"Masszázsfoglalás",st_treat:"Rituálé",st_party:"Létszám",st_date:"Nap",st_time:"Időpont",st_details:"Adatok",
+q_treat:"Melyik rituálét választja?",q_party:"Hány főre foglal?",q_date:"Melyik napra?",q_time:"Hány órára?",q_details:"Kinek a nevére szóljon a foglalás?",
+large:"Nagyobb társaság esetén kérjük, hívja ezt a számot: {p}",today:"Ma",tomorrow:"Holnap",closed:"Zárva",loading:"Szabad időpontok betöltése…",noslots:"Erre a napra már nincs szabad időpont. Kérjük, válasszon másik napot.",
+f_name:"Név",f_room:"Szobaszám",f_phone:"Telefonszám",f_note:"Megjegyzés",optional:"nem kötelező",consent:"Hozzájárulok, hogy adataimat a szálloda a foglalás kezeléséhez felhasználja.",
+next:"Tovább",confirm:"Foglalás elküldése",sending:"Küldés…",ok:"Köszönjük, foglalását rögzítettük!",ok2:"A megadott időpontban várjuk. Módosításhoz forduljon a recepcióhoz.",
+err:"A foglalás most nem sikerült. Kérjük, forduljon a recepcióhoz: {p}",taken:"Ezt az időpontot közben lefoglalták. Kérjük, válasszon másikat.",netErr:"A szabad időpontok most nem tölthetők be. Kérjük, forduljon a recepcióhoz: {p}",
+demo:"Demó mód: a foglalás nem kerül a naptárba.",finish:"Kész"},
+
+en:{lang:"English",welcome:"Welcome to Hotel Délibáb",tagline:"Explore our services and book in just a few taps.",back:"Back",cancel:"Cancel",bookable:"Book here",daily:"Daily",
+t_wellness:"Wellness Oasis",s_wellness:"Thermal water, adventure pool, saunas",t_massage:"Massage",s_massage:"Rituals from 20 to 80 minutes",t_mirage:"Mirage à la carte",s_mirage:"Steaks, artisan pizza, show kitchen",t_dining:"Restaurants & bars",s_dining:"Breakfast, dinner, café, bars",t_medi:"Délibáb MediClinic",s_medi:"Medical treatments, rheumatology",t_info:"Information",s_info:"Opening hours and contacts",
+w_intro:"Our own medicinal thermal water at two temperatures, an adventure pool and saunas – with a private passage to Hungarospa.",pools:"Pools",saunas:"Saunas",hours:"Opening hours",rules:"Good to know",
+p1:"Adventure pool",p1d:"Neck shower, massage jets, bubble bed, current channel",p2:"Thermal pool",p2d:"Split into two temperature zones",p3:"Baby pool",p3d:"Up to age 6",p4:"Plunge pool",p4d:"After the sauna",
+s1:"Finnish sauna",s2:"Bio sauna",s3:"Steam room",s4:"Relaxation room",s4d:"With salt bricks",people:"people",wellness:"Wellness",quiet:"Quiet wellness",
+r1:"Please leave the pools 30 minutes before closing.",r2:"Without a medical check-up we recommend at most 20 minutes in the thermal water.",r3:"Swimwear and slippers are required; no street shoes.",
+m_intro:"Choose a ritual and a free time – your booking goes straight into the wellness calendar.",cat_fresh:"Refreshing",cat_charge:"Revitalising",cat_aroma:"Aromatherapy",cat_pamper:"Pampering",min:"min",book:"Book",
+m_rule:"Massages are not available under 14 or during pregnancy; ages 14–18 need parental consent. Please come in swimwear or a bathrobe, without jewellery.",
+mi_intro:"Premium steaks, artisan pizzas and creative dishes from the open show kitchen, in the heart of the hotel.",seats:"seats",bookTable:"Book a table",bookMassage:"Book a time",
+d1:"Délibáb Restaurant",d1d:"The hotel's main restaurant: rich breakfast, classic lunches, Hungarian and international dinners.",breakfast:"Breakfast (buffet)",lunch:"Lunch (à la carte)",dinner:"Dinner (buffet)",
+d2:"Mirage Café & Bar",d2d:"Coffee and desserts by day, cocktail bar in the evening.",d3:"Retro Bar",d3d:"Foosball, billiards, darts, air hockey – next to the play house.",d4:"Kamilla Bar",d4d:"A quiet English-style bar for coffee, wine and conversation.",seasonal:"Seasonal",
+me_intro:"Balneotherapy, physiotherapy, electro- and light therapy, and a rheumatology clinic inside the hotel.",me1:"Basic treatments",me1d:"Mud pack, weight bath, underwater jet massage, electrotherapy…",me2:"Full medical massage",me3:"Individual physiotherapy",me4:"Rheumatology consultation",rheum:"Rheumatology",me_book:"Treatments can be booked at reception or directly at the MediClinic.",
+i_address:"Address",i_reception:"Reception",i_booking:"Room booking",i_bookingH:"Room booking (phone)",i_mirage:"Mirage restaurant",i_email:"E-mail",i_pay:"We accept SZÉP cards.",
+b_table:"Table booking – Mirage",b_massage:"Massage booking",st_treat:"Ritual",st_party:"Guests",st_date:"Day",st_time:"Time",st_details:"Details",
+q_treat:"Which ritual would you like?",q_party:"How many guests?",q_date:"Which day?",q_time:"What time?",q_details:"Whose name is the booking under?",
+large:"For larger groups please call {p}",today:"Today",tomorrow:"Tomorrow",closed:"Closed",loading:"Loading free times…",noslots:"No free times left on this day. Please choose another day.",
+f_name:"Name",f_room:"Room number",f_phone:"Phone number",f_note:"Note",optional:"optional",consent:"I agree that the hotel uses my details to handle this booking.",
+next:"Next",confirm:"Send booking",sending:"Sending…",ok:"Thank you, your booking is confirmed!",ok2:"We look forward to seeing you. To change it, please contact reception.",
+err:"The booking could not be completed. Please contact reception: {p}",taken:"This time has just been taken. Please choose another one.",netErr:"Free times cannot be loaded right now. Please contact reception: {p}",
+demo:"Demo mode: bookings are not saved to the calendar.",finish:"Done"},
+
+de:{lang:"Deutsch",welcome:"Willkommen im Hotel Délibáb",tagline:"Entdecken Sie unsere Angebote und buchen Sie mit wenigen Berührungen.",back:"Zurück",cancel:"Abbrechen",bookable:"Buchbar",daily:"Täglich",
+t_wellness:"Wellness-Oase",s_wellness:"Heilwasser, Erlebnisbecken, Saunen",t_massage:"Massage",s_massage:"Rituale von 20 bis 80 Minuten",t_mirage:"Mirage à la carte",s_mirage:"Steaks, Pizza, Showküche",t_dining:"Restaurants & Bars",s_dining:"Frühstück, Abendessen, Café, Bars",t_medi:"Délibáb MediClinic",s_medi:"Kuranwendungen, Rheumatologie",t_info:"Information",s_info:"Öffnungszeiten und Kontakt",
+w_intro:"Eigenes Heilwasser in zwei Temperaturen, Erlebnisbecken und Saunawelt – mit direktem Übergang zum Hungarospa.",pools:"Becken",saunas:"Saunen",hours:"Öffnungszeiten",rules:"Gut zu wissen",
+p1:"Erlebnisbecken",p1d:"Nackendusche, Massagedüsen, Sprudelliege, Strömungskanal",p2:"Heilwasserbecken",p2d:"In zwei Temperaturbereiche geteilt",p3:"Babybecken",p3d:"Bis 6 Jahre",p4:"Tauchbecken",p4d:"Nach der Sauna",
+s1:"Finnische Sauna",s2:"Biosauna",s3:"Dampfbad",s4:"Ruheraum",s4d:"Mit Salzziegeln",people:"Pers.",wellness:"Wellness",quiet:"Ruhiges Wellness",
+r1:"Bitte verlassen Sie die Becken 30 Minuten vor Schließung.",r2:"Ohne ärztliche Untersuchung empfehlen wir höchstens 20 Minuten im Heilwasser.",r3:"Badebekleidung und Badeschuhe sind Pflicht, keine Straßenschuhe.",
+m_intro:"Wählen Sie ein Ritual und eine freie Zeit – die Buchung landet sofort im Wellness-Kalender.",cat_fresh:"Erfrischend",cat_charge:"Belebend",cat_aroma:"Aromatherapie",cat_pamper:"Verwöhnend",min:"Min.",book:"Buchen",
+m_rule:"Keine Massagen unter 14 Jahren und in der Schwangerschaft; von 14 bis 18 Jahren mit Zustimmung der Eltern. Bitte in Badekleidung oder Bademantel und ohne Schmuck kommen.",
+mi_intro:"Premium-Steaks, handgemachte Pizzen und kreative Gerichte aus der offenen Showküche, im Herzen des Hotels.",seats:"Plätze",bookTable:"Tisch reservieren",bookMassage:"Termin buchen",
+d1:"Restaurant Délibáb",d1d:"Das Hauptrestaurant: reichhaltiges Frühstück, klassische Mittagsgerichte, ungarisches und internationales Abendessen.",breakfast:"Frühstück (Buffet)",lunch:"Mittagessen (à la carte)",dinner:"Abendessen (Buffet)",
+d2:"Mirage Café & Bar",d2d:"Tagsüber Kaffee und Desserts, abends Cocktailbar.",d3:"Retro Bar",d3d:"Kicker, Billard, Darts, Airhockey – neben dem Spielhaus.",d4:"Kamilla Bar",d4d:"Ruhige Bar im englischen Stil für Kaffee, Wein und Gespräche.",seasonal:"Saisonal",
+me_intro:"Balneotherapie, Physiotherapie, Elektro- und Lichttherapie sowie rheumatologische Sprechstunde im Hotel.",me1:"Basisanwendungen",me1d:"Moorpackung, Gewichtsbad, Unterwasserstrahlmassage, Elektrotherapie…",me2:"Ganzkörper-Heilmassage",me3:"Einzel-Physiotherapie",me4:"Rheumatologische Untersuchung",rheum:"Rheumatologie",me_book:"Anwendungen buchen Sie an der Rezeption oder direkt in der MediClinic.",
+i_address:"Adresse",i_reception:"Rezeption",i_booking:"Zimmerbuchung",i_bookingH:"Zimmerbuchung (Telefon)",i_mirage:"Restaurant Mirage",i_email:"E-Mail",i_pay:"Wir akzeptieren SZÉP-Karten.",
+b_table:"Tischreservierung – Mirage",b_massage:"Massagebuchung",st_treat:"Ritual",st_party:"Personen",st_date:"Tag",st_time:"Uhrzeit",st_details:"Angaben",
+q_treat:"Welches Ritual möchten Sie?",q_party:"Für wie viele Personen?",q_date:"An welchem Tag?",q_time:"Um wie viel Uhr?",q_details:"Auf welchen Namen?",
+large:"Für größere Gruppen rufen Sie bitte an: {p}",today:"Heute",tomorrow:"Morgen",closed:"Geschlossen",loading:"Freie Zeiten werden geladen…",noslots:"An diesem Tag ist nichts mehr frei. Bitte wählen Sie einen anderen Tag.",
+f_name:"Name",f_room:"Zimmernummer",f_phone:"Telefonnummer",f_note:"Anmerkung",optional:"optional",consent:"Ich bin einverstanden, dass das Hotel meine Daten zur Bearbeitung der Buchung verwendet.",
+next:"Weiter",confirm:"Buchung senden",sending:"Wird gesendet…",ok:"Vielen Dank, Ihre Buchung ist bestätigt!",ok2:"Wir freuen uns auf Sie. Für Änderungen wenden Sie sich bitte an die Rezeption.",
+err:"Die Buchung ist fehlgeschlagen. Bitte wenden Sie sich an die Rezeption: {p}",taken:"Diese Zeit wurde gerade vergeben. Bitte wählen Sie eine andere.",netErr:"Freie Zeiten können gerade nicht geladen werden. Bitte wenden Sie sich an die Rezeption: {p}",
+demo:"Demo-Modus: Buchungen werden nicht gespeichert.",finish:"Fertig"},
+
+pl:{lang:"Polski",welcome:"Witamy w Hotelu Délibáb",tagline:"Poznaj nasze usługi i zarezerwuj kilkoma dotknięciami.",back:"Wstecz",cancel:"Anuluj",bookable:"Rezerwacja",daily:"Codziennie",
+t_wellness:"Oaza Wellness",s_wellness:"Woda lecznicza, basen rekreacyjny, sauny",t_massage:"Masaż",s_massage:"Rytuały od 20 do 80 minut",t_mirage:"Mirage à la carte",s_mirage:"Steki, pizza rzemieślnicza, show kitchen",t_dining:"Restauracje i bary",s_dining:"Śniadanie, kolacja, kawiarnia, bary",t_medi:"Délibáb MediClinic",s_medi:"Zabiegi lecznicze, reumatologia",t_info:"Informacje",s_info:"Godziny otwarcia i kontakt",
+w_intro:"Własna woda lecznicza w dwóch temperaturach, basen rekreacyjny i sauny – z bezpośrednim przejściem do Hungarospa.",pools:"Baseny",saunas:"Sauny",hours:"Godziny otwarcia",rules:"Warto wiedzieć",
+p1:"Basen rekreacyjny",p1d:"Prysznic karkowy, dysze masujące, leżanka bąbelkowa, kanał z prądem",p2:"Basen z wodą leczniczą",p2d:"Podzielony na dwie strefy temperatur",p3:"Brodzik",p3d:"Do 6 lat",p4:"Basen schładzający",p4d:"Po saunie",
+s1:"Sauna fińska",s2:"Biosauna",s3:"Łaźnia parowa",s4:"Pokój relaksu",s4d:"Z cegłami solnymi",people:"os.",wellness:"Wellness",quiet:"Cichy wellness",
+r1:"Prosimy opuścić baseny 30 minut przed zamknięciem.",r2:"Bez badania lekarskiego zalecamy maksymalnie 20 minut w wodzie leczniczej.",r3:"Strój kąpielowy i klapki są obowiązkowe; bez obuwia ulicznego.",
+m_intro:"Wybierz rytuał i wolny termin – rezerwacja trafi od razu do kalendarza wellness.",cat_fresh:"Odświeżające",cat_charge:"Regenerujące",cat_aroma:"Aromaterapia",cat_pamper:"Relaksujące",min:"min",book:"Rezerwuj",
+m_rule:"Masaże nie są dostępne dla osób poniżej 14 lat ani dla kobiet w ciąży; w wieku 14–18 lat wymagana zgoda rodzica. Prosimy przyjść w stroju kąpielowym lub szlafroku, bez biżuterii.",
+mi_intro:"Steki premium, pizza rzemieślnicza i kreatywne dania z otwartej kuchni, w sercu hotelu.",seats:"miejsc",bookTable:"Zarezerwuj stolik",bookMassage:"Zarezerwuj termin",
+d1:"Restauracja Délibáb",d1d:"Główna restauracja hotelu: obfite śniadanie, klasyczne obiady, kolacje węgierskie i międzynarodowe.",breakfast:"Śniadanie (bufet)",lunch:"Obiad (à la carte)",dinner:"Kolacja (bufet)",
+d2:"Mirage Kawiarnia & Bar",d2d:"W dzień kawa i desery, wieczorem bar koktajlowy.",d3:"Retro Bar",d3d:"Piłkarzyki, bilard, rzutki, air hockey – obok sali zabaw.",d4:"Bar Kamilla",d4d:"Cichy bar w stylu angielskim na kawę, wino i rozmowę.",seasonal:"Sezonowo",
+me_intro:"Balneoterapia, fizjoterapia, elektro- i światłoterapia oraz poradnia reumatologiczna w hotelu.",me1:"Zabiegi podstawowe",me1d:"Okłady borowinowe, kąpiel z obciążeniem, masaż podwodny, elektroterapia…",me2:"Pełny masaż leczniczy",me3:"Fizjoterapia indywidualna",me4:"Konsultacja reumatologiczna",rheum:"Reumatologia",me_book:"Zabiegi można zarezerwować w recepcji lub bezpośrednio w MediClinic.",
+i_address:"Adres",i_reception:"Recepcja",i_booking:"Rezerwacja pokoi",i_bookingH:"Rezerwacja pokoi (telefon)",i_mirage:"Restauracja Mirage",i_email:"E-mail",i_pay:"Akceptujemy karty SZÉP.",
+b_table:"Rezerwacja stolika – Mirage",b_massage:"Rezerwacja masażu",st_treat:"Rytuał",st_party:"Liczba osób",st_date:"Dzień",st_time:"Godzina",st_details:"Dane",
+q_treat:"Który rytuał wybierasz?",q_party:"Dla ilu osób?",q_date:"Na który dzień?",q_time:"Na którą godzinę?",q_details:"Na czyje nazwisko?",
+large:"W przypadku większych grup prosimy dzwonić: {p}",today:"Dziś",tomorrow:"Jutro",closed:"Zamknięte",loading:"Wczytywanie wolnych terminów…",noslots:"Na ten dzień nie ma już wolnych terminów. Wybierz inny dzień.",
+f_name:"Imię i nazwisko",f_room:"Numer pokoju",f_phone:"Telefon",f_note:"Uwagi",optional:"opcjonalnie",consent:"Zgadzam się na wykorzystanie moich danych przez hotel w celu obsługi rezerwacji.",
+next:"Dalej",confirm:"Wyślij rezerwację",sending:"Wysyłanie…",ok:"Dziękujemy, rezerwacja została przyjęta!",ok2:"Czekamy na Ciebie. W razie zmian prosimy o kontakt z recepcją.",
+err:"Nie udało się dokonać rezerwacji. Prosimy o kontakt z recepcją: {p}",taken:"Ten termin został właśnie zajęty. Wybierz inny.",netErr:"Nie można teraz wczytać wolnych terminów. Prosimy o kontakt z recepcją: {p}",
+demo:"Tryb demo: rezerwacje nie są zapisywane.",finish:"Gotowe"},
+
+sk:{lang:"Slovenčina",welcome:"Vitajte v Hoteli Délibáb",tagline:"Objavte naše služby a rezervujte si niekoľkými dotykmi.",back:"Späť",cancel:"Zrušiť",bookable:"Rezervácia",daily:"Denne",
+t_wellness:"Wellness oáza",s_wellness:"Liečivá voda, zážitkový bazén, sauny",t_massage:"Masáž",s_massage:"Rituály od 20 do 80 minút",t_mirage:"Mirage à la carte",s_mirage:"Steaky, remeselná pizza, show kuchyňa",t_dining:"Reštaurácie a bary",s_dining:"Raňajky, večera, kaviareň, bary",t_medi:"Délibáb MediClinic",s_medi:"Liečebné procedúry, reumatológia",t_info:"Informácie",s_info:"Otváracie hodiny a kontakty",
+w_intro:"Vlastná liečivá voda v dvoch teplotách, zážitkový bazén a sauny – s priamym prechodom do Hungarospa.",pools:"Bazény",saunas:"Sauny",hours:"Otváracie hodiny",rules:"Dobré vedieť",
+p1:"Zážitkový bazén",p1d:"Šijová sprcha, masážne trysky, perličkové lôžko, protiprúd",p2:"Bazén s liečivou vodou",p2d:"Rozdelený na dve teplotné časti",p3:"Detský bazénik",p3d:"Do 6 rokov",p4:"Ochladzovací bazén",p4d:"Po saune",
+s1:"Fínska sauna",s2:"Biosauna",s3:"Parná kabína",s4:"Relaxačná miestnosť",s4d:"So soľnými tehlami",people:"os.",wellness:"Wellness",quiet:"Tichý wellness",
+r1:"Bazény prosím opustite 30 minút pred zatvorením.",r2:"Bez lekárskej prehliadky odporúčame v liečivej vode najviac 20 minút.",r3:"Plavky a šľapky sú povinné, bez vychádzkovej obuvi.",
+m_intro:"Vyberte si rituál a voľný termín – rezervácia sa hneď zapíše do wellness kalendára.",cat_fresh:"Osviežujúce",cat_charge:"Revitalizačné",cat_aroma:"Aromaterapia",cat_pamper:"Hýčkajúce",min:"min",book:"Rezervovať",
+m_rule:"Masáže nie sú určené pre osoby mladšie ako 14 rokov ani pre tehotné ženy; od 14 do 18 rokov je potrebný súhlas rodiča. Príďte v plavkách alebo v župane, bez šperkov.",
+mi_intro:"Prémiové steaky, remeselné pizze a kreatívne jedlá z otvorenej show kuchyne v srdci hotela.",seats:"miest",bookTable:"Rezervovať stôl",bookMassage:"Rezervovať termín",
+d1:"Reštaurácia Délibáb",d1d:"Hlavná reštaurácia hotela: bohaté raňajky, klasické obedy, maďarské a medzinárodné večere.",breakfast:"Raňajky (bufet)",lunch:"Obed (à la carte)",dinner:"Večera (bufet)",
+d2:"Mirage Kaviareň & Bar",d2d:"Cez deň káva a dezerty, večer koktejlový bar.",d3:"Retro Bar",d3d:"Stolný futbal, biliard, šípky, airhockey – vedľa herne.",d4:"Bar Kamilla",d4d:"Tichý bar v anglickom štýle na kávu, víno a rozhovor.",seasonal:"Sezónne",
+me_intro:"Balneoterapia, fyzioterapia, elektro- a svetloterapia a reumatologická ambulancia priamo v hoteli.",me1:"Základné procedúry",me1d:"Bahenný zábal, závesný kúpeľ, podvodná masáž, elektroterapia…",me2:"Celková liečebná masáž",me3:"Individuálna fyzioterapia",me4:"Reumatologické vyšetrenie",rheum:"Reumatológia",me_book:"Procedúry si môžete rezervovať na recepcii alebo priamo v MediClinic.",
+i_address:"Adresa",i_reception:"Recepcia",i_booking:"Rezervácia izieb",i_bookingH:"Rezervácia izieb (telefón)",i_mirage:"Reštaurácia Mirage",i_email:"E-mail",i_pay:"Prijímame karty SZÉP.",
+b_table:"Rezervácia stola – Mirage",b_massage:"Rezervácia masáže",st_treat:"Rituál",st_party:"Počet osôb",st_date:"Deň",st_time:"Čas",st_details:"Údaje",
+q_treat:"Ktorý rituál si vyberiete?",q_party:"Pre koľko osôb?",q_date:"Na ktorý deň?",q_time:"Na koľkú?",q_details:"Na aké meno?",
+large:"Pre väčšie skupiny prosím volajte: {p}",today:"Dnes",tomorrow:"Zajtra",closed:"Zatvorené",loading:"Načítavajú sa voľné termíny…",noslots:"Na tento deň už nie sú voľné termíny. Vyberte si iný deň.",
+f_name:"Meno",f_room:"Číslo izby",f_phone:"Telefón",f_note:"Poznámka",optional:"nepovinné",consent:"Súhlasím, aby hotel použil moje údaje na vybavenie rezervácie.",
+next:"Ďalej",confirm:"Odoslať rezerváciu",sending:"Odosiela sa…",ok:"Ďakujeme, vaša rezervácia je potvrdená!",ok2:"Tešíme sa na vás. Pre zmenu sa obráťte na recepciu.",
+err:"Rezerváciu sa nepodarilo dokončiť. Obráťte sa na recepciu: {p}",taken:"Tento termín bol práve obsadený. Vyberte si iný.",netErr:"Voľné termíny sa teraz nedajú načítať. Obráťte sa na recepciu: {p}",
+demo:"Demo režim: rezervácie sa neukladajú.",finish:"Hotovo"},
+
+ro:{lang:"Română",welcome:"Bine ați venit la Hotel Délibáb",tagline:"Descoperiți serviciile noastre și rezervați în câteva atingeri.",back:"Înapoi",cancel:"Anulare",bookable:"Rezervare",daily:"Zilnic",
+t_wellness:"Oaza Wellness",s_wellness:"Apă termală, piscină de agrement, saune",t_massage:"Masaj",s_massage:"Ritualuri de 20–80 de minute",t_mirage:"Mirage à la carte",s_mirage:"Steak, pizza artizanală, bucătărie deschisă",t_dining:"Restaurante și baruri",s_dining:"Mic dejun, cină, cafenea, baruri",t_medi:"Délibáb MediClinic",s_medi:"Tratamente medicale, reumatologie",t_info:"Informații",s_info:"Program și contact",
+w_intro:"Apă termală proprie la două temperaturi, piscină de agrement și saune – cu acces direct la Hungarospa.",pools:"Piscine",saunas:"Saune",hours:"Program",rules:"Bine de știut",
+p1:"Piscină de agrement",p1d:"Duș cervical, jeturi de masaj, pat cu bule, canal cu curent",p2:"Piscină cu apă termală",p2d:"Împărțită în două zone de temperatură",p3:"Piscină pentru bebeluși",p3d:"Până la 6 ani",p4:"Bazin de răcire",p4d:"După saună",
+s1:"Saună finlandeză",s2:"Biosaună",s3:"Baie de aburi",s4:"Cameră de relaxare",s4d:"Cu cărămizi de sare",people:"pers.",wellness:"Wellness",quiet:"Wellness în liniște",
+r1:"Vă rugăm să părăsiți piscinele cu 30 de minute înainte de închidere.",r2:"Fără consult medical recomandăm cel mult 20 de minute în apa termală.",r3:"Costumul de baie și papucii sunt obligatorii; fără încălțăminte de stradă.",
+m_intro:"Alegeți un ritual și o oră liberă – rezervarea intră imediat în calendarul wellness.",cat_fresh:"Revigorante",cat_charge:"Energizante",cat_aroma:"Aromaterapie",cat_pamper:"Răsfăț",min:"min",book:"Rezervă",
+m_rule:"Masajele nu sunt disponibile sub 14 ani și în timpul sarcinii; între 14 și 18 ani este necesar acordul părinților. Veniți în costum de baie sau halat, fără bijuterii.",
+mi_intro:"Steak-uri premium, pizza artizanală și preparate creative din bucătăria deschisă, în inima hotelului.",seats:"locuri",bookTable:"Rezervă o masă",bookMassage:"Rezervă o oră",
+d1:"Restaurantul Délibáb",d1d:"Restaurantul principal: mic dejun bogat, prânzuri clasice, cine maghiare și internaționale.",breakfast:"Mic dejun (bufet)",lunch:"Prânz (à la carte)",dinner:"Cină (bufet)",
+d2:"Mirage Cafenea & Bar",d2d:"Ziua cafea și deserturi, seara bar de cocktailuri.",d3:"Retro Bar",d3d:"Fotbal de masă, biliard, darts, air hockey – lângă locul de joacă.",d4:"Bar Kamilla",d4d:"Bar liniștit în stil englezesc, pentru cafea, vin și conversație.",seasonal:"Sezonier",
+me_intro:"Balneoterapie, fizioterapie, electro- și fototerapie, plus cabinet de reumatologie în hotel.",me1:"Tratamente de bază",me1d:"Împachetări cu nămol, baie cu greutăți, masaj subacvatic, electroterapie…",me2:"Masaj medical complet",me3:"Fizioterapie individuală",me4:"Consult reumatologic",rheum:"Reumatologie",me_book:"Tratamentele se rezervă la recepție sau direct la MediClinic.",
+i_address:"Adresă",i_reception:"Recepție",i_booking:"Rezervări camere",i_bookingH:"Rezervări camere (telefon)",i_mirage:"Restaurantul Mirage",i_email:"E-mail",i_pay:"Acceptăm carduri SZÉP.",
+b_table:"Rezervare masă – Mirage",b_massage:"Rezervare masaj",st_treat:"Ritual",st_party:"Persoane",st_date:"Ziua",st_time:"Ora",st_details:"Date",
+q_treat:"Ce ritual alegeți?",q_party:"Pentru câte persoane?",q_date:"În ce zi?",q_time:"La ce oră?",q_details:"Pe ce nume este rezervarea?",
+large:"Pentru grupuri mai mari vă rugăm să sunați la {p}",today:"Azi",tomorrow:"Mâine",closed:"Închis",loading:"Se încarcă orele libere…",noslots:"Nu mai sunt ore libere în această zi. Alegeți altă zi.",
+f_name:"Nume",f_room:"Număr cameră",f_phone:"Telefon",f_note:"Observații",optional:"opțional",consent:"Sunt de acord ca hotelul să-mi folosească datele pentru gestionarea rezervării.",
+next:"Înainte",confirm:"Trimite rezervarea",sending:"Se trimite…",ok:"Vă mulțumim, rezervarea a fost înregistrată!",ok2:"Vă așteptăm. Pentru modificări adresați-vă recepției.",
+err:"Rezervarea nu a reușit. Vă rugăm să contactați recepția: {p}",taken:"Această oră tocmai a fost ocupată. Alegeți alta.",netErr:"Orele libere nu pot fi încărcate acum. Vă rugăm să contactați recepția: {p}",
+demo:"Mod demo: rezervările nu sunt salvate.",finish:"Gata"},
+
+uk:{lang:"Українська",welcome:"Ласкаво просимо до Hotel Délibáb",tagline:"Ознайомтеся з нашими послугами та забронюйте кількома дотиками.",back:"Назад",cancel:"Скасувати",bookable:"Бронювання",daily:"Щодня",
+t_wellness:"Велнес-оазис",s_wellness:"Лікувальна вода, розважальний басейн, сауни",t_massage:"Масаж",s_massage:"Ритуали від 20 до 80 хвилин",t_mirage:"Mirage à la carte",s_mirage:"Стейки, піца, відкрита кухня",t_dining:"Ресторани та бари",s_dining:"Сніданок, вечеря, кав'ярня, бари",t_medi:"Délibáb MediClinic",s_medi:"Лікувальні процедури, ревматологія",t_info:"Інформація",s_info:"Години роботи та контакти",
+w_intro:"Власна лікувальна термальна вода двох температур, розважальний басейн і сауни – з прямим переходом до Hungarospa.",pools:"Басейни",saunas:"Сауни",hours:"Години роботи",rules:"Корисно знати",
+p1:"Розважальний басейн",p1d:"Душ для шиї, масажні форсунки, бульбашкове ложе, канал з течією",p2:"Басейн з лікувальною водою",p2d:"Поділений на дві температурні зони",p3:"Дитячий басейн",p3d:"До 6 років",p4:"Басейн для занурення",p4d:"Після сауни",
+s1:"Фінська сауна",s2:"Біосауна",s3:"Парова кімната",s4:"Кімната відпочинку",s4d:"Із соляними цеглинами",people:"ос.",wellness:"Велнес",quiet:"Тихий велнес",
+r1:"Будь ласка, залиште басейни за 30 хвилин до закриття.",r2:"Без медичного огляду рекомендуємо не більше 20 хвилин у лікувальній воді.",r3:"Купальний одяг і капці обов'язкові; вуличне взуття заборонене.",
+m_intro:"Оберіть ритуал і вільний час – бронювання одразу потрапить до велнес-календаря.",cat_fresh:"Освіжаючі",cat_charge:"Відновлювальні",cat_aroma:"Ароматерапія",cat_pamper:"Релакс",min:"хв",book:"Забронювати",
+m_rule:"Масаж не проводиться дітям до 14 років і вагітним; з 14 до 18 років потрібна згода батьків. Приходьте в купальнику або халаті, без прикрас.",
+mi_intro:"Преміальні стейки, піца ручної роботи та креативні страви з відкритої кухні в серці готелю.",seats:"місць",bookTable:"Забронювати столик",bookMassage:"Забронювати час",
+d1:"Ресторан Délibáb",d1d:"Головний ресторан готелю: щедрий сніданок, класичні обіди, угорські та міжнародні вечері.",breakfast:"Сніданок (шведський стіл)",lunch:"Обід (à la carte)",dinner:"Вечеря (шведський стіл)",
+d2:"Mirage Кав'ярня & Бар",d2d:"Вдень кава й десерти, ввечері коктейль-бар.",d3:"Ретро-бар",d3d:"Настільний футбол, більярд, дартс, аерохокей – поруч з ігровою кімнатою.",d4:"Бар Kamilla",d4d:"Тихий бар в англійському стилі для кави, вина та розмов.",seasonal:"Сезонно",
+me_intro:"Бальнеотерапія, фізіотерапія, електро- та світлотерапія, а також ревматологічний прийом у готелі.",me1:"Базові процедури",me1d:"Грязьові аплікації, ванна з навантаженням, підводний масаж, електротерапія…",me2:"Повний лікувальний масаж",me3:"Індивідуальна фізіотерапія",me4:"Консультація ревматолога",rheum:"Ревматологія",me_book:"Процедури можна забронювати на рецепції або безпосередньо в MediClinic.",
+i_address:"Адреса",i_reception:"Рецепція",i_booking:"Бронювання номерів",i_bookingH:"Бронювання номерів (телефон)",i_mirage:"Ресторан Mirage",i_email:"E-mail",i_pay:"Приймаємо картки SZÉP.",
+b_table:"Бронювання столика – Mirage",b_massage:"Бронювання масажу",st_treat:"Ритуал",st_party:"Гостей",st_date:"День",st_time:"Час",st_details:"Дані",
+q_treat:"Який ритуал ви обираєте?",q_party:"На скільки осіб?",q_date:"На який день?",q_time:"На котру годину?",q_details:"На чиє ім'я бронювання?",
+large:"Для більших груп, будь ласка, телефонуйте: {p}",today:"Сьогодні",tomorrow:"Завтра",closed:"Зачинено",loading:"Завантаження вільного часу…",noslots:"На цей день вільного часу немає. Оберіть інший день.",
+f_name:"Ім'я",f_room:"Номер кімнати",f_phone:"Телефон",f_note:"Примітка",optional:"необов'язково",consent:"Я погоджуюся, що готель використає мої дані для обробки бронювання.",
+next:"Далі",confirm:"Надіслати бронювання",sending:"Надсилання…",ok:"Дякуємо, ваше бронювання прийнято!",ok2:"Чекаємо на вас. Щоб змінити бронювання, зверніться на рецепцію.",
+err:"Не вдалося забронювати. Будь ласка, зверніться на рецепцію: {p}",taken:"Цей час щойно зайняли. Оберіть інший.",netErr:"Зараз не вдається завантажити вільний час. Зверніться на рецепцію: {p}",
+demo:"Демо-режим: бронювання не зберігаються.",finish:"Готово"}
+};
+
+/* Mirage – from mirage-etterem.hu */
+const X = {
+hu:{mi_about:"Steakközpontú, kortárs bisztró látványkonyhával. A konyhát Riz Tamás séf vezeti, aki 15 éve dolgozik a Mirage-ban. A steakek faszenes Josper grillen sülnek, magyar gazdaságok (Faluvégi, Hortobágyi Angus, Nagyberek) és nemzetközi beszállítók érlelt marhahúsából. Mellettük hosszan kelesztett nápolyi pizza, húsokhoz válogatott borlap, gin és koktélok.",
+ menu_h:"Kiemelt fogások",dry:"21 napig szárazon érlelt steakek",unit:"Ft/dkg",menu_note:"Válogatás az aktuális étlapból; az árak változhatnak. A teljes étlap: mirage-etterem.hu",
+ seat_q:"Hol szeretne ülni?",seat_in:"Belső tér",seat_out:"Terasz",n_taste:"Steak kóstoló 2 főre",
+ dd_classic:"USA Prime bélszín, vajas burgonyapüré, krémes zöldborsmártás",dd_sig:"Angus rib-eye (Nagyberek), parmezános-szarvasgombás sült burgonya, szarvasgombás jus",dd_exp:"Wagyu a Faluvégi ökofarmról, szarvasgombás burgonyapüré, szarvasgombás jus",dd_taste:"Charolais, USA és Uruguay bélszín",dd_tatar:"Marhatatár, pirított kenyér, zöldségek",dd_gulyas:"Palócos racka gulyás",dd_pizza:"Nápolyi pizza steakkel és szarvasgombával",dd_dessert:"Rántott tarhonya, vanília sodó, gönci barackpálinkás lekvár"},
+en:{mi_about:"A steak-focused contemporary bistro with an open kitchen, led by head chef Tamás Riz, who has cooked at Mirage for 15 years. Steaks are grilled over charcoal in a Josper oven, using aged beef from Hungarian farms (Faluvégi, Hortobágy Angus, Nagyberek) and international suppliers. Alongside: long-proved Neapolitan pizza, a wine list chosen for meat, gins and cocktails.",
+ menu_h:"Menu highlights",dry:"21-day dry-aged steaks",unit:"Ft / 10 g",menu_note:"A selection from the current menu; prices may change. Full menu: mirage-etterem.hu",
+ seat_q:"Where would you like to sit?",seat_in:"Indoors",seat_out:"Terrace",n_taste:"Steak tasting for 2",
+ dd_classic:"USA Prime tenderloin, buttery mashed potatoes, creamy green pepper sauce",dd_sig:"Angus rib-eye (Nagyberek), parmesan-truffle fries, truffle jus",dd_exp:"Wagyu from the Faluvégi eco-farm, truffle mashed potatoes, truffle jus",dd_taste:"Charolais, USA and Uruguay tenderloin",dd_tatar:"Beef tartare, toast, vegetables",dd_gulyas:"Goulash soup with racka mutton",dd_pizza:"Neapolitan pizza with steak and truffle",dd_dessert:"Fried tarhonya pasta, vanilla custard, apricot-brandy jam from Gönc"},
+de:{mi_about:"Ein steakorientiertes, modernes Bistro mit Showküche unter Küchenchef Tamás Riz, der seit 15 Jahren im Mirage kocht. Die Steaks werden im Josper-Holzkohleofen gegrillt – gereiftes Rindfleisch von ungarischen Höfen (Faluvégi, Hortobágyi Angus, Nagyberek) und internationalen Lieferanten. Dazu lang geführte neapolitanische Pizza, eine Weinkarte zum Fleisch, Gin und Cocktails.",
+ menu_h:"Empfehlungen der Karte",dry:"21 Tage trocken gereifte Steaks",unit:"Ft / 10 g",menu_note:"Auswahl aus der aktuellen Karte; Preise können sich ändern. Ganze Karte: mirage-etterem.hu",
+ seat_q:"Wo möchten Sie sitzen?",seat_in:"Innen",seat_out:"Terrasse",n_taste:"Steak-Verkostung für 2",
+ dd_classic:"USA-Prime-Filet, Butterkartoffelpüree, cremige grüne Pfeffersauce",dd_sig:"Angus-Rib-Eye (Nagyberek), Parmesan-Trüffel-Pommes, Trüffeljus",dd_exp:"Wagyu vom Öko-Hof Faluvégi, Trüffel-Kartoffelpüree, Trüffeljus",dd_taste:"Filet von Charolais, USA und Uruguay",dd_tatar:"Rindertatar, geröstetes Brot, Gemüse",dd_gulyas:"Gulaschsuppe mit Racka-Schaffleisch",dd_pizza:"Neapolitanische Pizza mit Steak und Trüffel",dd_dessert:"Frittierte Tarhonya, Vanillesauce, Marmelade mit Aprikosenbrand aus Gönc"},
+pl:{mi_about:"Nowoczesne bistro skupione na stekach, z otwartą kuchnią, którą kieruje szef kuchni Tamás Riz – od 15 lat w Mirage. Steki z dojrzewającej wołowiny z węgierskich farm (Faluvégi, Hortobágyi Angus, Nagyberek) i od zagranicznych dostawców piecze się na węglu drzewnym w piecu Josper. Do tego długo dojrzewająca pizza neapolitańska, karta win do mięs, giny i koktajle.",
+ menu_h:"Polecane dania",dry:"Steki sezonowane na sucho 21 dni",unit:"Ft / 10 g",menu_note:"Wybór z aktualnego menu; ceny mogą się zmienić. Pełne menu: mirage-etterem.hu",
+ seat_q:"Gdzie chcesz usiąść?",seat_in:"W środku",seat_out:"Taras",n_taste:"Degustacja steków dla 2 osób",
+ dd_classic:"Polędwica USA Prime, maślane puree, kremowy sos z zielonego pieprzu",dd_sig:"Rib-eye Angus (Nagyberek), frytki z parmezanem i truflą, sos truflowy",dd_exp:"Wagyu z ekofarmy Faluvégi, puree truflowe, sos truflowy",dd_taste:"Polędwica Charolais, USA i Urugwaj",dd_tatar:"Tatar wołowy, grzanki, warzywa",dd_gulyas:"Zupa gulaszowa z baraniną racka",dd_pizza:"Pizza neapolitańska ze stekiem i truflą",dd_dessert:"Smażona tarhonya, sos waniliowy, dżem z morelówką z Gönc"},
+sk:{mi_about:"Moderné bistro zamerané na steaky s otvorenou kuchyňou, ktorú vedie šéfkuchár Tamás Riz – v Mirage varí už 15 rokov. Steaky z vyzretého hovädzieho z maďarských fariem (Faluvégi, Hortobágyi Angus, Nagyberek) a od zahraničných dodávateľov sa grilujú na drevenom uhlí v peci Josper. K tomu neapolská pizza z dlho kysnutého cesta, vínna karta k mäsu, giny a koktaily.",
+ menu_h:"Odporúčané jedlá",dry:"Steaky suchozrejúce 21 dní",unit:"Ft / 10 g",menu_note:"Výber z aktuálneho menu; ceny sa môžu zmeniť. Celé menu: mirage-etterem.hu",
+ seat_q:"Kde chcete sedieť?",seat_in:"Vnútri",seat_out:"Terasa",n_taste:"Ochutnávka steakov pre 2",
+ dd_classic:"Sviečková USA Prime, maslové zemiakové pyré, krémová omáčka zo zeleného korenia",dd_sig:"Angus rib-eye (Nagyberek), hranolky s parmezánom a hľuzovkou, hľuzovkový jus",dd_exp:"Wagyu z ekofarmy Faluvégi, hľuzovkové pyré, hľuzovkový jus",dd_taste:"Sviečková Charolais, USA a Uruguaj",dd_tatar:"Hovädzí tatarák, opečený chlieb, zelenina",dd_gulyas:"Guľášová polievka z baraniny racka",dd_pizza:"Neapolská pizza so steakom a hľuzovkou",dd_dessert:"Vyprážaná tarhoňa, vanilkový krém, lekvár s marhuľovicou z Gönc"},
+ro:{mi_about:"Un bistro contemporan axat pe steak, cu bucătărie deschisă, condus de bucătarul-șef Tamás Riz, care gătește la Mirage de 15 ani. Steak-urile din carne de vită maturată de la ferme maghiare (Faluvégi, Hortobágyi Angus, Nagyberek) și furnizori internaționali sunt gătite pe cărbune în cuptorul Josper. Alături: pizza napoletană cu aluat dospit îndelung, vinuri potrivite cărnii, gin și cocktailuri.",
+ menu_h:"Preparate recomandate",dry:"Steak-uri maturate uscat 21 de zile",unit:"Ft / 10 g",menu_note:"O selecție din meniul actual; prețurile se pot schimba. Meniul complet: mirage-etterem.hu",
+ seat_q:"Unde doriți să stați?",seat_in:"Înăuntru",seat_out:"Terasă",n_taste:"Degustare de steak pentru 2",
+ dd_classic:"Mușchi USA Prime, piure de cartofi cu unt, sos cremos de piper verde",dd_sig:"Rib-eye Angus (Nagyberek), cartofi prăjiți cu parmezan și trufe, jus de trufe",dd_exp:"Wagyu de la ferma ecologică Faluvégi, piure cu trufe, jus de trufe",dd_taste:"Mușchi Charolais, SUA și Uruguay",dd_tatar:"Tartar de vită, pâine prăjită, legume",dd_gulyas:"Gulaș cu carne de oaie racka",dd_pizza:"Pizza napoletană cu steak și trufe",dd_dessert:"Tarhonya prăjită, cremă de vanilie, gem cu pălincă de caise din Gönc"},
+uk:{mi_about:"Сучасне бістро зі стейками та відкритою кухнею, яку очолює шеф-кухар Тамаш Різ – він готує в Mirage вже 15 років. Стейки з витриманої яловичини угорських ферм (Faluvégi, Hortobágyi Angus, Nagyberek) і закордонних постачальників смажать на деревному вугіллі в печі Josper. А також неаполітанська піца довгої ферментації, вина до м'яса, джин і коктейлі.",
+ menu_h:"Рекомендовані страви",dry:"Стейки сухої витримки 21 день",unit:"Ft / 10 г",menu_note:"Добірка з актуального меню; ціни можуть змінюватися. Повне меню: mirage-etterem.hu",
+ seat_q:"Де ви хочете сидіти?",seat_in:"У залі",seat_out:"Тераса",n_taste:"Дегустація стейків на двох",
+ dd_classic:"Вирізка USA Prime, вершкове картопляне пюре, соус із зеленого перцю",dd_sig:"Рібай Angus (Nagyberek), картопля фрі з пармезаном і трюфелем, трюфельний жус",dd_exp:"Вагю з екоферми Faluvégi, трюфельне пюре, трюфельний жус",dd_taste:"Вирізка Charolais, США та Уругвай",dd_tatar:"Тартар із яловичини, грінки, овочі",dd_gulyas:"Гуляш із баранини породи ракка",dd_pizza:"Неаполітанська піца зі стейком і трюфелем",dd_dessert:"Смажена тархоня, ванільний крем, джем з абрикосовою паленкою з Генца"}
+};
+for (const l in X) Object.assign(L[l], X[l]);
+const DISHES = [["Mirage Classic","classic",39900],["Mirage Signature","sig",42900],["Mirage Experience","exp",59900],["@n_taste","taste",39900],["Mirage Signature tatár","tatar",6990],["Mirage Signature gulyás","gulyas",3190],["Mirage Signature pizza","pizza",5990],["Mirage Signature desszert","dessert",3290]];
+
+/* ---------------- helpers ---------------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lang = C.defaultLang;
+const t = (k,p) => esc((L[lang][k] ?? L.en[k] ?? k)).replace("{p}",p||"");
+const loc = () => lang==="uk"?"uk-UA":lang==="hu"?"hu-HU":lang;
+const ft = n => n.toLocaleString("hu-HU").replace(/\s/g," ")+" Ft";
+const pad = n => String(n).padStart(2,"0");
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const hm = s => {const [h,m]=s.split(":").map(Number);return h*60+m};
+const hhmm = m => `${pad(Math.floor(m/60))}:${pad(m%60)}`;
+const at = (day,min) => {const d=new Date(day);d.setHours(0,0,0,0);d.setMinutes(min);return d};
+const localISO = d => `${ymd(d)}T${pad(d.getHours())}:${pad(d.getMinutes())}:00`;
+const wd = (i,f="long") => new Intl.DateTimeFormat(loc(),{weekday:f}).format(new Date(2026,10,29+i)); // 29 Nov 2026 = Sunday
+const dayRange = (a,b) => `${wd(a)} – ${wd(b)}`;
+
+/* Hotel Délibáb design system – arany egyvonalas piktogramok (viewBox 203×203) */
+const ICON = {
+info:`<circle cx="101.5" cy="101.5" r="100"/><path d="M117.3,138.8c-1.2-0.5-2.1-1.3-2.8-2.3c-0.6-1-0.9-2.3-0.9-3.8V81.9l-1-1l-31.4,1.7v4.7c1.3,0.1,2.7,0.4,4.3,0.9c1.6,0.5,2.7,1,3.5,1.5c1,0.7,1.9,1.6,2.6,2.7s1,2.4,1,3.9v37.3c0,1.6-0.3,2.9-0.8,3.8c-0.6,1-1.5,1.7-2.9,2.2c-0.8,0.3-1.7,0.5-2.8,0.6s-2.2,0.2-3.3,0.3v4.7h40.4v-4.7c-1.1-0.1-2.2-0.3-3.2-0.6C119.1,139.6,118.2,139.2,117.3,138.8z"/><path d="M101.4,69.6c3.4,0,6.4-1.1,8.9-3.4c2.5-2.3,3.7-5,3.7-8.3s-1.2-6-3.7-8.3s-5.4-3.5-8.9-3.5s-6.4,1.2-8.9,3.5s-3.7,5.1-3.7,8.3s1.2,6,3.7,8.3C95,68.5,97.9,69.6,101.4,69.6z"/>`,
+wellness:`<circle cx="101.5" cy="101.5" r="100"/><path d="M119.5,103.6c0-18.3-12-48.7-18.4-63.6C95.7,45.2,68.8,74.5,67,76.7C60.6,84.5,56.6,94.4,56.6,105.4c0,22.6,16.2,41.4,37.6,45.4C100.1,149.4,119.5,127.9,119.5,103.6"/><path d="M150.8,102.9c-0.6-10.6-4.8-20.2-11.3-27.6c-1.1-1.4-12.9-14.2-22.7-24.7c6.1,16,12.4,36.2,12.4,50.5c0,19.7-10.9,38.4-23.3,47.7c25.3-1.1,45.1-22.2,45.1-47.6C151,104.9,150.9,103.9,150.8,102.9"/>`,
+massage:`<circle cx="101.5" cy="101.5" r="100"/><path d="M125.7,126.7c8.2,0,14.8-6.6,14.8-14.8S133.9,97,125.7,97s-14.8,6.6-14.8,14.8S117.5,126.7,125.7,126.7z"/><path d="M75.8,99.1v6.7c0,5.8,2.1,9.4-12,9c-14-0.5-9.4-7.3-9.4-7.3s8-19.3,10.1-23.7c2.1-4.4,6.2-2.1,6.2-2.1l5.9,8.2l8.4,15.2l17.9,8.4"/><path d="M61.8,60.4c1,0.6,2.2,0.7,3.4,0.4c-0.1,0.8-0.2,1.6-0.2,2.4C65,71.4,71.6,78,79.8,78s14.8-6.6,14.8-14.8S88,48.4,79.8,48.4c-2.2,0-4.4,0.5-6.3,1.4c0.2-2.5-0.6-4.7-2.3-5.7c-2.9-1.7-7.4,0.6-10,5.1S58.8,58.7,61.8,60.4z"/><path d="M117.9,131.4c-4.4-4.1-11.5-10.7-11.5-10.7s-2.3-2.8-9.4-0.2c0,0-29.4,4.4-41.6,0.2c0,0-10.9-3.1-10.9,3.3M49,138.9c7.1,0,42.2,0.1,47-0.4c4.8-0.6,7.5-5.3,11.7-3c1.3,0.7,2.9,1.5,4.7,2.3l46.2,0.9"/><path d="M17.6,47.5l38.6,112.8c0,0,5.6,28,37.2,17.2s70.9-26.2,70.9-26.2s20.1-6.7,9.2-33.9C161.1,86.3,128.4,6.1,128.4,6.1"/>`,
+kulinaris:`<circle cx="101.5" cy="101.5" r="100"/><path d="M141.3,52.7c-5.9,0-11.3,2.5-15.1,6.5C125.4,47,115.4,37.4,103,37.4c-11.1,0-20.4,7.8-22.7,18.3c-3.8-3-8.6-4.7-13.8-4.7C54,51,43.8,61.2,43.8,73.7c0,11.2,8.2,20.5,18.9,22.3v48.7c0,9.8,7.9,17.7,17.7,17.7h18.2v-22.9l-7.9-3.6c0,0-6.3-44.2-11.6-53.1c0,0,18.7,13.9,19.7,43.5l4.3,1.5l4.1-1.5c1-29.6,17.4-43.3,17.4-43.3c-5.3,8.8-10.1,53.1-10.1,53.1l-6.9,3.8v22.5h14.7c9.8,0,17.7-7.9,17.7-17.7V94.5c0.5,0,1,0.1,1.5,0.1c11.6,0,20.9-9.4,20.9-20.9S152.9,52.7,141.3,52.7z"/>`,
+gyogy:`<circle cx="101.5" cy="101.5" r="100"/><path d="M103.6,71.1h-1.1c-14-25.9-61.8-25.4-59.8,14.1l0.2,0.3c8.1,8.6,22.1,20.2,39,20.2h0.5c12.5-0.2,20.3-5.3,28.7-10.8c8.1-5.3,16.4-10.8,28.6-10.8c9.9,0,17.7,2.1,23.6,4.9c0.2-1.3,0.3-2.6,0.4-3.8C166.3,44.6,115.5,44.6,103.6,71.1"/><path d="M115.4,104.7c-8.5,5.6-18.2,11.9-33,12.1c-0.2,0-0.4,0-0.6,0c-14.7,0-27.2-7.1-36.3-14.6c12,34.3,57.5,62.4,57.5,62.4s46.9-28.9,58.2-64.3c-5.1-2.7-12.1-5-21.6-5S123.1,99.6,115.4,104.7"/>`,
+tanya:`<circle cx="101.5" cy="101.5" r="100"/><line x1="14.9" y1="107.4" x2="191.1" y2="107.4"/><path d="M18.3,117.6c0,0,125.6-6.4,162.4,22.2"/><path d="M22.9,131.6c0,0,98.6-3.1,136.3,38.3"/><path d="M29,144.9c0,0,44.4-0.5,88.8,43.4"/><line x1="17.2" y1="86.7" x2="66" y2="64.2"/><line x1="43.1" y1="106.8" x2="39.5" y2="79.2"/><line x1="63.2" y1="67" x2="63.2" y2="96.4"/><polygon points="56,97.4 72.9,97.4 72.9,107.1 55.9,106.5"/><polyline points="89.3,106.6 89.3,89.6 97.5,80.6 123.9,76.6 130.5,84.6 137.8,77.5 171.4,72.6 182.5,89.4 182.8,106.1"/><polyline points="169,78 159.3,90.3 131.2,92.3"/><polyline points="120.5,83.4 113.8,90.5 95.7,91.8"/>`,
+bor:`<circle cx="101.5" cy="101.5" r="100"/><path d="M29.2,52.7L47,114.1c0,0,3.2,14.6,16.9,10.8s11.6-14.5,10.2-19.8S56.5,44.6,56.5,44.6"/><line x1="43" y1="48.5" x2="85.9" y2="200.1"/><path d="M115.1,200.6l45.6-160.4c0,0,20.5,5.2-3.4,89.3c0,0-6,27.9-28.1,21.6"/><line x1="102.5" y1="103.7" x2="102.5" y2="172.5"/><line x1="93.5" y1="173.2" x2="110.7" y2="173.2"/><path d="M90.8,21.1h23c0,0,9.6,42.9,9.6,60.4s-10.9,22.3-20.8,22.3s-20-8.4-19.7-21.5S90.8,21.1,90.8,21.1z"/><line x1="102.5" y1="63.6" x2="121.2" y2="63.6"/><circle cx="106.7" cy="46.8" r="4"/><circle cx="110.4" cy="78.1" r="3.5"/><circle cx="97.9" cy="65.6" r="4"/><line x1="86.4" y1="63.2" x2="94.2" y2="63.2"/>`,
+ok:`<circle cx="101.5" cy="101.5" r="100"/><polyline points="160.5,63.6 83.3,141.3 56,104.9"/>`
+};
+const ic = k => `<svg class="ic" viewBox="0 0 203 203" aria-hidden="true">${ICON[k]}</svg>`;
+
+/* Saját helyszínek: Tuba Tanya és Villa Cuvée (tubatanya.hu, villacuvee.hu) */
+const P = {
+hu:{services:"Szolgáltatásaink",own:"Saját helyszíneink",ownk:"A Délibáb családjából",discover:"Fedezze fel",scan:"Olvassa be a QR-kódot a telefonjával",tel:"Telefon",
+ t_tuba:"Tuba Tanya",s_tuba:"Alföldi birtok a Hortobágy szélén, Hajdúszoboszló mellett",t_villa:"Villa Cuvée",s_villa:"Boutique borvilla Egerszalókon – következő pihenéséhez",
+ tu_intro:"Autentikus alföldi birtok Nagyhegyes határában, a Hortobágy közelében: öt hektárnyi természet, vidéki vendégszeretet és a magyar konyha ízei. A Mirage étterem konyhájába is innen érkezik több szezonális alapanyag.",
+ tu1:"Tuba Bistro",tu1d:"A tanya eredeti hangulata és hagyományos alföldi ízek",tu2:"Borospince",tu2d:"Válogatott magyar borok, borkóstolók",tu3:"Szállás",tu3d:"Vidéki hangulatú szobák és apartmanok a birtokon",tu4:"Rendezvények",tu4d:"Esküvők, családi ünnepek és céges események, akár 1000 főig",tu5:"Családi élmények",tu5d:"Állatsimogató, játszótér, kemencés kenyérlángos",
+ tu_note:"A tanyát előzetesen egyeztetett időpontban lehet meglátogatni. Kérdezze recepciónkat, szívesen segítünk.",
+ vc_intro:"Boutique borvilla Egerszalókon, a sódomb közelében: borvidéki hangulatú designszobák, reggeli, szauna és medence. Ideális választás pároknak és családoknak a következő kikapcsolódáshoz.",
+ vc1:"Designszobák",vc1d:"Fehér- és vörösbor-ihletésű szobák, családi szobák, apartmanok",vc2:"Wellness",vc2d:"Finn szauna és kültéri medence",vc3:"Családbarát",vc3d:"Beltéri játszóház a gyerekeknek",vc4:"Borvidék",vc4d:"Pincészetek és borkóstolók a közelben",vc5:"Rendezvények",vc5d:"Privát események és tréningek",
+ vc_note:"Foglaljon közvetlenül a Villa Cuvée oldalán, vagy kérdezze recepciónkat.",qr_tuba:"Tudjon meg többet a Tuba Tanyáról",qr_villa:"Foglaljon online a Villa Cuvée-ba"},
+en:{services:"Our services",own:"Our own venues",ownk:"From the Délibáb family",discover:"Discover",scan:"Scan the QR code with your phone",tel:"Phone",
+ t_tuba:"Tuba Tanya",s_tuba:"A Great Plain estate at the edge of the Hortobágy, near Hajdúszoboszló",t_villa:"Villa Cuvée",s_villa:"Boutique wine villa in Egerszalók – for your next getaway",
+ tu_intro:"An authentic Great Plain estate near Nagyhegyes and the Hortobágy: five hectares of nature, country hospitality and Hungarian flavours. Several seasonal ingredients of the Mirage restaurant come from here.",
+ tu1:"Tuba Bistro",tu1d:"The farm's original atmosphere and traditional regional flavours",tu2:"Wine cellar",tu2d:"Selected Hungarian wines and tastings",tu3:"Accommodation",tu3d:"Country-style rooms and apartments on the estate",tu4:"Events",tu4d:"Weddings, family celebrations and corporate events for up to 1,000 guests",tu5:"Family experiences",tu5d:"Petting zoo, playground, oven-baked flatbread",
+ tu_note:"Visits to the estate are by prior appointment. Please ask our reception – we are happy to help.",
+ vc_intro:"A boutique wine villa in Egerszalók, near the famous salt hill: wine-themed design rooms, breakfast, sauna and pool. Ideal for couples and families on their next break.",
+ vc1:"Design rooms",vc1d:"White- and red-wine inspired rooms, family rooms, apartments",vc2:"Wellness",vc2d:"Finnish sauna and outdoor pool",vc3:"Family-friendly",vc3d:"Indoor play house for children",vc4:"Wine country",vc4d:"Wineries and tastings nearby",vc5:"Events",vc5d:"Private events and training sessions",
+ vc_note:"Book directly on the Villa Cuvée website, or ask our reception.",qr_tuba:"Find out more about Tuba Tanya",qr_villa:"Book Villa Cuvée online"},
+de:{services:"Unsere Angebote",own:"Unsere eigenen Häuser",ownk:"Aus der Délibáb-Familie",discover:"Entdecken",scan:"Scannen Sie den QR-Code mit Ihrem Handy",tel:"Telefon",
+ t_tuba:"Tuba Tanya",s_tuba:"Landgut am Rand der Hortobágy, bei Hajdúszoboszló",t_villa:"Villa Cuvée",s_villa:"Boutique-Weinvilla in Egerszalók – für Ihren nächsten Urlaub",
+ tu_intro:"Ein authentisches Landgut der Tiefebene bei Nagyhegyes, nahe der Hortobágy: fünf Hektar Natur, ländliche Gastfreundschaft und ungarische Küche. Auch mehrere saisonale Zutaten des Restaurants Mirage stammen von hier.",
+ tu1:"Tuba Bistro",tu1d:"Ursprüngliche Hof-Atmosphäre und traditionelle Aromen",tu2:"Weinkeller",tu2d:"Ausgewählte ungarische Weine und Verkostungen",tu3:"Unterkunft",tu3d:"Zimmer und Apartments im Landhausstil",tu4:"Veranstaltungen",tu4d:"Hochzeiten, Familienfeste und Firmenevents bis 1.000 Gäste",tu5:"Familienerlebnisse",tu5d:"Streichelzoo, Spielplatz, Fladenbrot aus dem Holzofen",
+ tu_note:"Besichtigungen nur nach vorheriger Vereinbarung. Fragen Sie gern an unserer Rezeption.",
+ vc_intro:"Eine Boutique-Weinvilla in Egerszalók, nahe dem Salzhügel: Designzimmer im Weinstil, Frühstück, Sauna und Pool. Ideal für Paare und Familien für die nächste Auszeit.",
+ vc1:"Designzimmer",vc1d:"Weiß- und Rotwein-Themenzimmer, Familienzimmer, Apartments",vc2:"Wellness",vc2d:"Finnische Sauna und Außenpool",vc3:"Familienfreundlich",vc3d:"Indoor-Spielhaus für Kinder",vc4:"Weinregion",vc4d:"Weingüter und Verkostungen in der Nähe",vc5:"Veranstaltungen",vc5d:"Private Feiern und Trainings",
+ vc_note:"Buchen Sie direkt auf der Website der Villa Cuvée oder fragen Sie an der Rezeption.",qr_tuba:"Mehr über Tuba Tanya",qr_villa:"Villa Cuvée online buchen"},
+pl:{services:"Nasze usługi",own:"Nasze obiekty",ownk:"Z rodziny Délibáb",discover:"Odkryj",scan:"Zeskanuj kod QR telefonem",tel:"Telefon",
+ t_tuba:"Tuba Tanya",s_tuba:"Posiadłość na skraju Hortobágy, obok Hajdúszoboszló",t_villa:"Villa Cuvée",s_villa:"Butikowa willa winiarska w Egerszalók – na kolejny wypoczynek",
+ tu_intro:"Autentyczna posiadłość na Wielkiej Nizinie koło Nagyhegyes, blisko Hortobágy: pięć hektarów natury, wiejska gościnność i smaki kuchni węgierskiej. Stąd pochodzi też część sezonowych produktów restauracji Mirage.",
+ tu1:"Tuba Bistro",tu1d:"Oryginalny klimat gospodarstwa i tradycyjne smaki",tu2:"Piwnica win",tu2d:"Wybrane wina węgierskie i degustacje",tu3:"Noclegi",tu3d:"Pokoje i apartamenty w wiejskim stylu",tu4:"Wydarzenia",tu4d:"Wesela, uroczystości rodzinne i imprezy firmowe do 1000 osób",tu5:"Dla rodzin",tu5d:"Mini zoo, plac zabaw, podpłomyki z pieca",
+ tu_note:"Zwiedzanie posiadłości po wcześniejszym umówieniu. Chętnie pomoże nasza recepcja.",
+ vc_intro:"Butikowa willa winiarska w Egerszalók, niedaleko słynnego solnego wzgórza: designerskie pokoje w winnym klimacie, śniadanie, sauna i basen. Idealna dla par i rodzin na kolejny wypoczynek.",
+ vc1:"Pokoje design",vc1d:"Pokoje inspirowane winem białym i czerwonym, rodzinne, apartamenty",vc2:"Wellness",vc2d:"Sauna fińska i basen zewnętrzny",vc3:"Dla rodzin",vc3d:"Kryta sala zabaw dla dzieci",vc4:"Region winiarski",vc4d:"Winnice i degustacje w pobliżu",vc5:"Wydarzenia",vc5d:"Imprezy prywatne i szkolenia",
+ vc_note:"Rezerwuj bezpośrednio na stronie Villa Cuvée lub zapytaj w recepcji.",qr_tuba:"Więcej o Tuba Tanya",qr_villa:"Zarezerwuj Villa Cuvée online"},
+sk:{services:"Naše služby",own:"Naše vlastné miesta",ownk:"Z rodiny Délibáb",discover:"Objavte",scan:"Naskenujte QR kód mobilom",tel:"Telefón",
+ t_tuba:"Tuba Tanya",s_tuba:"Statok na okraji Hortobágy, pri Hajdúszoboszló",t_villa:"Villa Cuvée",s_villa:"Butiková vínna vila v Egerszalóku – na vašu ďalšiu dovolenku",
+ tu_intro:"Autentický statok na Veľkej maďarskej nížine pri Nagyhegyes, neďaleko Hortobágy: päť hektárov prírody, vidiecka pohostinnosť a chute maďarskej kuchyne. Odtiaľto pochádzajú aj viaceré sezónne suroviny reštaurácie Mirage.",
+ tu1:"Tuba Bistro",tu1d:"Pôvodná atmosféra statku a tradičné chute",tu2:"Vínna pivnica",tu2d:"Vybrané maďarské vína a degustácie",tu3:"Ubytovanie",tu3d:"Izby a apartmány vo vidieckom štýle",tu4:"Podujatia",tu4d:"Svadby, rodinné oslavy a firemné akcie až do 1000 osôb",tu5:"Pre rodiny",tu5d:"Mini zoo, ihrisko, langoš z pece",
+ tu_note:"Prehliadka statku je možná po predchádzajúcej dohode. Radi pomôžeme na recepcii.",
+ vc_intro:"Butiková vínna vila v Egerszalóku, neďaleko slávneho soľného kopca: dizajnové izby vo vínnom štýle, raňajky, sauna a bazén. Ideálna pre páry a rodiny na ďalší oddych.",
+ vc1:"Dizajnové izby",vc1d:"Izby inšpirované bielym a červeným vínom, rodinné izby, apartmány",vc2:"Wellness",vc2d:"Fínska sauna a vonkajší bazén",vc3:"Pre rodiny",vc3d:"Vnútorná herňa pre deti",vc4:"Vinársky kraj",vc4d:"Vinárstva a degustácie v okolí",vc5:"Podujatia",vc5d:"Súkromné akcie a školenia",
+ vc_note:"Rezervujte priamo na stránke Villa Cuvée alebo sa opýtajte na recepcii.",qr_tuba:"Viac o Tuba Tanya",qr_villa:"Rezervujte Villa Cuvée online"},
+ro:{services:"Serviciile noastre",own:"Locațiile noastre",ownk:"Din familia Délibáb",discover:"Descoperiți",scan:"Scanați codul QR cu telefonul",tel:"Telefon",
+ t_tuba:"Tuba Tanya",s_tuba:"Domeniu la marginea Hortobágy, lângă Hajdúszoboszló",t_villa:"Villa Cuvée",s_villa:"Vilă viticolă boutique în Egerszalók – pentru următoarea vacanță",
+ tu_intro:"Un domeniu autentic din Câmpia Maghiară, lângă Nagyhegyes și Hortobágy: cinci hectare de natură, ospitalitate rurală și gusturile bucătăriei maghiare. De aici provin și mai multe ingrediente de sezon ale restaurantului Mirage.",
+ tu1:"Tuba Bistro",tu1d:"Atmosfera originală a fermei și gusturi tradiționale",tu2:"Cramă",tu2d:"Vinuri maghiare selecte și degustări",tu3:"Cazare",tu3d:"Camere și apartamente în stil rustic",tu4:"Evenimente",tu4d:"Nunți, sărbători de familie și evenimente corporate de până la 1.000 de persoane",tu5:"Pentru familii",tu5d:"Mini zoo, loc de joacă, lipii coapte în cuptor",
+ tu_note:"Vizitarea domeniului se face doar cu programare. Recepția noastră vă ajută cu plăcere.",
+ vc_intro:"O vilă viticolă boutique în Egerszalók, lângă celebrul deal de sare: camere design inspirate de vin, mic dejun, saună și piscină. Ideală pentru cupluri și familii, pentru următoarea relaxare.",
+ vc1:"Camere design",vc1d:"Camere inspirate de vinul alb și roșu, camere de familie, apartamente",vc2:"Wellness",vc2d:"Saună finlandeză și piscină exterioară",vc3:"Pentru familii",vc3d:"Loc de joacă interior pentru copii",vc4:"Regiune viticolă",vc4d:"Crame și degustări în apropiere",vc5:"Evenimente",vc5d:"Evenimente private și traininguri",
+ vc_note:"Rezervați direct pe site-ul Villa Cuvée sau întrebați la recepție.",qr_tuba:"Aflați mai multe despre Tuba Tanya",qr_villa:"Rezervați online la Villa Cuvée"},
+uk:{services:"Наші послуги",own:"Наші власні локації",ownk:"З родини Délibáb",discover:"Дізнатися більше",scan:"Відскануйте QR-код телефоном",tel:"Телефон",
+ t_tuba:"Tuba Tanya",s_tuba:"Маєток на краю Гортобадя, поруч із Гайдусобосло",t_villa:"Villa Cuvée",s_villa:"Бутик-вілла у винному краї Егерсалок – для наступного відпочинку",
+ tu_intro:"Автентичний маєток Великої угорської рівнини біля Надьгедеша, поруч із Гортобадем: п'ять гектарів природи, сільська гостинність і смаки угорської кухні. Звідси надходить і частина сезонних продуктів ресторану Mirage.",
+ tu1:"Tuba Bistro",tu1d:"Справжня атмосфера хутора і традиційні смаки",tu2:"Винний льох",tu2d:"Добірні угорські вина та дегустації",tu3:"Проживання",tu3d:"Номери та апартаменти в сільському стилі",tu4:"Заходи",tu4d:"Весілля, сімейні свята й корпоративи до 1000 гостей",tu5:"Для родин",tu5d:"Контактний зоопарк, майданчик, коржі з печі",
+ tu_note:"Відвідати маєток можна за попереднім записом. Наша рецепція охоче допоможе.",
+ vc_intro:"Бутик-вілла в Егерсалоку, поблизу відомого соляного пагорба: дизайнерські номери у винному стилі, сніданок, сауна і басейн. Ідеально для пар і родин на наступний відпочинок.",
+ vc1:"Дизайнерські номери",vc1d:"Номери в стилі білого й червоного вина, сімейні номери, апартаменти",vc2:"Велнес",vc2d:"Фінська сауна та відкритий басейн",vc3:"Для родин",vc3d:"Критий ігровий будиночок для дітей",vc4:"Винний край",vc4d:"Винарні та дегустації поруч",vc5:"Заходи",vc5d:"Приватні події та тренінги",
+ vc_note:"Бронюйте безпосередньо на сайті Villa Cuvée або запитайте на рецепції.",qr_tuba:"Більше про Tuba Tanya",qr_villa:"Забронюйте Villa Cuvée онлайн"}
+};
+for (const l in P) Object.assign(L[l], P[l]);
+PHONE.tuba = "+36 30 300 2988"; PHONE.villa = "+36 21 3500 222";
+/* ---- galériák, térképvázlat, Villa Cuvée foglalás, magyar programajánló ---- */
+const GAL = {
+  wellness:["elmeny","wellness","gyogy","hero","szauna"], massage:["masszazs2","masszazs","elmeny"],
+  mirage:["steak","mirage","m_steak","m_kitchen","m_pizza"], dining:["kavezo","etterem","retro","steak"],
+  medi:["medi","gyogy","masszazs"], info:["hero","kavezo","wellness","etterem"],
+  tuba:["tuba_tile","tuba_hero","tuba_gastro","tuba_wine","tuba_events","tuba_eskuvo"],
+  villa:["villa_room","villa_pool","villa_bar","villa_sauna","villa_breakfast","villa_room2","villa_apt","villa_event","villa_room3"]
+};
+const Q = {
+hu:{vb_form:"Foglaljon közvetlenül itt, a Villa Cuvée foglalási rendszerében, vagy vigye magával a QR-kóddal.",vbook:"Villa Cuvée foglalás",vb_title:"Foglaljon a Villa Cuvée-be",vb_text:"Olvassa be a QR-kódot, és foglaljon közvetlenül a Villa Cuvée online foglalási oldalán. Kérdés esetén hívja a villát, vagy forduljon recepciónkhoz.",close:"Bezárás",approach:"Megközelítés",fromHotel:"a szállodától",approx:"kb.",
+ qr_villa:"Ismerje meg a Villa Cuvée-t",vc_note:"Foglaláshoz érintse meg a „Villa Cuvée foglalás” gombot, vagy kérdezze recepciónkat.",
+ tu_route:"Hajdúszoboszlóról a 3321-es úton Nagyhegyes felé; a MOL gáztelepnél, a 13-as kilométerkőnél jobbra.",vc_route:"A 3321-es és a 33-as úton, Hortobágyon, Tiszafüreden és Füzesabonyon át; Eger szomszédságában.",sketch:"Térképvázlat, nem méretarányos."},
+en:{vb_form:"Book right here in the Villa Cuvée booking system, or take it with you via the QR code.",vbook:"Book Villa Cuvée",vb_title:"Book your stay at Villa Cuvée",vb_text:"Scan the QR code and book directly on the Villa Cuvée booking page. For questions, call the villa or ask our reception.",close:"Close",approach:"Getting there",fromHotel:"from the hotel",approx:"approx.",
+ qr_villa:"Discover Villa Cuvée",vc_note:"To book, tap the “Book Villa Cuvée” button, or ask our reception.",
+ tu_route:"From Hajdúszoboszló take road 3321 towards Nagyhegyes; turn right at the MOL gas plant, at the 13 km marker.",vc_route:"Via roads 3321 and 33, through Hortobágy, Tiszafüred and Füzesabony; right next to Eger.",sketch:"Sketch map, not to scale."},
+de:{vb_form:"Buchen Sie direkt hier im Buchungssystem der Villa Cuvée oder nehmen Sie es per QR-Code mit.",vbook:"Villa Cuvée buchen",vb_title:"Buchen Sie die Villa Cuvée",vb_text:"Scannen Sie den QR-Code und buchen Sie direkt auf der Buchungsseite der Villa Cuvée. Bei Fragen rufen Sie die Villa an oder wenden sich an unsere Rezeption.",close:"Schließen",approach:"Anfahrt",fromHotel:"vom Hotel",approx:"ca.",
+ qr_villa:"Villa Cuvée entdecken",vc_note:"Zum Buchen tippen Sie auf „Villa Cuvée buchen“ oder fragen Sie an der Rezeption.",
+ tu_route:"Von Hajdúszoboszló auf der Straße 3321 Richtung Nagyhegyes; am MOL-Gaswerk beim Kilometerstein 13 rechts abbiegen.",vc_route:"Über die Straßen 3321 und 33, durch Hortobágy, Tiszafüred und Füzesabony; direkt neben Eger.",sketch:"Kartenskizze, nicht maßstabsgetreu."},
+pl:{vb_form:"Zarezerwuj od razu tutaj w systemie rezerwacji Villa Cuvée albo zabierz link przez kod QR.",vbook:"Rezerwacja Villa Cuvée",vb_title:"Zarezerwuj pobyt w Villa Cuvée",vb_text:"Zeskanuj kod QR i zarezerwuj bezpośrednio na stronie rezerwacji Villa Cuvée. W razie pytań zadzwoń do willi lub zapytaj w recepcji.",close:"Zamknij",approach:"Dojazd",fromHotel:"od hotelu",approx:"ok.",
+ qr_villa:"Poznaj Villa Cuvée",vc_note:"Aby zarezerwować, dotknij przycisku „Rezerwacja Villa Cuvée” lub zapytaj w recepcji.",
+ tu_route:"Z Hajdúszoboszló drogą 3321 w stronę Nagyhegyes; przy gazowni MOL, na 13. kilometrze w prawo.",vc_route:"Drogami 3321 i 33 przez Hortobágy, Tiszafüred i Füzesabony; tuż obok Egeru.",sketch:"Szkic mapy, nie w skali."},
+sk:{vb_form:"Rezervujte priamo tu v rezervačnom systéme Villa Cuvée, alebo si ho vezmite cez QR kód.",vbook:"Rezervácia Villa Cuvée",vb_title:"Rezervujte si Villa Cuvée",vb_text:"Naskenujte QR kód a rezervujte priamo na rezervačnej stránke Villa Cuvée. S otázkami zavolajte do vily alebo sa obráťte na recepciu.",close:"Zavrieť",approach:"Ako sa k nám dostanete",fromHotel:"od hotela",approx:"cca",
+ qr_villa:"Spoznajte Villa Cuvée",vc_note:"Na rezerváciu ťuknite na tlačidlo „Rezervácia Villa Cuvée“ alebo sa opýtajte na recepcii.",
+ tu_route:"Z Hajdúszoboszló po ceste 3321 smerom na Nagyhegyes; pri plynárni MOL na 13. kilometri doprava.",vc_route:"Po cestách 3321 a 33 cez Hortobágy, Tiszafüred a Füzesabony; hneď vedľa Egeru.",sketch:"Náčrt mapy, nie v mierke."},
+ro:{vb_form:"Rezervați chiar aici, în sistemul de rezervări Villa Cuvée, sau luați-l cu dvs. prin codul QR.",vbook:"Rezervare Villa Cuvée",vb_title:"Rezervați la Villa Cuvée",vb_text:"Scanați codul QR și rezervați direct pe pagina de rezervări Villa Cuvée. Pentru întrebări, sunați la vilă sau adresați-vă recepției.",close:"Închide",approach:"Cum ajungeți",fromHotel:"de hotel",approx:"aprox.",
+ qr_villa:"Descoperiți Villa Cuvée",vc_note:"Pentru rezervare, atingeți butonul „Rezervare Villa Cuvée” sau întrebați la recepție.",
+ tu_route:"Din Hajdúszoboszló pe drumul 3321 spre Nagyhegyes; la stația de gaz MOL, la kilometrul 13, la dreapta.",vc_route:"Pe drumurile 3321 și 33, prin Hortobágy, Tiszafüred și Füzesabony; chiar lângă Eger.",sketch:"Schiță de hartă, nu la scară."},
+uk:{vb_form:"Бронюйте просто тут у системі бронювання Villa Cuvée або візьміть посилання через QR-код.",vbook:"Бронювання Villa Cuvée",vb_title:"Забронюйте Villa Cuvée",vb_text:"Відскануйте QR-код і бронюйте безпосередньо на сторінці бронювання Villa Cuvée. З питаннями телефонуйте на віллу або звертайтеся на рецепцію.",close:"Закрити",approach:"Як дістатися",fromHotel:"від готелю",approx:"бл.",
+ qr_villa:"Дізнайтеся більше про Villa Cuvée",vc_note:"Щоб забронювати, торкніться кнопки «Бронювання Villa Cuvée» або запитайте на рецепції.",
+ tu_route:"З Гайдусобосло дорогою 3321 у напрямку Надьгедеш; біля газової станції MOL, на 13-му кілометрі, праворуч.",vc_route:"Дорогами 3321 і 33 через Гортобадь, Тисафюред і Фюзешабонь; поруч з Егером.",sketch:"Схема, не в масштабі."}
+};
+for (const l in Q) Object.assign(L[l], Q[l]);
+
+/* térképvázlat: [lat, lon] → arculati SVG */
+function mapSVG(m){
+  const W=1000,H=520,pad=70,ky=111,kx=111*Math.cos(47.6*Math.PI/180);
+  const all=Object.values(m.pts).map(p=>p.c);
+  const la=all.map(c=>c[0]),lo=all.map(c=>c[1]);
+  const x0=Math.min(...lo),x1=Math.max(...lo),y0=Math.min(...la),y1=Math.max(...la);
+  const s=Math.min((W-2*pad)/((x1-x0)*kx),(H-2*pad)/((y1-y0)*ky));
+  const ox=(W-(x1-x0)*kx*s)/2, oy=(H-(y1-y0)*ky*s)/2;
+  const P=c=>[ox+(c[1]-x0)*kx*s, oy+(y1-c[0])*ky*s];
+  const path=r=>r.map(k=>P(m.pts[k]?m.pts[k].c:k).map(v=>v.toFixed(1)).join(",")).join(" ");
+  const bar=Math.round(m.bar*s);
+  let g=`<svg class="map" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(m.label)}"><rect width="${W}" height="${H}" fill="#f4f1ec"/>`;
+  if (m.area){const [c,rx,ry,t]=m.area,[ax,ay]=P(c);g+=`<ellipse cx="${ax}" cy="${ay}" rx="${rx}" ry="${ry}" fill="rgba(200,161,90,.13)"/><text x="${ax}" y="${ay+6}" text-anchor="middle" class="mt-area">${esc(t)}</text>`;}
+  for (const r of m.roads) g+=`<polyline points="${path(r)}" class="mr"/>`;
+  g+=`<polyline points="${path(m.route)}" class="mroute"/>`;
+  for (const [k,p] of Object.entries(m.pts)){
+    const [x,y]=P(p.c), a=p.a||"start", dx=a==="end"?-18:a==="middle"?0:18, dy=p.dy??7;
+    if (p.t==="hotel") g+=`<circle cx="${x}" cy="${y}" r="17" fill="#24191c"/><circle cx="${x}" cy="${y}" r="6" fill="#c8a15a"/><text x="${x+dx*1.3}" y="${y+dy}" text-anchor="${a}" class="mt-big">${esc(p.n)}</text>`;
+    else if (p.t==="dest") g+=`<circle cx="${x}" cy="${y}" r="20" fill="#c8a15a" stroke="#24191c" stroke-width="3"/><circle cx="${x}" cy="${y}" r="6" fill="#24191c"/><text x="${x+dx*1.4}" y="${y+dy}" text-anchor="${a}" class="mt-big">${esc(p.n)}</text>`;
+    else if (p.n) g+=`<circle cx="${x}" cy="${y}" r="6" fill="#8e8680"/><text x="${x+dx}" y="${y+dy}" text-anchor="${a}" class="mt">${esc(p.n)}</text>`;
+  }
+  g+=`<g transform="translate(${W-60},60)"><path d="M0,-26 L9,8 L0,2 L-9,8Z" fill="#24191c"/><text y="32" text-anchor="middle" class="mt">${lang==="hu"?"É":"N"}</text></g>`;
+  g+=`<g transform="translate(40,${H-36})"><line x1="0" y1="0" x2="${bar}" y2="0" stroke="#24191c" stroke-width="3"/><line x1="0" y1="-8" x2="0" y2="8" stroke="#24191c" stroke-width="3"/><line x1="${bar}" y1="-8" x2="${bar}" y2="8" stroke="#24191c" stroke-width="3"/><text x="${bar+14}" y="7" class="mt">${m.bar} km</text></g>`;
+  return g+`</svg>`;
+}
+const MAPS = {
+  tuba:{label:"Hotel Délibáb – Tuba Tanya",bar:5,area:[[47.6,21.2],150,46,"Hortobágyi Nemzeti Park"],
+    pts:{hotel:{c:[47.443,21.392],n:"Hotel Délibáb",t:"hotel",a:"end"},tuba:{c:[47.497,21.372],n:"Tuba Tanya",t:"dest",a:"start"},
+      nh:{c:[47.539,21.346],n:"Nagyhegyes",a:"end"},db:{c:[47.531,21.624],n:"Debrecen",a:"middle",dy:-18},eb:{c:[47.471,21.490],n:"Ebes",a:"middle",dy:30},
+      hb:{c:[47.585,21.151],n:"Hortobágy",a:"middle",dy:30},j33:{c:[47.575,21.37]}},
+    roads:[["hotel","eb","db"],["db","j33","hb"]],route:["hotel","tuba","nh","j33"]},
+  villa:{label:"Hotel Délibáb – Villa Cuvée",bar:20,area:[[47.665,20.80],62,26,"Tisza-tó"],
+    pts:{hotel:{c:[47.443,21.392],n:"Hotel Délibáb",t:"hotel",a:"end",dy:40},vc:{c:[47.867,20.333],n:"Villa Cuvée",t:"dest",a:"start",dy:44},
+      eger:{c:[47.902,20.377],n:"Eger",a:"start",dy:-4},fa:{c:[47.751,20.411],n:"Füzesabony",a:"start",dy:24},tf:{c:[47.617,20.760],n:"Tiszafüred",a:"middle",dy:40},
+      hb:{c:[47.585,21.151],n:"Hortobágy",a:"middle",dy:-18},db:{c:[47.531,21.624],n:"Debrecen",a:"middle",dy:-18},
+      nh:{c:[47.539,21.346]},j33:{c:[47.575,21.37]}},
+    roads:[["db","j33"],["vc","eger","fa"]],route:["hotel","nh","j33","hb","tf","fa","vc"]}
+};
+
+/* modális ablak (Villa Cuvée foglalás, jelentkezési űrlap) */
+function modal(html, wide){ $(".mbox").classList.toggle("wide",!!wide); $("#mbody").innerHTML = html; $("#modal").classList.add("on"); }
+/* nagyított beágyazott űrlap: w = az űrlap eredeti szélessége, k = nagyítás */
+const FW = 1396, FH = 952;
+function frame(src, w, k, title){
+  const sc = Math.min(k, FW/w), h = Math.round(FH/sc);
+  return `<div class="fscale" style="width:${FW}px;height:${FH}px"><iframe title="${esc(title)}" src="${src}" style="width:${Math.round(FW/sc)}px;height:${h}px;transform:scale(${sc})" sandbox="allow-forms allow-scripts allow-same-origin allow-popups"></iframe></div>`;
+}
+function closeModal(){ $("#modal").classList.remove("on"); $("#mbody").innerHTML = ""; }
+function villaBook(){
+  modal(`<div class="mside"><img class="mlogo" src="img/villa_logo.png" alt=""><h2>${t("vb_title")}</h2><p>${t("vb_form")}</p>
+    <img class="qrbig" src="img/qr_villa_book.svg" alt=""><p>${t("scan")}</p><p class="u">book.villacuvee.hu</p><p>${t("tel")}: ${PHONE.villa}</p></div>
+    ${frame("https://book.villacuvee.hu/foglalas/kereses", 1160, 1.2, "Villa Cuvée")}`, true);
+}
+/* magyar nyelvű programajánló a Tuba Tanyán – jelentkezési határidő: 2026.12.10. 24:00 */
+const PROGRAM = {deadline:new Date(2026,11,11,0,0,0), form:"https://form.jotform.com/263162656838366"};
+const programOn = () => lang==="hu" && Date.now() < PROGRAM.deadline.getTime();
+function programCard(){
+  if (!programOn()) return "";
+  return `<div class="promo"><div class="pk">Programajánló · Tuba ÉlményPince</div>
+    <h2>Sauska Cuvée Vertikális Kóstoló</h2>
+    <p class="pd">2026. december 11., péntek, 20:00</p>
+    <p>Évvégi borkóstoló a Sauska pincészet régebbi évjárataiból és ritkán kóstolható boraiból. Házigazda: Sebastian Giraldo, a Sauska márkanagykövete, hatszoros magyar sommelier-bajnok. Nyolc bor, a Tokaj Pezsgő Brut Magnumtól a 2009–2015-ös cuvée-kig.</p>
+    <div class="pf"><span><b>29 900 Ft</b> / fő</span><span>Transzfer Debrecen – Ebes – Hajdúszoboszló útvonalon: 5 000 Ft / fő</span><span>Csak 18 éven felülieknek</span></div>
+    <div class="pa"><button class="btn gold big" data-form="1">Jelentkezem →</button><span class="dl">Jelentkezési határidő: <b>2026. december 10., 24:00</b></span></div></div>`;
+}
+function programForm(){
+  modal(`<div class="mside"><div class="pk" style="font:700 15px/1.3 var(--fs);letter-spacing:.2em;text-transform:uppercase;color:var(--arany)">Tuba ÉlményPince</div><h2 style="margin-top:12px">Sauska Cuvée Vertikális Kóstoló</h2>
+    <p class="pd">2026. december 11., 20:00</p><p>Jelentkezési határidő:<br><b>2026. december 10., 24:00</b></p>
+    <img class="qrbig" src="img/qr_sauska.svg" alt=""><p>Inkább a telefonján töltené ki? Olvassa be a QR-kódot.</p></div>
+    ${frame(PROGRAM.form, 790, 1.8, "Jelentkezés")}`, true);
+}
+
+
+/* ---------------- views ---------------- */
+const TILES = [
+  {id:"wellness",img:"wellness",ic:"wellness"},{id:"massage",img:"masszazs",book:1,ic:"massage"},{id:"mirage",img:"mirage",book:1,ic:"kulinaris"},
+  {id:"dining",img:"etterem",ic:"bor"},{id:"medi",img:"medi",ic:"gyogy"},{id:"info",img:"kavezo",ic:"info"}
+];
+const OWN = [{id:"tuba",img:"tuba_tile"},{id:"villa",img:"villa_pool"}];
+function renderHome(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
+  $("#langs").innerHTML = LANGS.map(l=>`<button class="lb${l===lang?" cur":""}" data-l="${l}">${esc(L[l].lang)}</button>`).join("");
+  $("#tiles").innerHTML = TILES.map(x=>`<button class="tile" data-go="${x.id}"><div class="ph"><img src="img/${x.img}.jpg" alt="">${x.book?`<span class="badge">${t("bookable")}</span>`:""}</div><div class="tx">${ic(x.ic)}<h2>${t("t_"+x.id)}</h2><p>${t("s_"+x.id)}</p></div></button>`).join("");
+  const km = {tuba:"8 km "+t("fromHotel"), villa:t("approx")+" 120 km "+t("fromHotel")};
+  $("#own").innerHTML = OWN.map(x=>`<div class="own" data-go="${x.id}" role="button" tabindex="0"><img class="bg" src="img/${x.img}.jpg" alt=""><div class="chips"><span class="chip">${km[x.id]}</span></div><div class="tx"><span class="k">${t("ownk")}</span><h2>${t("t_"+x.id)}</h2><p>${t("s_"+x.id)}</p><span class="go">${t("discover")} →</span></div>${x.id==="villa"?`<button class="btn gold vb" data-villa="1">${t("vbook")} →</button>`:""}${x.id==="tuba"&&programOn()?`<button class="btn gold vb" data-form="1">Sauska-kóstoló · dec. 11. →</button>`:""}</div>`).join("");
+  tick();
+}
+function card(title,meta,big){return `<div class="card"><b>${title}</b>${meta?`<div class="meta">${meta}</div>`:""}${big?`<div class="big">${big}</div>`:""}</div>`}
+const PAGES = {
+  wellness:{img:"elmeny",body:()=>`<p class="lead">${t("w_intro")}</p>
+    <h3>${t("pools")}</h3><div class="cards">
+      ${card(t("p1"),t("p1d"),"30–32 °C")}${card(t("p2"),t("p2d"),"32–34 · 36–38 °C")}
+      ${card(t("p3"),t("p3d"),"32–34 °C")}${card(t("p4"),t("p4d"),"18–20 °C")}</div>
+    <h3>${t("saunas")}</h3><div class="cards">
+      ${card(t("s1"),"14 "+t("people"),"70–100 °C")}${card(t("s2"),"10 "+t("people"),"40–50 °C")}
+      ${card(t("s3"),"10 "+t("people")+" · 90%+","40–50 °C")}${card(t("s4"),t("s4d"),"25–28 °C")}</div>
+    <h3>${t("hours")}</h3><dl class="hours"><dt>${t("wellness")}</dt><dd>${t("daily")} 08:00–20:00</dd><dt>${t("quiet")}</dt><dd>08:00–09:00 · 18:30–20:00</dd></dl>
+    <h3>${t("rules")}</h3><ul class="rules"><li>${t("r1")}</li><li>${t("r2")}</li><li>${t("r3")}</li></ul>`},
+  massage:{img:"masszazs2",cta:()=>`<button class="btn big gold" data-book="massage">${t("bookMassage")} →</button>`,body:()=>`<p class="lead">${t("m_intro")}</p>
+    ${MASSAGES.map(g=>`<h3>${t("cat_"+g.cat)}</h3>`+g.items.map(m=>`<button class="tr" data-book="massage" data-treat="${esc(m[0])}"><span class="n">${esc(m[0])}</span><span class="d">${m[1]} ${t("min")}</span><span class="p">${ft(m[2])}</span><span class="go">${t("book")}</span></button>`).join("")).join("")}
+    <p class="note">${t("m_rule")}</p>`},
+  mirage:{img:"steak",cta:()=>`<button class="btn big gold" data-book="table">${t("bookTable")} →</button>`,body:()=>`<p class="lead">${t("mi_intro")}</p>
+    <div class="cards">${card(t("hours"),dayRange(3,6),"12:00–22:00")}${card("Mirage",C.restaurant.capacity+" "+t("seats"),esc(PHONE.mirage))}</div>
+    <p class="about">${t("mi_about")}</p>
+    <div class="strip"><img src="img/m_steak.jpg" alt=""><img src="img/m_kitchen.jpg" alt=""><img src="img/m_pizza.jpg" alt=""></div>
+    <h3>${t("menu_h")}</h3>
+    ${DISHES.map(d=>`<div class="tr"><span class="n">${d[0][0]==="@"?t(d[0].slice(1)):esc(d[0])}<span class="d">${t("dd_"+d[1])}</span></span><span class="p">${ft(d[2])}</span></div>`).join("")}
+    <div class="tr"><span class="n">${t("dry")}<span class="d">Picanha · T-bone · Tomahawk · Rib-eye · Wagyu A5</span></span><span class="p">890–2490 ${t("unit")}</span></div>
+    <p class="note">${t("menu_note")}</p>
+    <img class="wide" src="img/mirage.jpg" alt="">`},
+  dining:{img:"kavezo",body:()=>`
+    <div class="venue"><img src="img/etterem.jpg" alt=""><div class="vt"><b>${t("d1")}</b><p>${t("d1d")}</p><div class="h">${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00</div></div></div>
+    <div class="venue"><img src="img/steak.jpg" alt=""><div class="vt"><b>Mirage à la carte</b><p>${t("s_mirage")}</p><div class="h">${dayRange(3,6)} 12:00–22:00</div><button class="btn gold" style="margin-top:14px" data-book="table">${t("bookTable")} →</button></div></div>
+    <div class="venue"><img src="img/kavezo.jpg" alt=""><div class="vt"><b>${t("d2")}</b><p>${t("d2d")}</p><div class="h">${t("daily")} 07:00–22:00</div></div></div>
+    <div class="venue"><img src="img/retro.jpg" alt=""><div class="vt"><b>${t("d3")}</b><p>${t("d3d")}</p><div class="h">${wd(5)}, ${wd(6)} 19:30–24:00</div></div></div>
+    <div class="venue solo"><div class="vt"><b>${t("d4")}</b><p>${t("d4d")}</p><div class="h">${t("seasonal")}</div></div></div>`},
+  medi:{img:"medi",body:()=>`<p class="lead">${t("me_intro")}</p>
+    <div class="cards">${card(t("me1"),t("me1d"),ft(6700))}${card(t("me2"),"30 "+t("min"),ft(13350))}${card(t("me3"),"",ft(11150))}${card(t("me4"),"",ft(27800))}</div>
+    <h3>${t("hours")}</h3><dl class="hours"><dt>MediClinic</dt><dd>${dayRange(2,6)} 09:00–17:00</dd>
+    <dt>${t("rheum")}</dt><dd>${wd(1)} 10–16 · ${wd(2)} 13–17 · ${wd(4)} 10–16 · ${wd(5)} 10–14</dd></dl>
+    <p class="note">${t("me_book")}</p>`},
+  info:{img:"hero",body:()=>`<dl class="hours" style="font-size:28px;gap:18px 40px">
+    <dt>${t("i_address")}</dt><dd>H-4200 Hajdúszoboszló, József Attila u. 5–7.</dd>
+    <dt>${t("i_reception")}</dt><dd>${PHONE.reception}</dd>
+    <dt>${t("i_bookingH")}</dt><dd>${PHONE.booking} · ${dayRange(1,6)} 08:00–16:30</dd>
+    <dt>${t("i_mirage")}</dt><dd>${PHONE.mirage}</dd>
+    <dt>${t("i_email")}</dt><dd>info@hoteldelibab.hu</dd>
+    <dt>${t("wellness")}</dt><dd>${t("daily")} 08:00–20:00</dd>
+    <dt>MediClinic</dt><dd>${dayRange(2,6)} 09:00–17:00</dd></dl>
+    <p class="note">${t("i_pay")}</p>`}
+};
+PAGES.tuba = {img:"tuba_tile",body:()=>`${programCard()}<p class="lead">${t("tu_intro")}</p>
+    ${[["kulinaris",1],["bor",2],["tanya",3],["info",4],["tanya",5]].map(([k,i])=>`<div class="feat">${ic(k)}<b>${t("tu"+i)}</b><span>${t("tu"+i+"d")}</span></div>`).join("")}
+    <h3>${t("approach")}</h3><div class="dist" style="margin-top:0"><b>8 km</b><span>${t("fromHotel")}</span></div><p class="route">${t("tu_route")}</p>${mapSVG(MAPS.tuba)}<p class="note" style="margin-top:8px">${t("sketch")}</p>
+    <div class="qr"><img src="img/qr_tuba.svg" alt=""><div><b>${t("qr_tuba")}</b><p>${t("scan")}</p><p class="u">tubatanya.hu</p><p>${t("tel")}: ${PHONE.tuba}</p></div></div>
+    <p class="note">${t("tu_note")}</p>`};
+PAGES.villa = {img:"villa_room",logo:"villa_logo.png",body:()=>`<p class="lead">${t("vc_intro")}</p>
+    ${[["bor",1],["wellness",2],["info",3],["bor",4],["kulinaris",5]].map(([k,i])=>`<div class="feat">${ic(k)}<b>${t("vc"+i)}</b><span>${t("vc"+i+"d")}</span></div>`).join("")}
+    <h3>${t("approach")}</h3><div class="dist" style="margin-top:0"><b>${t("approx")} 120 km</b><span>${t("fromHotel")}</span></div><p class="route">${t("vc_route")}</p>${mapSVG(MAPS.villa)}<p class="note" style="margin-top:8px">${t("sketch")}</p>
+    <div class="qr"><img src="img/qr_villa.svg" alt=""><div><b>${t("qr_villa")}</b><p>${t("scan")}</p><p class="u">villacuvee.hu</p><p>${t("tel")}: ${PHONE.villa}</p></div></div>
+    <p class="note">${t("vc_note")}</p>`};
+let page = null, galTimer = null;
+function buildGal(list){
+  const g=$("#gal");
+  g.innerHTML = list.map(n=>`<img src="img/${n}.jpg" alt="">`).join("");
+  $("#gnav").innerHTML = list.length>1 ? `<button class="ga" data-gal="-1">‹</button>`+list.map((_,i)=>`<button class="dot${i?"":" on"}" data-goto="${i}"></button>`).join("")+`<button class="ga" data-gal="1">›</button>` : "";
+  g.scrollLeft = 0;
+  g.onscroll = ()=>{ const i=Math.round(g.scrollLeft/g.clientWidth); document.querySelectorAll("#gnav .dot").forEach((d,k)=>d.classList.toggle("on",k===i)); };
+  clearInterval(galTimer);
+  if (list.length>1) galTimer = setInterval(()=>galStep(1), 6000);
+}
+function galStep(d, abs){
+  const g=$("#gal"), n=g.children.length; if(!n) return;
+  let i = abs!=null ? abs : Math.round(g.scrollLeft/g.clientWidth)+d;
+  if (i>=n) i=0; if (i<0) i=n-1;
+  g.scrollTo({left:i*g.clientWidth, behavior:"smooth"});
+}
+function show(id){
+  page = id;
+  for (const v of ["#home","#detail"]) $(v).classList.remove("on");
+  if (!id){ clearInterval(galTimer); renderHome(); $("#home").classList.add("on"); return; }
+  const p = PAGES[id];
+  $("#dTitle").innerHTML = t("t_"+id);
+  buildGal(GAL[id] || [p.img]);
+  $("#detail .vbtn").innerHTML = t("vbook")+" →"; $("#detail .vbtn").style.display = id==="villa" ? "" : "none";
+  $("#dCta").innerHTML = (p.cta ? p.cta() : "");
+  $(".photo .plogo")?.remove(); $(".photo").classList.toggle("haslogo",!!p.logo); if (p.logo) $(".photo").insertAdjacentHTML("afterbegin",`<img class="plogo" src="img/${p.logo}" alt="">`);
+  $("#dBody").innerHTML = p.body();
+  $("#mini").innerHTML = LANGS.map(l=>`<button class="${l===lang?"cur":""}" data-l="${l}">${l}</button>`).join("");
+  document.querySelectorAll("#detail [data-t], #modal [data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
+  void $("#detail").offsetWidth; $("#detail").classList.add("on"); $("#dBody").scrollTop = 0; $("#bBody").scrollTop = 0;
+}
+function setLang(l){ lang=l; if(bk) renderBook(); show(page); }
+
+/* ---------------- TeamUp ---------------- */
+const API = "https://api.teamup.com/";
+async function tu(path, opt={}){
+  const r = await fetch(API + C.teamup.calendarKey + path, {...opt, headers:{"Teamup-Token":C.teamup.apiKey,"Content-Type":"application/json"}});
+  if (!r.ok) throw new Error("TeamUp "+r.status+" "+(await r.text()).slice(0,200));
+  return r.json();
+}
+function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return ()=>((h=Math.imul(h^(h>>>13),1597334677))>>>0)/4294967296}
+async function events(day, subIds, kind){
+  if (DEMO){ // believable fake load, stable per day
+    const r = hash(ymd(day)+kind), out=[];
+    if (kind==="table"){
+      for(let m=hm("12:00"); m<=hm("20:00"); m+=30){ const n = Math.floor(r()*(m>=hm("18:00")?7:3)); for(let i=0;i<n;i++) out.push({subcalendar_ids:subIds,start:at(day,m),end:at(day,m+120),title:(2+Math.floor(r()*5))+" fő"}); }
+    } else subIds.forEach(id=>{ for(let m=hm("10:00"); m<hm("19:00"); m+=30){ if(r()<.25){ const len=30+Math.floor(r()*3)*30; out.push({subcalendar_ids:[id],start:at(day,m),end:at(day,m+len),title:"demo"}); m+=len; } } });
+    await new Promise(res=>setTimeout(res,350));
+    return out;
+  }
+  const q = `?startDate=${ymd(day)}&endDate=${ymd(day)}` + subIds.map(id=>`&subcalendarId[]=${id}`).join("");
+  const j = await tu("/events"+q);
+  return (j.events||[]).map(e=>({...e,start:new Date(e.start_dt),end:new Date(e.end_dt)}));
+}
+const overlaps = (e,s,en) => e.start < en && e.end > s;
+const partyOf = e => { const m = String(e.title||"").match(/(\d+)\s*(fő|fo|f\b|pax|pers|szem|guests?)/i) || String(e.title||"").match(/^\s*(\d{1,2})\b/); return m ? +m[1] : C.restaurant.defaultParty; };
+const leadOk = s => s - Date.now() >= C.minLeadMinutes*60000;
+
+async function slotsFor(b){
+  if (b.kind==="table"){
+    const R=C.restaurant, ev=await events(b.day,[R.subcalendarId],"table"), out=[];
+    for(let m=hm(R.firstSeating); m<=hm(R.lastSeating); m+=R.step){
+      const s=at(b.day,m), e=at(b.day,m+R.duration);
+      const used = ev.filter(x=>overlaps(x,s,e)).reduce((a,x)=>a+partyOf(x),0);
+      out.push({m, ok: leadOk(s) && used + b.party <= R.capacity});
+    }
+    return out;
+  }
+  const M=C.massage, ids = M.therapists.length ? M.therapists.map(x=>x.id) : [0];
+  const ev=await events(b.day,ids,"massage"), out=[];
+  for(let m=hm(M.open); m+b.treat[1] <= hm(M.close); m+=M.step){
+    const s=at(b.day,m), e=at(b.day,m+b.treat[1]+M.buffer);
+    const free = ids.find(id=>!ev.some(x=>(x.subcalendar_ids||[]).includes(id) && overlaps(x,s,e)));
+    out.push({m, ok: leadOk(s) && free!==undefined, therapist: free});
+  }
+  return out;
+}
+async function submit(b){
+  const fresh = await slotsFor(b), sl = fresh.find(x=>x.m===b.time);
+  if (!sl || !sl.ok) return "taken";
+  const s=at(b.day,b.time), isT=b.kind==="table";
+  const dur = isT ? C.restaurant.duration : b.treat[1];
+  const notes = `<p>Szoba: ${esc(b.room||"-")}<br>Telefon: ${esc(b.phone||"-")}<br>Nyelv: ${lang.toUpperCase()}${b.note?`<br>Megjegyzés: ${esc(b.note)}`:""}<br><i>Kioszkról foglalva</i></p>`;
+  const body = {
+    subcalendar_ids:[isT ? C.restaurant.subcalendarId : sl.therapist],
+    start_dt: localISO(s), end_dt: localISO(new Date(s.getTime()+dur*60000)), tz: C.teamup.tz, all_day:false,
+    title: isT ? `${b.party} fő${seats().length>1&&b.seat==="terrace"?" (terasz)":""} – ${b.name}${b.room?` (${b.room})`:""}` : `${b.treat[0]} – ${b.name}${b.room?` (${b.room})`:""}`,
+    who: b.name, location: isT ? "Mirage à la carte" : "Wellness", notes
+  };
+  if (DEMO){ console.log("DEMO TeamUp POST", body); await new Promise(r=>setTimeout(r,600)); return "ok"; }
+  await tu("/events",{method:"POST",body:JSON.stringify(body)});
+  return "ok";
+}
+
+/* ---------------- booking flow ---------------- */
+let bk = null;
+const seats = () => C.restaurant.seating || ["inside"];
+const ALL = MASSAGES.flatMap(g=>g.items);
+function openBook(kind, treatName){
+  const treat = treatName ? ALL.find(m=>m[0]===treatName) : null;
+  bk = {kind, step:0, treat, party:2, seat:seats()[0], day:null, time:null, name:"", room:"", phone:"", note:"", consent:false, slots:null, msg:""};
+  bk.steps = kind==="table" ? ["party","date","time","details"] : ["treat","date","time","details"];
+  if (treat) bk.step = 1;
+  $("#book").classList.add("on");
+  renderBook();
+}
+function closeBook(){ bk=null; $("#book").classList.remove("on"); }
+function days(){
+  const out=[], d0=new Date(); d0.setHours(0,0,0,0);
+  const open = bk.kind==="table" ? C.restaurant.days : C.massage.days;
+  for(let i=0;i<C.bookingDaysAhead;i++){ const d=new Date(d0); d.setDate(d0.getDate()+i); out.push({d,i,open:open.includes(d.getDay())}); }
+  return out;
+}
+function stepLabel(s){
+  const b=bk; let v="";
+  if (s==="party" && b.step>0) v=b.party+" "+t("people")+(seats().length>1?" · "+t(b.seat==="terrace"?"seat_out":"seat_in"):"");
+  if (s==="treat" && b.treat) v=esc(b.treat[0]);
+  if (s==="date" && b.day) v=new Intl.DateTimeFormat(loc(),{month:"long",day:"numeric",weekday:"short"}).format(b.day);
+  if (s==="time" && b.time!=null) v=hhmm(b.time);
+  return v;
+}
+const KEY = {party:"st_party",treat:"st_treat",date:"st_date",time:"st_time",details:"st_details"};
+function renderBook(){
+  const b=bk, s=b.steps[b.step];
+  $("#bTitle").innerHTML = t(b.kind==="table"?"b_table":"b_massage");
+  $("#bSteps").innerHTML = b.done ? "" : b.steps.map((x,i)=>`<li class="${i===b.step?"cur":i<b.step?"done":""}"><i>${i<b.step?"✓":i+1}</i><span>${t(KEY[x])}<small>${i<b.step?stepLabel(x):""}</small></span></li>`).join("");
+  $("#demoNote").hidden = !DEMO; $("#demoNote").innerHTML = t("demo");
+  document.querySelectorAll("#book [data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
+  const prev=$("#bPrev"), next=$("#bNext");
+  prev.style.visibility = b.step>0 && !b.done ? "visible":"hidden";
+  next.style.display = "";
+  let h="";
+  if (b.done){
+    h = `<div class="okbox">${ic("ok")}
+      <div class="q" style="margin:0">${t("ok")}</div>
+      <dl class="sum">${b.kind==="table"?`<dt>${t("st_party")}</dt><dd>${stepLabel("party")}</dd>`:`<dt>${t("st_treat")}</dt><dd>${esc(b.treat[0])}</dd>`}
+      <dt>${t("st_date")}</dt><dd>${stepLabel("date")}</dd><dt>${t("st_time")}</dt><dd>${hhmm(b.time)}</dd><dt>${t("f_name")}</dt><dd>${esc(b.name)}</dd></dl>
+      <p class="msg" style="padding:0">${t("ok2")}</p></div>`;
+    next.innerHTML = t("finish"); next.className="btn big dark"; next.disabled=false; clearTimeout(b.auto); b.auto=setTimeout(()=>{ if(bk===b){ closeBook(); show(null); } },25000);
+  } else if (s==="party"){
+    h = `<div class="q">${t("q_party")}</div><div class="choices c5">${Array.from({length:C.restaurant.maxParty},(_,i)=>`<button class="ch${b.party===i+1?" sel":""}" data-party="${i+1}">${i+1}</button>`).join("")}</div>
+      ${seats().length>1?`<div class="q" style="font-size:36px;margin:40px 0 20px">${t("seat_q")}</div><div class="choices" style="grid-template-columns:repeat(2,minmax(0,360px))">${seats().map(x=>`<button class="ch slot${b.seat===x?" sel":""}" data-seat="${x}">${t(x==="terrace"?"seat_out":"seat_in")}</button>`).join("")}</div>`:""}
+      <p class="msg">${t("large",PHONE.mirage)}</p>`;
+  } else if (s==="treat"){
+    h = `<div class="q">${t("q_treat")}</div>` + ALL.map(m=>`<button class="tr${b.treat===m?" sel":""}" data-treat="${esc(m[0])}"><span class="n">${esc(m[0])}</span><span class="d">${m[1]} ${t("min")}</span><span class="p">${ft(m[2])}</span></button>`).join("");
+  } else if (s==="date"){
+    const f = new Intl.DateTimeFormat(loc(),{weekday:"short"}), fm=new Intl.DateTimeFormat(loc(),{month:"short"});
+    h = `<div class="q">${t("q_date")}</div><div class="choices c7">${days().map(x=>`<button class="ch${b.day&&+b.day===+x.d?" sel":""}" data-day="${x.i}" ${x.open?"":"disabled"}><small>${x.i===0?t("today"):x.i===1?t("tomorrow"):esc(f.format(x.d))}</small><span class="dn">${x.d.getDate()}</span><small>${x.open?esc(fm.format(x.d)):t("closed")}</small></button>`).join("")}</div>`;
+  } else if (s==="time"){
+    h = `<div class="q">${t("q_time")}</div>`;
+    if (!b.slots) h += `<p class="msg">${b.msg||t("loading")}</p>`;
+    else if (!b.slots.some(x=>x.ok)) h += `<p class="msg">${t("noslots")}</p>`;
+    else h += `<div class="choices c6">${b.slots.map(x=>`<button class="ch slot${x.ok?"":" full"}${b.time===x.m?" sel":""}" data-time="${x.m}" ${x.ok?"":"disabled"}>${hhmm(x.m)}</button>`).join("")}</div>`;
+    if (b.msg && b.slots) h += `<p class="msg err">${b.msg}</p>`;
+  } else if (s==="details"){
+    h = `<div class="q">${t("q_details")}</div><div class="form">
+      <label class="w">${t("f_name")}<input id="fName" autocomplete="off" value="${esc(b.name)}"></label>
+      <label>${t("f_room")}<input id="fRoom" inputmode="numeric" autocomplete="off" value="${esc(b.room)}"></label>
+      <label><span>${t("f_phone")} <small>(${t("optional")})</small></span><input id="fPhone" inputmode="tel" autocomplete="off" value="${esc(b.phone)}"></label>
+      <label class="w"><span>${t("f_note")} <small>(${t("optional")})</small></span><textarea id="fNote">${esc(b.note)}</textarea></label>
+      <label class="w chk"><input type="checkbox" id="fOk" ${b.consent?"checked":""}>${t("consent")}</label></div>
+      ${b.msg?`<p class="msg err">${b.msg}</p>`:""}`;
+  }
+  $("#bBody").innerHTML = h;
+  if (b.lastStep!==b.step+"/"+!!b.done){ $("#bBody").scrollTop=0; b.lastStep=b.step+"/"+!!b.done; }
+  if (!b.done){
+    next.innerHTML = s==="details" ? (b.busy?t("sending"):t("confirm"))+" →" : t("next")+" →";
+    next.className = "btn big " + (s==="details" ? "gold" : "dark");
+    next.disabled = !canNext();
+  }
+  if (s==="details" && !b.done){
+    const sync=()=>{b.name=$("#fName").value.trim();b.room=$("#fRoom").value.trim();b.phone=$("#fPhone").value.trim();b.note=$("#fNote").value.trim();b.consent=$("#fOk").checked;next.disabled=!canNext()};
+    $("#bBody").querySelectorAll("input,textarea").forEach(i=>i.addEventListener("input",sync)); $("#fOk").addEventListener("change",sync);
+  }
+}
+function canNext(){
+  const b=bk, s=b.steps[b.step];
+  if (b.busy) return false;
+  return s==="party" ? b.party>0 : s==="treat" ? !!b.treat : s==="date" ? !!b.day : s==="time" ? b.time!=null : (b.name.length>1 && b.consent);
+}
+async function loadSlots(){
+  const b=bk; b.slots=null; b.msg=""; renderBook();
+  try { const sl = await slotsFor(b); if (bk!==b) return; b.slots=sl; }
+  catch(e){ console.error(e); if (bk!==b) return; b.msg=t("netErr",PHONE.reception); }
+  renderBook();
+}
+async function nextStep(){
+  const b=bk;
+  if (b.done){ closeBook(); show(null); return; }
+  const s=b.steps[b.step];
+  if (s==="details"){
+    b.busy=true; b.msg=""; renderBook();
+    try {
+      const r = await submit(b);
+      b.busy=false;
+      if (r==="taken"){ b.msg=t("taken"); b.time=null; b.step=b.steps.indexOf("time"); renderBook(); loadSlots(); return; }
+      b.done=true;
+    } catch(e){ console.error(e); b.busy=false; b.msg=t("err",PHONE.reception); }
+    renderBook(); return;
+  }
+  b.step++;
+  if (b.steps[b.step]==="time"){ b.time=null; loadSlots(); } else renderBook();
+}
+
+/* ---------------- events ---------------- */
+document.addEventListener("click", e=>{
+  const x = e.target.closest("button,[data-go]"); if (!x) return;
+  const d = x.dataset;
+  if (d.close) return closeModal();
+  if (d.villa) return villaBook();
+  if (d.form) return programForm();
+  if (d.gal){ clearInterval(galTimer); return galStep(+d.gal); }
+  if (d.goto){ clearInterval(galTimer); return galStep(0,+d.goto); }
+  if (d.l) return setLang(d.l);
+  if (d.go) return show(d.go);
+  if (d.book) return openBook(d.book, d.treat);
+  if (!bk) return;
+  if (d.party){ bk.party=+d.party; renderBook(); }
+  else if (d.seat){ bk.seat=d.seat; renderBook(); }
+  else if (d.treat){ bk.treat=ALL.find(m=>m[0]===d.treat); bk.slots=null; renderBook(); }
+  else if (d.day){ const dd=days()[+d.day]; bk.day=dd.d; bk.time=null; bk.slots=null; renderBook(); }
+  else if (d.time){ bk.time=+d.time; bk.msg=""; renderBook(); }
+});
+$("#backBtn").onclick = ()=>show(null);
+$("#modal").addEventListener("click", e=>{ if (e.target.id==="modal") closeModal(); });
+$("#bClose").onclick = closeBook;
+$("#bPrev").onclick = ()=>{ if(bk.step>0){ bk.step--; bk.msg=""; if(bk.steps[bk.step]==="time") loadSlots(); else renderBook(); } };
+$("#bNext").onclick = nextStep;
+document.addEventListener("contextmenu", e=>e.preventDefault());
+
+/* idle reset */
+let idle;
+const poke = ()=>{ clearTimeout(idle); idle=setTimeout(()=>{ if(bk&&bk.busy) return poke(); closeModal(); closeBook(); lang=C.defaultLang; show(null); }, C.idleSeconds*1000); };
+["pointerdown","keydown","input"].forEach(ev=>document.addEventListener(ev,poke,{passive:true}));
+poke();
+
+/* távoli frissítés: a version.json változásakor, tétlen állapotban újratölt */
+let VER = null, lastTouch = Date.now();
+["pointerdown","keydown"].forEach(ev=>document.addEventListener(ev,()=>lastTouch=Date.now(),{passive:true}));
+async function checkVersion(){
+  try {
+    const r = await fetch("version.json?t="+Date.now(), {cache:"no-store"}); if (!r.ok) return;
+    const v = (await r.json()).version;
+    if (VER===null){ VER=v; $("#ver").textContent = "v "+v+(DEMO?" · demo":""); return; }
+    if (v!==VER && !bk && !$("#modal").classList.contains("on") && Date.now()-lastTouch > 60000) location.reload();
+  } catch(e) {}
+}
+checkVersion(); setInterval(checkVersion, 5*60000);
+if ("serviceWorker" in navigator && location.protocol==="https:") { try { navigator.serviceWorker.register("sw.js").catch(()=>{}); } catch(e) {} }
+
+/* clock */
+function tick(){
+  const n=new Date();
+  $("#clock").textContent = `${pad(n.getHours())}:${pad(n.getMinutes())}`;
+  $("#date").textContent = new Intl.DateTimeFormat(loc(),{weekday:"long",month:"long",day:"numeric"}).format(n);
+}
+setInterval(tick, 10000);
+
+/* scale the 1920×1080 stage to any screen */
+function fit(){ const s=Math.min(innerWidth/1920, innerHeight/1080), st=$("#stage"); st.style.transform=`scale(${s})`; st.style.left=(innerWidth-1920*s)/2+"px"; st.style.top=(innerHeight-1080*s)/2+"px"; }
+addEventListener("resize", fit); fit();
+
+renderHome();
+}
+</script>
+</body>
+</html>
