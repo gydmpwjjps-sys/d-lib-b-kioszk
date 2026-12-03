@@ -74,7 +74,7 @@ h1,h2,h3{margin:0;text-wrap:balance}
 .btn.big{height:92px;font-size:24px;padding:0 44px}
 .btn[disabled]{opacity:.35}
 .mini{display:flex;gap:6px}
-.mini button{width:62px;height:54px;border:1px solid var(--arany);font:700 17px/1 var(--fs);letter-spacing:.1em;text-transform:uppercase}
+.mini button{min-width:62px;padding:0 8px;height:54px;border:1px solid var(--arany);font:700 17px/1 var(--fs);letter-spacing:.1em;text-transform:uppercase}
 .mini button.cur{background:var(--bb);border-color:var(--bb);color:var(--krem)}
 .page{position:absolute;inset:112px 0 0 0;display:grid;grid-template-columns:720px 1fr;grid-template-rows:minmax(0,1fr)}
 .photo{position:relative;overflow:hidden;background:var(--bb)}
@@ -295,6 +295,8 @@ const MASSAGES = [
   {cat:"pamper",items:[["Mirage Dream Ritual",80,25900],["Choco Dream Ritual",30,11900],["Ultra Nourish Ritual",45,15900]]}
 ];
 const LANGS = ["hu","en","de","pl","sk","ro","uk"];
+// kijelzett nyelvkód (az ukránnál UKR, hogy ne keverjék össze az Egyesült Királysággal)
+const LCODE = {hu:"HU",en:"EN",de:"DE",pl:"PL",sk:"SK",ro:"RO",uk:"UKR"};
 const L = {
 hu:{lang:"Magyar",welcome:"Üdvözöljük a Hotel Délibábban",tagline:"Fedezze fel szolgáltatásainkat, és foglaljon néhány érintéssel.",back:"Vissza",cancel:"Mégsem",bookable:"Foglalható",daily:"Naponta",
 t_wellness:"Wellness Oázis",s_wellness:"Gyógyvíz, élménymedence, szaunák",t_massage:"Masszázs",s_massage:"Rituálék 20–80 percben",t_mirage:"Mirage à la carte",s_mirage:"Steak, kézműves pizza, show-konyha",t_dining:"Éttermek és bárok",s_dining:"Reggeli, vacsora, kávézó, bárok",t_medi:"Délibáb MediClinic",s_medi:"Gyógykezelések, reumatológia",t_info:"Információ",s_info:"Nyitvatartás és elérhetőség",
@@ -770,7 +772,7 @@ function show(id){
   $("#dCta").innerHTML = (p.cta ? p.cta() : "");
   $(".photo .plogo")?.remove(); $(".photo").classList.toggle("haslogo",!!p.logo); if (p.logo) $(".photo").insertAdjacentHTML("afterbegin",`<img class="plogo" src="img/${p.logo}" alt="">`);
   $("#dBody").innerHTML = p.body();
-  $("#mini").innerHTML = LANGS.map(l=>`<button class="${l===lang?"cur":""}" data-l="${l}">${l}</button>`).join("");
+  $("#mini").innerHTML = LANGS.map(l=>`<button class="${l===lang?"cur":""}" data-l="${l}">${LCODE[l]}</button>`).join("");
   document.querySelectorAll("#detail [data-t], #modal [data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
   void $("#detail").offsetWidth; $("#detail").classList.add("on"); $("#dBody").scrollTop = 0; $("#bBody").scrollTop = 0;
 }
@@ -826,7 +828,7 @@ async function submit(b){
   if (!sl || !sl.ok) return "taken";
   const s=at(b.day,b.time), isT=b.kind==="table";
   const dur = isT ? C.restaurant.duration : b.treat[1];
-  const notes = `<p>Szoba: ${esc(b.room||"-")}<br>Telefon: ${esc(b.phone||"-")}<br>Nyelv: ${lang.toUpperCase()}${b.note?`<br>Megjegyzés: ${esc(b.note)}`:""}<br><i>Kioszkról foglalva</i></p>`;
+  const notes = `<p>Szoba: ${esc(b.room||"-")}<br>Telefon: ${esc(b.phone||"-")}<br>Nyelv: ${LCODE[lang]}${b.note?`<br>Megjegyzés: ${esc(b.note)}`:""}<br><i>Kioszkról foglalva</i></p>`;
   const body = {
     subcalendar_ids:[isT ? C.restaurant.subcalendarId : sl.therapist],
     start_dt: localISO(s), end_dt: localISO(new Date(s.getTime()+dur*60000)), tz: C.teamup.tz, all_day:false,
