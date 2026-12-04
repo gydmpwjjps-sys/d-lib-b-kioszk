@@ -215,6 +215,38 @@ ul.rules li::marker{color:var(--arany)}
 .fscale{position:relative;overflow:hidden;background:#fff}
 .fscale iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#fff}
 .ver{margin-top:14px;text-align:center;font-size:12px;letter-spacing:.1em;color:rgba(244,241,236,.28)}
+.tile .pt{position:absolute;inset:0;background:var(--bb);display:flex;flex-direction:column;justify-content:center;padding:0 28px;color:var(--krem)}
+.tile .ptd{font:500 34px/1.1 var(--fc);letter-spacing:.04em}
+.tile .ptn{margin-top:10px;font-size:19px;color:var(--arany)}.tile .ptn b{font:700 30px/1 var(--fc);color:var(--krem)}
+.page.full{grid-template-columns:1fr}.page.full .photo{display:none}
+.page.full .content{padding:0;display:grid;grid-template-columns:400px 1fr;overflow:hidden}
+.pside{background:var(--krem);padding:32px 30px;overflow-y:auto;border-right:1px solid rgba(200,161,90,.5)}
+.ptabs{display:grid;gap:10px}
+.ptabs button{display:flex;align-items:center;gap:16px;height:84px;padding:0 18px;border:1px solid rgba(36,25,28,.15);font:500 26px/1 var(--fc);letter-spacing:.03em;text-align:left}
+.ptabs button .ic{width:48px;height:48px}
+.ptabs button.cur{background:var(--bb);color:var(--krem);border-color:var(--bb)}
+.pdays{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:26px}
+.pdays button,.pareas button{height:56px;border:1px solid rgba(36,25,28,.15);font:700 17px/1 var(--fs);letter-spacing:.04em;text-transform:capitalize}
+.pdays button.cur,.pareas button.cur{background:var(--bb);color:var(--krem);border-color:var(--bb)}
+.pareas{display:grid;gap:8px;margin-top:26px}
+.pupd{font-size:15px;color:var(--szoveg2);margin-top:22px}
+.pmain{overflow-y:auto;padding:36px 48px 60px}
+.pdh{font:500 40px/1.15 var(--fc);letter-spacing:.03em;margin-bottom:22px}.pdh::first-letter{text-transform:uppercase}
+.ev{display:grid;grid-template-columns:92px 56px 1fr auto;align-items:center;gap:20px;width:100%;text-align:left;background:var(--krem);padding:16px 22px;margin-bottom:10px}
+.ev .et{font:700 26px/1 var(--fc)}
+.ev .ic{width:52px;height:52px}
+.ev .en b{display:block;font:500 25px/1.25 var(--fc);letter-spacing:.02em}
+.ev .en small{display:block;font-size:18px;color:var(--szoveg2);margin-top:4px}
+.ech{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.ech i{font-style:normal;font:700 14px/1 var(--fs);letter-spacing:.08em;padding:8px 10px;border:1px solid rgba(200,161,90,.8);white-space:nowrap}
+.ech i.free{background:var(--arany);border-color:var(--arany)}
+.sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sg{display:grid;grid-template-columns:60px 1fr;gap:4px 18px;text-align:left;background:var(--krem);padding:20px 22px;align-items:start}
+.sg .ic{width:56px;height:56px;grid-row:span 3}
+.sg b{font:500 24px/1.2 var(--fc);letter-spacing:.02em}
+.sg small{font-size:17px;color:#9a7a3e;font-weight:700;letter-spacing:.04em}
+.sg span{font-size:18px;line-height:1.45;color:var(--szoveg2)}
+.qrsvg{width:230px;height:230px}.qrsvg svg{width:100%;height:100%}
 </style>
 </head>
 <body>
@@ -271,6 +303,7 @@ ul.rules li::marker{color:var(--arany)}
 </div>
 
 <script src="config.js" onerror="void 0"></script>
+<script src="qrcode.js"></script>
 <script>
 {
 /* ---------------- configuration ---------------- */
@@ -676,17 +709,92 @@ function programForm(){
 }
 
 
+/* ---------------- Programok és látnivalók ---------------- */
+Object.assign(ICON, {
+naptar:`<circle cx="101.5" cy="101.5" r="100"/><line x1="120.8" y1="51.5" x2="85.8" y2="51.5"/><path d="M75.7,51.5C63.2,51.5,53,61.7,53,74.2v54.7c0,12.5,10.2,22.7,22.7,22.7h54.7c12.5,0,22.7-10.1,22.7-22.7V74.2c0-12.5-10.1-22.7-22.7-22.7"/><line x1="81.4" y1="40.6" x2="81.4" y2="59.8"/><line x1="125.8" y1="40.2" x2="125.8" y2="59.4"/><rect x="62" y="82.8" width="11.6" height="11.6" rx="2.6"/><rect x="79.6" y="82.8" width="11.6" height="11.6" rx="2.6"/><rect x="97.1" y="82.8" width="11.6" height="11.6" rx="2.6"/><rect x="114.7" y="82.8" width="11.6" height="11.6" rx="2.6"/><rect x="132.2" y="82.8" width="11.6" height="11.6" rx="2.6"/><rect x="62" y="101.7" width="11.6" height="11.6" rx="2.6"/><rect x="79.5" y="101.7" width="11.6" height="11.6" rx="2.6"/><rect x="97" y="101.7" width="11.6" height="11.6" rx="2.6"/><rect x="114.6" y="101.7" width="11.6" height="11.6" rx="2.6"/><rect x="132.1" y="101.7" width="11.6" height="11.6" rx="2.6"/><rect x="62" y="120.7" width="11.6" height="11.6" rx="2.6"/><rect x="79.5" y="120.7" width="11.6" height="11.6" rx="2.6"/><rect x="97" y="120.7" width="11.6" height="11.6" rx="2.6"/>`,
+hely:`<polygon points="70.7,29.9 80,105.4 116.4,92.3"/><polygon points="84.2,117 129.9,179.3 120.6,103.8"/><circle cx="101.5" cy="101.5" r="100"/>`,
+zene:`<circle cx="101.5" cy="101.5" r="98.1"/><path d="M80.8,136.5V62.6l56.8-15.5V121"/><path d="M80.8,78.9l56.8-15.5"/><ellipse transform="matrix(0.9397 -0.342 0.342 0.9397 -43.4033 31.5385)" cx="67.7" cy="138.8" rx="13.5" ry="9.9"/><ellipse transform="matrix(0.9397 -0.342 0.342 0.9397 -34.6777 50.0351)" cx="124.5" cy="123.4" rx="13.5" ry="9.9"/>`,
+gyerek:`<path d="M119.6,132.3c-2.2-0.3-5.5-0.1-5.5-0.1l0.8-9.1c-16.2-0.4-27.8-17.3-27.8-39s13.4-39.8,29.9-39.8s29.9,17.9,29.9,39.8s-9.5,38.3-25.8,38.5c2.6,1.2,8.1,11.2,0.8,9.1C120.9,131.5,120.2,132.2,119.6,132.3c-0.8,2-1.8,6.1-0.6,11.6c0.8,3.4,2.7,5.4,5.1,7.8c3.2,3.2,7.1,7.3,8.8,16.1"/><path d="M119.8,163.7c-4.4-7.5-9.3-9.9-13.3-11.9c-2.9-1.4-5.3-2.6-7.1-5.5c-2.9-4.6-3.2-8.7-3.2-10.8c0.5-0.4,1.9-0.2,2.7-0.4c7.2-1.2,0-6.2-3.6-6.9c2.8-1.2,7.3-4.1,9.4-7.7"/><path d="M93.9,57.4c-8.6-7-20.7-7.5-28.8-4.6C49,58.6,42,80.4,49.5,101.6c7.3,20.4,25.4,32.8,41.1,28.5l0.5,7.2l0.3,0.3l4.8-2"/><circle cx="101.5" cy="101.5" r="100"/>`
+});
+const Z = {
+hu:{t_programs:"Programok és látnivalók",s_programs:"Ma a városban és a környéken",tab_ev:"Programok",tab_si:"Látnivalók",f_all:"Mind",f_near:"Környék (75 km)",ongoing:"Folyamatosan",free:"Ingyenes",upd:"Frissítve",noev:"Erre a napra nincs program a választott helyen.",todayN:"program ma",loadingP:"Programok betöltése…",src:"Források: hajduszoboszlo.hu, programturizmus.hu. A programok változhatnak, indulás előtt ellenőrizze a szervezőnél.",more:"Részletek a telefonján"},
+en:{t_programs:"What's on & sights",s_programs:"Today in town and nearby",tab_ev:"Events",tab_si:"Sights",f_all:"All",f_near:"Nearby (75 km)",ongoing:"Ongoing",free:"Free",upd:"Updated",noev:"No events on this day at the selected place.",todayN:"events today",loadingP:"Loading events…",src:"Sources: hajduszoboszlo.hu, programturizmus.hu. Events may change – please check with the organiser before setting off.",more:"Details on your phone"},
+de:{t_programs:"Veranstaltungen & Ausflugsziele",s_programs:"Heute in der Stadt und Umgebung",tab_ev:"Veranstaltungen",tab_si:"Ausflugsziele",f_all:"Alle",f_near:"Umgebung (75 km)",ongoing:"Laufend",free:"Kostenlos",upd:"Aktualisiert",noev:"An diesem Tag gibt es hier keine Veranstaltungen.",todayN:"Veranstaltungen heute",loadingP:"Veranstaltungen werden geladen…",src:"Quellen: hajduszoboszlo.hu, programturizmus.hu. Änderungen möglich – bitte vor Abfahrt beim Veranstalter prüfen.",more:"Details auf Ihrem Handy"},
+pl:{t_programs:"Wydarzenia i atrakcje",s_programs:"Dziś w mieście i okolicy",tab_ev:"Wydarzenia",tab_si:"Atrakcje",f_all:"Wszystko",f_near:"Okolica (75 km)",ongoing:"Trwające",free:"Bezpłatne",upd:"Aktualizacja",noev:"Tego dnia brak wydarzeń w wybranym miejscu.",todayN:"wydarzeń dziś",loadingP:"Wczytywanie wydarzeń…",src:"Źródła: hajduszoboszlo.hu, programturizmus.hu. Wydarzenia mogą się zmienić – sprawdź u organizatora przed wyjazdem.",more:"Szczegóły w telefonie"},
+sk:{t_programs:"Podujatia a pamätihodnosti",s_programs:"Dnes v meste a okolí",tab_ev:"Podujatia",tab_si:"Pamätihodnosti",f_all:"Všetko",f_near:"Okolie (75 km)",ongoing:"Prebieha",free:"Zadarmo",upd:"Aktualizované",noev:"V tento deň tu nie sú žiadne podujatia.",todayN:"podujatí dnes",loadingP:"Načítavajú sa podujatia…",src:"Zdroje: hajduszoboszlo.hu, programturizmus.hu. Podujatia sa môžu zmeniť – pred odchodom si to overte u organizátora.",more:"Podrobnosti v mobile"},
+ro:{t_programs:"Evenimente și obiective",s_programs:"Azi în oraș și împrejurimi",tab_ev:"Evenimente",tab_si:"Obiective",f_all:"Toate",f_near:"Împrejurimi (75 km)",ongoing:"În desfășurare",free:"Gratuit",upd:"Actualizat",noev:"Nu există evenimente în această zi în locul ales.",todayN:"evenimente azi",loadingP:"Se încarcă evenimentele…",src:"Surse: hajduszoboszlo.hu, programturizmus.hu. Evenimentele se pot schimba – verificați la organizator înainte de plecare.",more:"Detalii pe telefon"},
+uk:{t_programs:"Події та пам'ятки",s_programs:"Сьогодні в місті та поруч",tab_ev:"Події",tab_si:"Пам'ятки",f_all:"Усе",f_near:"Околиці (75 км)",ongoing:"Триває",free:"Безкоштовно",upd:"Оновлено",noev:"Цього дня тут немає подій.",todayN:"подій сьогодні",loadingP:"Завантаження подій…",src:"Джерела: hajduszoboszlo.hu, programturizmus.hu. Події можуть змінюватися – перевірте в організатора перед поїздкою.",more:"Деталі у вашому телефоні"}
+};
+for (const l in Z) Object.assign(L[l], Z[l]);
+
+let PROG = null, SIGHTS = [], pTab = "ev", pDay = 0, pArea = "all";
+async function loadProg(){
+  try {
+    const [a,b] = await Promise.all(["data/programs.json","data/sights.json"].map(u=>fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.json())));
+    PROG = a; SIGHTS = b.sights || [];
+  } catch(e){ PROG = {events:[]}; }
+  if (!page) renderHome(); else if (page==="programs") show("programs");
+}
+const tx = o => esc(o ? (o[lang] || o.hu || "") : "");
+const dayOf = i => { const d=new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()+i); return d; };
+const iso = d => ymd(d);
+const evOn = (e, d) => { const s=iso(d); return e.date<=s && (e.end||e.date)>=s; };
+const longEv = e => e.end && (new Date(e.end)-new Date(e.date))/864e5 >= 2;
+const areaOk = x => pArea==="all" || (pArea==="here" ? x.km===0 : x.km>0);
+function todayCount(){ if(!PROG) return null; const d=dayOf(0); return PROG.events.filter(e=>evOn(e,d)&&!longEv(e)).length; }
+function kmTxt(km){ return km ? `${km<=20?"":t("approx")+" "}${km} km` : "Hajdúszoboszló"; }
+function qrSvg(url){ try { const q=qrcode(0,"M"); q.addData(url); q.make(); return q.createSvgTag({cellSize:6,margin:2,scalable:true}); } catch(e){ return ""; } }
+
+function progBody(){
+  const f = new Intl.DateTimeFormat(loc(),{weekday:"short",day:"numeric"});
+  const fl = new Intl.DateTimeFormat(loc(),{weekday:"long",month:"long",day:"numeric"});
+  const areas = [["all",t("f_all")],["here","Hajdúszoboszló"],["near",t("f_near")]];
+  let side = `<div class="ptabs"><button class="${pTab==="ev"?"cur":""}" data-ptab="ev">${ic("naptar")}${t("tab_ev")}</button><button class="${pTab==="si"?"cur":""}" data-ptab="si">${ic("hely")}${t("tab_si")}</button></div>`;
+  if (pTab==="ev") side += `<div class="pdays">${Array.from({length:10},(_,i)=>`<button class="${pDay===i?"cur":""}" data-pday="${i}">${i===0?t("today"):i===1?t("tomorrow"):esc(f.format(dayOf(i)))}</button>`).join("")}</div>`;
+  side += `<div class="pareas">${areas.map(([k,v])=>`<button class="${pArea===k?"cur":""}" data-parea="${k}">${esc(v)}</button>`).join("")}</div>`;
+  if (PROG && PROG.updated) side += `<p class="pupd">${t("upd")}: ${esc(PROG.updated.replace("T"," "))}</p>`;
+  let main = "";
+  if (!PROG) main = `<p class="msg">${t("loadingP")}</p>`;
+  else if (pTab==="ev"){
+    const d = dayOf(pDay), evs = PROG.events.filter(e=>evOn(e,d)&&areaOk(e));
+    const one = evs.filter(e=>!longEv(e)).sort((a,b)=>(a.time||"99").localeCompare(b.time||"99")||a.km-b.km), long = evs.filter(longEv);
+    const row = e => `<button class="ev" data-ev="${esc(e.id)}"><span class="et">${esc(e.time||"")}</span>${ic(e.ic||"naptar")}<span class="en"><b>${tx(e.t)}</b><small>${esc(e.place||e.city)}${e.km?` · ${esc(e.city)}`:""}</small></span><span class="ech">${e.free?`<i class="free">${t("free")}</i>`:""}<i>${kmTxt(e.km)}</i></span></button>`;
+    main = `<h2 class="pdh">${esc(fl.format(d))}</h2>` + (one.length ? one.map(row).join("") : `<p class="msg">${t("noev")}</p>`);
+    if (long.length) main += `<h3>${t("ongoing")}</h3>` + long.map(row).join("");
+  } else {
+    main = `<div class="sgrid">${SIGHTS.filter(areaOk).sort((a,b)=>a.km-b.km).map(s=>`<button class="sg" data-sight="${esc(s.id)}">${ic(s.ic||"hely")}<b>${esc(s.name)}</b><small>${esc(s.city)}${s.km?` · ${kmTxt(s.km)}`:""}</small><span>${tx(s.d)}</span></button>`).join("")}</div>`;
+  }
+  main += `<p class="note">${t("src")}</p>`;
+  return `<div class="pside">${side}</div><div class="pmain" id="pmain">${main}</div>`;
+}
+function progRefresh(){ $("#dBody").innerHTML = progBody(); $("#pmain").scrollTop = 0; }
+function itemModal(title, sub, desc, url, km){
+  modal(`<h2>${title}</h2><p class="pd">${sub}</p>
+    <div class="qr"><div class="qrsvg">${qrSvg(url)}</div><div><p>${desc}</p><p>${t("scan")}</p><p class="u">${esc(url.replace(/^https?:\/\//,"").replace(/\?.*$/,"").slice(0,60))}</p>${km?`<p><b>${kmTxt(km)}</b> ${t("fromHotel")}</p>`:""}</div></div>`);
+}
+function evModal(id){
+  const e = PROG.events.find(x=>x.id===id); if (!e) return;
+  const fd = new Intl.DateTimeFormat(loc(),{month:"long",day:"numeric",weekday:"long"});
+  const when = esc(fd.format(new Date(e.date+"T12:00"))) + (e.end&&e.end!==e.date?` – ${esc(fd.format(new Date(e.end+"T12:00")))}`:"") + (e.time?`, ${esc(e.time)}`:"");
+  itemModal(tx(e.t), `${when} · ${esc(e.place||"")}${e.km?`, ${esc(e.city)}`:""}${e.free?` · ${t("free")}`:""}`, tx(e.d), e.url, e.km);
+}
+function sightModal(id){
+  const s = SIGHTS.find(x=>x.id===id); if (!s) return;
+  itemModal(esc(s.name), esc(s.city), tx(s.d), s.url, s.km);
+}
+
 /* ---------------- views ---------------- */
 const TILES = [
   {id:"wellness",img:"wellness",ic:"wellness"},{id:"massage",img:"masszazs",book:1,ic:"massage"},{id:"mirage",img:"mirage",book:1,ic:"kulinaris"},
-  {id:"dining",img:"etterem",ic:"bor"},{id:"medi",img:"medi",ic:"gyogy"},{id:"info",img:"kavezo",ic:"info"}
+  {id:"dining",img:"etterem",ic:"bor"},{id:"medi",img:"medi",ic:"gyogy"},{id:"programs",ic:"naptar",special:1}
 ];
 const OWN = [{id:"tuba",img:"tuba_tile"},{id:"villa",img:"villa_pool"}];
 function renderHome(){
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
   $("#langs").innerHTML = LANGS.map(l=>`<button class="lb${l===lang?" cur":""}" data-l="${l}">${esc(L[l].lang)}</button>`).join("");
-  $("#tiles").innerHTML = TILES.map(x=>`<button class="tile" data-go="${x.id}"><div class="ph"><img src="img/${x.img}.jpg" alt="">${x.book?`<span class="badge">${t("bookable")}</span>`:""}</div><div class="tx">${ic(x.ic)}<h2>${t("t_"+x.id)}</h2><p>${t("s_"+x.id)}</p></div></button>`).join("");
+  const tc = todayCount(), fd = new Intl.DateTimeFormat(loc(),{month:"long",day:"numeric"});
+  $("#tiles").innerHTML = TILES.map(x=>`<button class="tile" data-go="${x.id}"><div class="ph">${x.special?`<div class="pt"><span class="ptd">${esc(fd.format(new Date()))}</span><span class="ptn">${tc==null?"":`<b>${tc}</b> ${t("todayN")}`}</span></div>`:`<img src="img/${x.img}.jpg" alt="">`}${x.book?`<span class="badge">${t("bookable")}</span>`:""}</div><div class="tx">${ic(x.ic)}<h2>${t("t_"+x.id)}</h2><p>${t("s_"+x.id)}</p></div></button>`).join("");
   const km = {tuba:"8 km "+t("fromHotel"), villa:t("approx")+" 120 km "+t("fromHotel")};
   $("#own").innerHTML = OWN.map(x=>`<div class="own" data-go="${x.id}" role="button" tabindex="0"><img class="bg" src="img/${x.img}.jpg" alt=""><div class="chips"><span class="chip">${km[x.id]}</span></div><div class="tx"><span class="k">${t("ownk")}</span><h2>${t("t_"+x.id)}</h2><p>${t("s_"+x.id)}</p><span class="go">${t("discover")} →</span></div>${x.id==="villa"?`<button class="btn gold vb" data-villa="1">${t("vbook")} →</button>`:""}${x.id==="tuba"&&programOn()?`<button class="btn gold vb" data-form="1">Sauska-kóstoló · dec. 11. →</button>`:""}</div>`).join("");
   tick();
@@ -746,6 +854,7 @@ PAGES.villa = {img:"villa_room",logo:"villa_logo.png",body:()=>`<p class="lead">
     <div class="qr"><img src="img/qr_villa.svg" alt=""><div><b>${t("qr_villa")}</b><p>${t("scan")}</p><p class="u">villacuvee.hu</p><p>${t("tel")}: ${PHONE.villa}</p></div></div>
     <p class="note">${t("vc_note")}</p>`};
 let page = null, galTimer = null;
+PAGES.programs = {full:true, body:()=>progBody()};
 function buildGal(list){
   const g=$("#gal");
   g.innerHTML = list.map(n=>`<img src="img/${n}.jpg" alt="">`).join("");
@@ -767,7 +876,8 @@ function show(id){
   if (!id){ clearInterval(galTimer); renderHome(); $("#home").classList.add("on"); return; }
   const p = PAGES[id];
   $("#dTitle").innerHTML = t("t_"+id);
-  buildGal(GAL[id] || [p.img]);
+  $(".page").classList.toggle("full", !!p.full);
+  if (p.full) clearInterval(galTimer); else buildGal(GAL[id] || [p.img]);
   $("#detail .vbtn").innerHTML = t("vbook")+" →"; $("#detail .vbtn").style.display = id==="villa" ? "" : "none";
   $("#dCta").innerHTML = (p.cta ? p.cta() : "");
   $(".photo .plogo")?.remove(); $(".photo").classList.toggle("haslogo",!!p.logo); if (p.logo) $(".photo").insertAdjacentHTML("afterbegin",`<img class="plogo" src="img/${p.logo}" alt="">`);
@@ -959,6 +1069,11 @@ document.addEventListener("click", e=>{
   if (d.form) return programForm();
   if (d.gal){ clearInterval(galTimer); return galStep(+d.gal); }
   if (d.goto){ clearInterval(galTimer); return galStep(0,+d.goto); }
+  if (d.ptab){ pTab=d.ptab; return progRefresh(); }
+  if (d.pday){ pDay=+d.pday; return progRefresh(); }
+  if (d.parea){ pArea=d.parea; return progRefresh(); }
+  if (d.ev) return evModal(d.ev);
+  if (d.sight) return sightModal(d.sight);
   if (d.l) return setLang(d.l);
   if (d.go) return show(d.go);
   if (d.book) return openBook(d.book, d.treat);
@@ -1009,6 +1124,7 @@ function fit(){ const s=Math.min(innerWidth/1920, innerHeight/1080), st=$("#stag
 addEventListener("resize", fit); fit();
 
 renderHome();
+loadProg();
 }
 </script>
 </body>
