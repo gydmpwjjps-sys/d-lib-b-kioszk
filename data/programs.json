@@ -1,36 +1,1130 @@
 {
- "updated": "2026-12-08T04:37",
+ "updated": "2026-12-08T12:00",
  "from": "2026-12-08",
  "to": "2026-12-18",
  "events": [
-  {"id":"deb-advent","date":"2026-11-20","end":"2026-12-23","city":"Debrecen","km":20,"place":"Kossuth tér","ic":"naptar","url":"https://www.programturizmus.hu/ajanlat-debreceni-adventi-vasar.html","t":{"hu":"Debreceni Advent – adventi vásár","en":"Debrecen Advent – Christmas market","de":"Advent in Debrecen – Weihnachtsmarkt","pl":"Adwent w Debreczynie – jarmark świąteczny","sk":"Advent v Debrecíne – vianočné trhy","ro":"Advent la Debrecen – târg de Crăciun","uk":"Адвент у Дебрецені – різдвяний ярмарок"},"d":{"hu":"Ünnepi vásár, forralt bor és koncertek a belvárosban.","en":"Festive market, mulled wine and concerts in the city centre.","de":"Festlicher Markt, Glühwein und Konzerte in der Innenstadt.","pl":"Świąteczny jarmark, grzane wino i koncerty w centrum.","sk":"Sviatočné trhy, varené víno a koncerty v centre.","ro":"Târg festiv, vin fiert și concerte în centru.","uk":"Святковий ярмарок, глінтвейн і концерти в центрі міста."}},
-  {"id":"nyh-forgatag","date":"2026-11-29","end":"2027-01-01","city":"Nyíregyháza","km":70,"place":"Kossuth tér","ic":"naptar","url":"https://www.programturizmus.hu/ajanlat-adventi-forgatag-nyiregyhaza.html","t":{"hu":"Adventi Forgatag Nyíregyházán","en":"Advent Festival in Nyíregyháza","de":"Adventstreiben in Nyíregyháza","pl":"Adwentowy festyn w Nyíregyházie","sk":"Adventný festival v Nyíregyháze","ro":"Festivalul de Advent din Nyíregyháza","uk":"Адвентський фестиваль у Ньїредьгазі"},"d":{"hu":"Karácsonyi vásár és ünnepi programok a belvárosban.","en":"Christmas market and festive events in the city centre.","de":"Weihnachtsmarkt und festliche Programme in der Innenstadt.","pl":"Jarmark i świąteczne wydarzenia w centrum.","sk":"Vianočné trhy a sviatočné podujatia v centre.","ro":"Târg de Crăciun și programe festive în centru.","uk":"Різдвяний ярмарок і святкові заходи в центрі."}},
-  {"id":"szemlelet","date":"2026-12-04","end":"2027-01-10","time":"16:00","city":"Hajdúszoboszló","km":0,"place":"Kovács Máté Városi Művelődési Központ","ic":"info","url":"https://hajduszoboszlo.hu/rendezveny/tarlatmegnyito-szemlelet-kiallitas/","t":{"hu":"„SzemLélet” – Agárdi Lajos kiállítása","en":"“SzemLélet” – exhibition by Lajos Agárdi","de":"„SzemLélet“ – Ausstellung von Lajos Agárdi","pl":"„SzemLélet” – wystawa Lajosa Agárdiego","sk":"„SzemLélet“ – výstava Lajosa Agárdiho","ro":"„SzemLélet” – expoziția lui Lajos Agárdi","uk":"«SzemLélet» – виставка Лайоша Агарді"},"d":{"hu":"Megnyitó december 4-én 16 órakor, a tárlat január 10-ig látható.","en":"Opening on 4 December at 4 pm; on view until 10 January.","de":"Eröffnung am 4. Dezember um 16 Uhr, zu sehen bis 10. Januar.","pl":"Otwarcie 4 grudnia o 16:00, wystawa czynna do 10 stycznia.","sk":"Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.","ro":"Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.","uk":"Відкриття 4 грудня о 16:00, виставка триває до 10 січня."}},
-  {"id":"nagytemplom-fenyek","date":"2026-12-08","city":"Debrecen","km":20,"place":"Református Nagytemplom","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html","t":{"hu":"Adventi fények a Nagytemplomból","en":"Advent Lights from the Great Church","de":"Adventslichter aus der Großen Kirche","pl":"Adwentowe światła z Wielkiego Kościoła","sk":"Adventné svetlá z Veľkého kostola","ro":"Lumini de Advent din Marea Biserică","uk":"Адвентські вогні з Великої церкви"},"d":{"hu":"Adventi koncert a debreceni Nagytemplomban.","en":"Advent concert in Debrecen's Great Church.","de":"Adventskonzert in der Großen Kirche von Debrecen.","pl":"Koncert adwentowy w Wielkim Kościele w Debreczynie.","sk":"Adventný koncert vo Veľkom kostole v Debrecíne.","ro":"Concert de Advent în Marea Biserică din Debrecen.","uk":"Адвентський концерт у Великій церкві Дебрецена."}},
-  {"id":"per-aspera","date":"2026-12-08","city":"Debrecen","km":20,"place":"Kölcsey Központ","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-komolyzenei-koncertek-debrecenben.html","t":{"hu":"Per aspera ad astra – komolyzenei koncert","en":"Per aspera ad astra – classical concert","de":"Per aspera ad astra – klassisches Konzert","pl":"Per aspera ad astra – koncert muzyki klasycznej","sk":"Per aspera ad astra – koncert vážnej hudby","ro":"Per aspera ad astra – concert de muzică clasică","uk":"Per aspera ad astra – концерт класичної музики"},"d":{"hu":"Komolyzenei koncert a debreceni Kölcsey Központban.","en":"A classical music concert at the Kölcsey Centre in Debrecen.","de":"Klassisches Konzert im Kölcsey-Zentrum in Debrecen.","pl":"Koncert muzyki klasycznej w Centrum Kölcsey w Debreczynie.","sk":"Koncert vážnej hudby v Centre Kölcsey v Debrecíne.","ro":"Concert de muzică clasică la Centrul Kölcsey din Debrețin.","uk":"Концерт класичної музики в Центрі Кельчеї в Дебрецені."}},
-  {"id":"funny-money","date":"2026-12-09","city":"Debrecen","km":20,"place":"VOKE Egyetértés Művelődési Központ","ic":"info","url":"https://www.programturizmus.hu/ajanlat-voke-egyetertes-muvelodesi-kozpont-programok-debrecen.html","t":{"hu":"Ray Cooney: Funny Money","en":"Ray Cooney: Funny Money","de":"Ray Cooney: Funny Money","pl":"Ray Cooney: Funny Money","sk":"Ray Cooney: Funny Money","ro":"Ray Cooney: Funny Money","uk":"Рей Куні: Funny Money"},"d":{"hu":"Ray Cooney vígjátéka a Bánfalvy Stúdió előadásában.","en":"Ray Cooney's comedy performed by the Bánfalvy Stúdió.","de":"Ray Cooneys Komödie, gespielt vom Bánfalvy Stúdió.","pl":"Komedia Raya Cooneya w wykonaniu Bánfalvy Stúdió.","sk":"Komédia Raya Cooneyho v podaní Bánfalvy Stúdió.","ro":"Comedia lui Ray Cooney în interpretarea Bánfalvy Stúdió.","uk":"Комедія Рея Куні у виконанні Bánfalvy Stúdió."}},
-  {"id":"hangfurdo","date":"2026-12-10","time":"17:30","city":"Hajdúszoboszló","km":0,"place":"Bocskai István Múzeum","ic":"wellness","url":"https://hajduszoboszlo.hu/rendezveny/leleksimogato-hangfurdo/","t":{"hu":"Léleksimogató hangfürdő","en":"Soothing sound bath","de":"Entspannendes Klangbad","pl":"Kojąca kąpiel dźwiękowa","sk":"Upokojujúci zvukový kúpeľ","ro":"Baie de sunete relaxantă","uk":"Заспокійлива звукова ванна"},"d":{"hu":"60 perces relaxáció, legfeljebb 15 fő, előzetes bejelentkezéssel.","en":"60-minute relaxation for up to 15 people; booking required.","de":"60 Minuten Entspannung, max. 15 Personen, Anmeldung nötig.","pl":"60 minut relaksu, maks. 15 osób, wymagana rejestracja.","sk":"60-minútová relaxácia, max. 15 osôb, nutné prihlásenie.","ro":"Relaxare de 60 de minute, max. 15 persoane, cu înscriere.","uk":"60 хвилин релаксу, до 15 осіб, за попереднім записом."}},
-  {"id":"nagytemplom-fenyek2","date":"2026-12-10","city":"Debrecen","km":20,"place":"Református Nagytemplom","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html","t":{"hu":"Adventi fények a Nagytemplomból","en":"Advent Lights from the Great Church","de":"Adventslichter aus der Großen Kirche","pl":"Adwentowe światła z Wielkiego Kościoła","sk":"Adventné svetlá z Veľkého kostola","ro":"Lumini de Advent din Marea Biserică","uk":"Адвентські вогні з Великої церкви"},"d":{"hu":"Adventi koncert a debreceni Nagytemplomban.","en":"Advent concert in Debrecen's Great Church.","de":"Adventskonzert in der Großen Kirche von Debrecen.","pl":"Koncert adwentowy w Wielkim Kościele w Debreczynie.","sk":"Adventný koncert vo Veľkom kostole v Debrecíne.","ro":"Concert de Advent în Marea Biserică din Debrecen.","uk":"Адвентський концерт у Великій церкві Дебрецена."}},
-  {"id":"iparmuveszet","date":"2026-12-11","time":"17:00","city":"Hajdúszoboszló","km":0,"place":"Kovács Gábor Galéria","ic":"info","url":"https://hajduszoboszlo.hu/rendezveny/iparmuveszeti-kiallitas/","t":{"hu":"Ifj. Fazekas István fazekas kiállítása","en":"Pottery exhibition by István Fazekas Jr.","de":"Töpferausstellung von István Fazekas d. J.","pl":"Wystawa ceramiki Istvána Fazekasa juniora","sk":"Výstava keramiky Istvána Fazekasa ml.","ro":"Expoziția de ceramică a lui István Fazekas Jr.","uk":"Виставка кераміки Іштвана Фазекаша-молодшого"},"d":{"hu":"„Hagyományaiban modern” – népi iparművészeti kiállítás megnyitója.","en":"“Modern in its traditions” – folk applied-art exhibition opening.","de":"„Modern in seinen Traditionen“ – Eröffnung einer Volkskunstausstellung.","pl":"„Nowoczesny w tradycji” – otwarcie wystawy sztuki ludowej.","sk":"„Moderný v tradíciách“ – otvorenie výstavy ľudového umenia.","ro":"„Modern în tradiții” – vernisajul unei expoziții de artă populară.","uk":"«Сучасне в традиціях» – відкриття виставки народного мистецтва."}},
-  {"id":"betlehem","date":"2026-12-11","time":"18:00","city":"Hajdúszoboszló","km":0,"place":"Kovács Máté Városi Művelődési Központ","ic":"zene","free":true,"url":"https://hajduszoboszlo.hu/rendezveny/betlehem-betlehem-adventi-koncert-hajduszoboszlon/","t":{"hu":"„Betlehem, Betlehem” – adventi koncert","en":"“Betlehem, Betlehem” – Advent concert","de":"„Betlehem, Betlehem“ – Adventskonzert","pl":"„Betlehem, Betlehem” – koncert adwentowy","sk":"„Betlehem, Betlehem“ – adventný koncert","ro":"„Betlehem, Betlehem” – concert de Advent","uk":"«Betlehem, Betlehem» – адвентський концерт"},"d":{"hu":"A Bokros zenekar ünnepi műsora, ingyenes.","en":"Festive show by the Bokros band, free of charge.","de":"Festliches Programm der Band Bokros, kostenlos.","pl":"Świąteczny program zespołu Bokros, bezpłatnie.","sk":"Sviatočný program kapely Bokros, zadarmo.","ro":"Spectacol festiv al trupei Bokros, gratuit.","uk":"Святкова програма гурту Bokros, безкоштовно."}},
-  {"id":"onmagunk","date":"2026-12-11","time":"18:00","city":"Hajdúszoboszló","km":0,"place":"Kovács Máté Városi Művelődési Központ","ic":"info","free":true,"url":"https://hajduszoboszlo.hu/rendezveny/utazas-onmagunk-fele-vii/","t":{"hu":"Utazás önmagunk felé VIII. – előadás","en":"Journey to Ourselves VIII – talk","de":"Reise zu uns selbst VIII – Vortrag","pl":"Podróż ku sobie VIII – wykład","sk":"Cesta k sebe VIII – prednáška","ro":"Călătorie spre sine VIII – prelegere","uk":"Подорож до себе VIII – лекція"},"d":{"hu":"Kutykó Zsolt előadása a lélek és az elme kapcsolatáról. Ingyenes, magyar nyelvű.","en":"Zsolt Kutykó's talk on the link between soul and mind. Free, in Hungarian.","de":"Vortrag von Zsolt Kutykó über Seele und Verstand. Kostenlos, auf Ungarisch.","pl":"Wykład Zsolta Kutykó o duszy i umyśle. Bezpłatnie, po węgiersku.","sk":"Prednáška Zsolta Kutykóa o duši a mysli. Zadarmo, v maďarčine.","ro":"Prelegerea lui Zsolt Kutykó despre suflet și minte. Gratuit, în limba maghiară.","uk":"Лекція Жолта Кутико про душу й розум. Безкоштовно, угорською мовою."}},
-  {"id":"retro","date":"2026-12-11","city":"Hajdúszoboszló","km":0,"place":"Rock Cafe","ic":"zene","url":"https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/","t":{"hu":"Retro Party – DJ Simon + Big Steve","en":"Retro Party – DJ Simon + Big Steve","de":"Retro-Party – DJ Simon + Big Steve","pl":"Retro Party – DJ Simon + Big Steve","sk":"Retro Party – DJ Simon + Big Steve","ro":"Retro Party – DJ Simon + Big Steve","uk":"Ретро-вечірка – DJ Simon + Big Steve"},"d":{"hu":"Retro buli a Rock Cafe-ban.","en":"Retro party at Rock Cafe.","de":"Retro-Party im Rock Cafe.","pl":"Impreza retro w Rock Cafe.","sk":"Retro párty v Rock Cafe.","ro":"Petrecere retro la Rock Cafe.","uk":"Ретро-вечірка в Rock Cafe."}},
-  {"id":"ruyter-piac","date":"2026-12-12","time":"08:00","city":"Debrecen","km":20,"place":"Ruyter utca, Derce udvar","ic":"naptar","url":"https://www.programturizmus.hu/ajanlat-ruyter-utca-termeloi-piac-debrecen.html","t":{"hu":"Ruyter utcai termelői piac","en":"Ruyter Street farmers' market","de":"Bauernmarkt in der Ruyter-Straße","pl":"Targ rolników na ulicy Ruyter","sk":"Farmársky trh na Ruyterovej ulici","ro":"Piața producătorilor din strada Ruyter","uk":"Фермерський ринок на вулиці Руйтер"},"d":{"hu":"Helyi termelők piaca 8 és 12 óra között: méz, sajt, pékáru és más finomságok.","en":"Local producers' market from 8 to 12: honey, cheese, bakery goods and more.","de":"Markt lokaler Erzeuger von 8 bis 12 Uhr: Honig, Käse, Backwaren und mehr.","pl":"Targ lokalnych producentów od 8 do 12: miód, ser, pieczywo i więcej.","sk":"Trh miestnych výrobcov od 8 do 12 hod.: med, syr, pečivo a ďalšie.","ro":"Piața producătorilor locali între 8 și 12: miere, brânză, produse de panificație și altele.","uk":"Ринок місцевих виробників з 8 до 12: мед, сир, випічка тощо."}},
-  {"id":"kreativ","date":"2026-12-12","time":"10:00","city":"Hajdúszoboszló","km":0,"place":"Kovács Máté Városi Művelődési Központ","ic":"naptar","free":true,"url":"https://hajduszoboszlo.hu/rendezveny/adventi-kreativ-market/","t":{"hu":"Adventi Kreatív Market","en":"Advent Creative Market","de":"Adventlicher Kreativmarkt","pl":"Adwentowy jarmark rękodzieła","sk":"Adventný kreatívny trh","ro":"Târg creativ de Advent","uk":"Адвентський креативний ярмарок"},"d":{"hu":"Kézműves ajándékok és ünnepi portékák, ingyenes belépés.","en":"Handmade gifts and festive goods, free entry.","de":"Handgemachte Geschenke und Festliches, freier Eintritt.","pl":"Rękodzieło i świąteczne prezenty, wstęp wolny.","sk":"Ručne robené darčeky a sviatočný tovar, vstup voľný.","ro":"Cadouri lucrate manual și produse festive, intrare liberă.","uk":"Подарунки ручної роботи та святкові товари, вхід вільний."}},
-  {"id":"nadudvar","date":"2026-12-12","time":"16:30","city":"Nádudvar","km":18,"place":"Nádudvar","ic":"gyerek","url":"https://hajduszoboszlo.hu/rendezveny/i-nadudvari-adventi-feny-es-traktoros-felvonulas/","t":{"hu":"Adventi fény- és traktoros felvonulás","en":"Advent light and tractor parade","de":"Advents-Licht- und Traktorenumzug","pl":"Adwentowa parada świateł i traktorów","sk":"Adventný svetelný a traktorový sprievod","ro":"Parada de Advent cu lumini și tractoare","uk":"Адвентський парад вогнів і тракторів"},"d":{"hu":"Kivilágított traktorok vonulása Nádudvaron, családoknak.","en":"Illuminated tractors parade through Nádudvar – great for families.","de":"Beleuchtete Traktoren ziehen durch Nádudvar – ideal für Familien.","pl":"Podświetlone traktory na ulicach Nádudvar – dla rodzin.","sk":"Osvetlené traktory v Nádudvare – pre rodiny.","ro":"Tractoare iluminate defilează prin Nádudvar – pentru familii.","uk":"Освітлені трактори вулицями Надудвара – для родин."}},
-  {"id":"zichy","date":"2026-12-12","time":"18:30","city":"Hajdúszoboszló","km":0,"place":"Kovács Máté Városi Művelődési Központ","ic":"zene","free":true,"url":"https://hajduszoboszlo.hu/rendezveny/zichy-geza-zenei-alapfoku-muveszeti-iskola-karacsonyi-galakoncertje/","t":{"hu":"Karácsonyi gálakoncert","en":"Christmas gala concert","de":"Weihnachtliches Galakonzert","pl":"Świąteczny koncert galowy","sk":"Vianočný galakoncert","ro":"Concert de gală de Crăciun","uk":"Різдвяний гала-концерт"},"d":{"hu":"A Zichy Géza zeneiskola növendékeinek ünnepi koncertje, ingyenes.","en":"Festive concert by the Zichy Géza music school, free of charge.","de":"Festkonzert der Musikschule Zichy Géza, kostenlos.","pl":"Świąteczny koncert szkoły muzycznej Zichy Géza, bezpłatnie.","sk":"Sviatočný koncert hudobnej školy Zichy Géza, zadarmo.","ro":"Concert festiv al școlii de muzică Zichy Géza, gratuit.","uk":"Святковий концерт музичної школи Zichy Géza, безкоштовно."}},
-  {"id":"sisterbig","date":"2026-12-12","city":"Hajdúszoboszló","km":0,"place":"Rock Cafe","ic":"zene","url":"https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/","t":{"hu":"Mr. Big és Linkin Park tribute koncert","en":"Mr. Big and Linkin Park tribute concert","de":"Mr.-Big- und Linkin-Park-Tribute-Konzert","pl":"Koncert tribute Mr. Big i Linkin Park","sk":"Tribute koncert Mr. Big a Linkin Park","ro":"Concert tribut Mr. Big și Linkin Park","uk":"Триб'ют-концерт Mr. Big і Linkin Park"},"d":{"hu":"Sister Big + Lost Myself a Rock Cafe-ban.","en":"Sister Big + Lost Myself at Rock Cafe.","de":"Sister Big + Lost Myself im Rock Cafe.","pl":"Sister Big + Lost Myself w Rock Cafe.","sk":"Sister Big + Lost Myself v Rock Cafe.","ro":"Sister Big + Lost Myself la Rock Cafe.","uk":"Sister Big + Lost Myself у Rock Cafe."}},
-  {"id":"orgona","date":"2026-12-12","city":"Debrecen","km":20,"place":"Református Nagytemplom","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html","t":{"hu":"Filmzenék orgonán – karácsonyi kiadás","en":"Film music on the organ – Christmas edition","de":"Filmmusik auf der Orgel – Weihnachtsausgabe","pl":"Muzyka filmowa na organach – wydanie świąteczne","sk":"Filmová hudba na organe – vianočné vydanie","ro":"Muzică de film la orgă – ediție de Crăciun","uk":"Кіномузика на органі – різдвяний випуск"},"d":{"hu":"Ismert filmzenék a Nagytemplom orgonáján.","en":"Famous film scores on the Great Church organ.","de":"Bekannte Filmmusik auf der Orgel der Großen Kirche.","pl":"Znane motywy filmowe na organach Wielkiego Kościoła.","sk":"Známa filmová hudba na organe Veľkého kostola.","ro":"Coloane sonore celebre la orga Marii Biserici.","uk":"Відома кіномузика на органі Великої церкви."}},
-  {"id":"design","date":"2026-12-12","city":"Debrecen","km":20,"place":"Méliusz Juhász Péter Könyvtár","ic":"naptar","url":"https://www.programturizmus.hu/ajanlat-csak-design-vasar.html","t":{"hu":"CSAK Design Vásár","en":"CSAK Design Fair","de":"CSAK-Designmarkt","pl":"Targi designu CSAK","sk":"Dizajnový trh CSAK","ro":"Târgul de design CSAK","uk":"Дизайн-ярмарок CSAK"},"d":{"hu":"Magyar tervezők karácsonyi design vására.","en":"Christmas design fair of Hungarian designers.","de":"Weihnachtlicher Designmarkt ungarischer Designer.","pl":"Świąteczne targi węgierskich projektantów.","sk":"Vianočný trh maďarských dizajnérov.","ro":"Târg de Crăciun al designerilor maghiari.","uk":"Різдвяний ярмарок угорських дизайнерів."}},
-  {"id":"muzeumfalu-advent","date":"2026-12-12","city":"Nyíregyháza","km":70,"place":"Sóstói Múzeumfalu","ic":"tanya","url":"https://www.programturizmus.hu/ajanlat-adventi-programok-nyiregyhaza.html","t":{"hu":"Adventi készülődés a Sóstói Múzeumfaluban","en":"Advent preparations at the Sóstó Museum Village","de":"Adventsvorbereitungen im Freilichtmuseum Sóstó","pl":"Przygotowania adwentowe w skansenie Sóstó","sk":"Adventné prípravy v skanzene Sóstó","ro":"Pregătiri de Advent la Satul-muzeu Sóstó","uk":"Адвентські приготування в музеї-селі Шошто"},"d":{"hu":"Hagyományos téli népszokások a szabadtéri múzeumban.","en":"Traditional winter customs in the open-air museum.","de":"Traditionelle Winterbräuche im Freilichtmuseum.","pl":"Tradycyjne zimowe zwyczaje w skansenie.","sk":"Tradičné zimné zvyky v skanzene.","ro":"Obiceiuri tradiționale de iarnă în muzeul în aer liber.","uk":"Традиційні зимові звичаї в музеї просто неба."}},
-  {"id":"metal-fest","date":"2026-12-12","city":"Debrecen","km":20,"place":"Klinika Egyetemi Klub","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-underground-metal-fesztival.html","t":{"hu":"XVII. Full of Anger Underground Metal Fesztivál","en":"17th Full of Anger Underground Metal Festival","de":"17. Full of Anger Underground Metal Festival","pl":"XVII. Full of Anger Underground Metal Festiwal","sk":"XVII. Full of Anger Underground Metal Festival","ro":"A XVII-a ediție Full of Anger Underground Metal Festival","uk":"XVII Full of Anger Underground Metal Festival"},"d":{"hu":"Underground metálfesztivál a debreceni Klinika Egyetemi Klubban.","en":"An underground metal festival at the Klinika University Club in Debrecen.","de":"Underground-Metal-Festival im Universitätsklub Klinika in Debrecen.","pl":"Undergroundowy festiwal metalowy w klubie uniwersyteckim Klinika w Debreczynie.","sk":"Undergroundový metalový festival v univerzitnom klube Klinika v Debrecíne.","ro":"Festival de metal underground la Clubul Universitar Klinika din Debrețin.","uk":"Андеграундний метал-фестиваль в університетському клубі Klinika у Дебрецені."}},
-  {"id":"jotekonysagi","date":"2026-12-13","time":"10:00","city":"Hajdúszoboszló","km":0,"place":"Református templom","ic":"zene","free":true,"url":"https://hajduszoboszlo.hu/rendezveny/adventi-jotekonysagi-koncert/","t":{"hu":"„Amíg van kire várnom…” – adventi jótékonysági koncert","en":"Advent charity concert by Attila László","de":"Advents-Benefizkonzert von Attila László","pl":"Adwentowy koncert charytatywny Attili Lászla","sk":"Adventný benefičný koncert Attilu Lászlóa","ro":"Concert caritabil de Advent – Attila László","uk":"Адвентський благодійний концерт Аттіли Ласло"},"d":{"hu":"László Attila koncertje a református templomban.","en":"Concert by Attila László in the Reformed Church.","de":"Konzert von Attila László in der reformierten Kirche.","pl":"Koncert Attili Lászla w kościele reformowanym.","sk":"Koncert Attilu Lászlóa v reformovanom kostole.","ro":"Concertul lui Attila László în biserica reformată.","uk":"Концерт Аттіли Ласло в реформатській церкві."}},
-  {"id":"gyertya3","date":"2026-12-13","time":"16:00","city":"Hajdúszoboszló","km":0,"place":"Halasi Fekete Péter tér","ic":"naptar","url":"https://hajduszoboszlo.hu/rendezveny/kozos-adventi-gyertyagyujtas/","t":{"hu":"Harmadik adventi gyertyagyújtás","en":"Lighting of the third Advent candle","de":"Anzünden der dritten Adventskerze","pl":"Zapalenie trzeciej świecy adwentowej","sk":"Zapálenie tretej adventnej sviece","ro":"Aprinderea celei de-a treia lumânări de Advent","uk":"Запалення третьої адвентської свічки"},"d":{"hu":"Ünnepi műsor kórussal és a művészeti iskola diákjaival.","en":"Festive programme with a choir and art school students.","de":"Festprogramm mit Chor und Kunstschülern.","pl":"Świąteczny program z chórem i uczniami szkoły artystycznej.","sk":"Sviatočný program so zborom a žiakmi umeleckej školy.","ro":"Program festiv cu cor și elevi de la școala de artă.","uk":"Святкова програма з хором та учнями мистецької школи."}},
-  {"id":"lovasi","date":"2026-12-14","city":"Debrecen","km":20,"place":"Református Nagytemplom","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html","t":{"hu":"Lovasi Trió koncert","en":"Lovasi Trio concert","de":"Konzert des Lovasi Trios","pl":"Koncert Lovasi Trió","sk":"Koncert Lovasi Trió","ro":"Concertul Lovasi Trió","uk":"Концерт Lovasi Trió"},"d":{"hu":"Lovasi András trió koncertje a Nagytemplomban.","en":"András Lovasi's trio live in the Great Church.","de":"Das Trio von András Lovasi live in der Großen Kirche.","pl":"Trio Andrása Lovasiego na żywo w Wielkim Kościele.","sk":"Trio Andrása Lovasiho naživo vo Veľkom kostole.","ro":"Trio-ul lui András Lovasi, live în Marea Biserică.","uk":"Тріо Андраша Ловаші наживо у Великій церкві."}},
-  {"id":"zichy-tanarok","date":"2026-12-15","time":"17:00","city":"Hajdúszoboszló","km":0,"place":"Kovács Máté Városi Művelődési Központ","ic":"zene","url":"https://hajduszoboszlo.hu/rendezveny/zichy-geza-alapfoku-muveszeti-iskola-muvesztanarainak-karacsonyi-koncertje/","t":{"hu":"A zeneiskola tanárainak karácsonyi koncertje","en":"Christmas concert by the music school's teachers","de":"Weihnachtskonzert der Musikschullehrer","pl":"Świąteczny koncert nauczycieli szkoły muzycznej","sk":"Vianočný koncert učiteľov hudobnej školy","ro":"Concertul de Crăciun al profesorilor școlii de muzică","uk":"Різдвяний концерт викладачів музичної школи"},"d":{"hu":"A Zichy Géza művészeti iskola tanárainak ünnepi kamarazenei és szólóprodukciói.","en":"Festive chamber music and solo pieces by the Zichy Géza art school's teachers.","de":"Festliche Kammermusik und Solostücke der Lehrer der Kunstschule Zichy Géza.","pl":"Świąteczna muzyka kameralna i solowa w wykonaniu nauczycieli szkoły Zichy Géza.","sk":"Sviatočná komorná a sólová hudba v podaní učiteľov umeleckej školy Zichy Géza.","ro":"Muzică de cameră și solo festivă, interpretată de profesorii școlii Zichy Géza.","uk":"Святкова камерна та сольна музика у виконанні викладачів школи Zichy Géza."}},
-  {"id":"nagytemplom-fenyek3","date":"2026-12-15","city":"Debrecen","km":20,"place":"Református Nagytemplom","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html","t":{"hu":"Adventi fények a Nagytemplomból","en":"Advent Lights from the Great Church","de":"Adventslichter aus der Großen Kirche","pl":"Adwentowe światła z Wielkiego Kościoła","sk":"Adventné svetlá z Veľkého kostola","ro":"Lumini de Advent din Marea Biserică","uk":"Адвентські вогні з Великої церкви"},"d":{"hu":"Adventi koncert a debreceni Nagytemplomban.","en":"Advent concert in Debrecen's Great Church.","de":"Adventskonzert in der Großen Kirche von Debrecen.","pl":"Koncert adwentowy w Wielkim Kościele w Debreczynie.","sk":"Adventný koncert vo Veľkom kostole v Debrecíne.","ro":"Concert de Advent în Marea Biserică din Debrecen.","uk":"Адвентський концерт у Великій церкві Дебрецена."}},
-  {"id":"triasz","date":"2026-12-18","time":"19:00","city":"Hajdúszoboszló","km":0,"place":"Rock Cafe","ic":"zene","url":"https://hajduszoboszlo.hu/rendezveny/triasz-koncert-2/","t":{"hu":"Triász koncert","en":"Triász concert","de":"Triász-Konzert","pl":"Koncert zespołu Triász","sk":"Koncert skupiny Triász","ro":"Concert Triász","uk":"Концерт гурту Triász"},"d":{"hu":"Élőzenés rockest a Rock Cafe-ban, kapunyitás 19, koncert 20 órakor.","en":"Live rock night at Rock Cafe, doors at 19:00, concert at 20:00.","de":"Live-Rockabend im Rock Cafe, Einlass 19 Uhr, Konzertbeginn 20 Uhr.","pl":"Wieczór rockowy na żywo w Rock Cafe, wejście od 19:00, koncert o 20:00.","sk":"Rockový večer naživo v Rock Cafe, vstup od 19:00, koncert o 20:00.","ro":"Seară rock live la Rock Cafe, acces de la 19:00, concert la 20:00.","uk":"Рок-вечір наживо в Rock Cafe, вхід з 19:00, концерт о 20:00."}},
-  {"id":"pal-denes","date":"2026-12-18","city":"Debrecen","km":20,"place":"Református Nagytemplom","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html","t":{"hu":"Pál Dénes koncert","en":"Dénes Pál concert","de":"Konzert von Dénes Pál","pl":"Koncert Dénesa Pála","sk":"Koncert Dénesa Pála","ro":"Concertul lui Dénes Pál","uk":"Концерт Денеша Пала"},"d":{"hu":"Pál Dénes koncertje a debreceni Református Nagytemplomban.","en":"Dénes Pál live in Debrecen's Reformed Great Church.","de":"Dénes Pál live in der Reformierten Großen Kirche von Debrecen.","pl":"Dénes Pál na żywo w Wielkim Kościele Reformowanym w Debreczynie.","sk":"Dénes Pál naživo vo Veľkom reformovanom kostole v Debrecíne.","ro":"Dénes Pál live în Marea Biserică Reformată din Debrecen.","uk":"Денеш Пал наживо у Великій реформатській церкві Дебрецена."}},
-  {"id":"white-christmas","date":"2026-12-18","city":"Nyíregyháza","km":70,"place":"Váci Mihály Kulturális Központ, Színházterem","ic":"zene","url":"https://www.programturizmus.hu/ajanlat-koncert-nyiregyhaza.html","t":{"hu":"White Christmas – adventi koncert","en":"White Christmas – Advent concert","de":"White Christmas – Adventskonzert","pl":"White Christmas – koncert adwentowy","sk":"White Christmas – adventný koncert","ro":"White Christmas – concert de Advent","uk":"White Christmas – адвентський концерт"},"d":{"hu":"Adventi koncert a nyíregyházi Váci Mihály Kulturális Központ színháztermében.","en":"Advent concert in the theatre hall of the Váci Mihály Cultural Centre, Nyíregyháza.","de":"Adventskonzert im Theatersaal des Kulturzentrums Váci Mihály in Nyíregyháza.","pl":"Koncert adwentowy w sali teatralnej Centrum Kultury Váci Mihály w Nyíregyházie.","sk":"Adventný koncert v divadelnej sále Kultúrneho centra Váci Mihálya v Níređháze.","ro":"Concert de Advent în sala de teatru a Centrului Cultural Váci Mihály din Nyíregyháza.","uk":"Адвентський концерт у театральній залі Культурного центру Ваці Міхая в Ніредьгазі."}}
+  {
+   "id": "deb-advent",
+   "date": "2026-11-20",
+   "end": "2026-12-23",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér",
+   "ic": "naptar",
+   "url": "https://www.programturizmus.hu/ajanlat-debreceni-adventi-vasar.html",
+   "t": {
+    "hu": "Debreceni Advent – adventi vásár",
+    "en": "Debrecen Advent – Christmas market",
+    "de": "Advent in Debrecen – Weihnachtsmarkt",
+    "pl": "Adwent w Debreczynie – jarmark świąteczny",
+    "sk": "Advent v Debrecíne – vianočné trhy",
+    "ro": "Advent la Debrecen – târg de Crăciun",
+    "uk": "Адвент у Дебрецені – різдвяний ярмарок"
+   },
+   "d": {
+    "hu": "Ünnepi vásár, forralt bor és koncertek a belvárosban.",
+    "en": "Festive market, mulled wine and concerts in the city centre.",
+    "de": "Festlicher Markt, Glühwein und Konzerte in der Innenstadt.",
+    "pl": "Świąteczny jarmark, grzane wino i koncerty w centrum.",
+    "sk": "Sviatočné trhy, varené víno a koncerty v centre.",
+    "ro": "Târg festiv, vin fiert și concerte în centru.",
+    "uk": "Святковий ярмарок, глінтвейн і концерти в центрі міста."
+   }
+  },
+  {
+   "id": "deb-meseosveny",
+   "date": "2026-11-20",
+   "end": "2026-12-23",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér",
+   "ic": "gyerek",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/adventi-meseosveny",
+   "t": {
+    "hu": "Adventi Meseösvény",
+    "en": "Advent Fairy-tale Trail",
+    "de": "Advent-Märchenpfad",
+    "pl": "Adwentowa ścieżka bajek",
+    "sk": "Adventný rozprávkový chodník",
+    "ro": "Poteca de povești de Advent",
+    "uk": "Адвентська казкова стежка"
+   },
+   "d": {
+    "hu": "Ingyenes mesés sétaút a belvárosban Fahéj és Gyömbér manókkal.",
+    "en": "Free fairy-tale walk in the city centre with the elves Cinnamon and Ginger.",
+    "de": "Kostenloser Märchenspaziergang in der Innenstadt mit den Wichteln Zimt und Ingwer.",
+    "pl": "Bezpłatny bajkowy spacer po centrum z elfami Cynamonem i Imbirem.",
+    "sk": "Bezplatná rozprávková prechádzka centrom so škriatkami Škoricou a Zázvorom.",
+    "ro": "Plimbare gratuită de poveste prin centru, cu spiridușii Scorțișoară și Ghimbir.",
+    "uk": "Безкоштовна казкова прогулянка центром з ельфами Корицею та Імбирем."
+   }
+  },
+  {
+   "id": "nyh-forgatag",
+   "date": "2026-11-29",
+   "end": "2027-01-01",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Kossuth tér",
+   "ic": "naptar",
+   "url": "https://www.programturizmus.hu/ajanlat-adventi-forgatag-nyiregyhaza.html",
+   "t": {
+    "hu": "Adventi Forgatag Nyíregyházán",
+    "en": "Advent Festival in Nyíregyháza",
+    "de": "Adventstreiben in Nyíregyháza",
+    "pl": "Adwentowy festyn w Nyíregyházie",
+    "sk": "Adventný festival v Nyíregyháze",
+    "ro": "Festivalul de Advent din Nyíregyháza",
+    "uk": "Адвентський фестиваль у Ньїредьгазі"
+   },
+   "d": {
+    "hu": "Karácsonyi vásár és ünnepi programok a belvárosban.",
+    "en": "Christmas market and festive events in the city centre.",
+    "de": "Weihnachtsmarkt und festliche Programme in der Innenstadt.",
+    "pl": "Jarmark i świąteczne wydarzenia w centrum.",
+    "sk": "Vianočné trhy a sviatočné podujatia v centre.",
+    "ro": "Târg de Crăciun și programe festive în centru.",
+    "uk": "Різдвяний ярмарок і святкові заходи в центрі."
+   }
+  },
+  {
+   "id": "szemlelet",
+   "date": "2026-12-04",
+   "end": "2027-01-10",
+   "time": "16:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "info",
+   "url": "https://hajduszoboszlo.hu/rendezveny/tarlatmegnyito-szemlelet-kiallitas/",
+   "t": {
+    "hu": "„SzemLélet” – Agárdi Lajos kiállítása",
+    "en": "“SzemLélet” – exhibition by Lajos Agárdi",
+    "de": "„SzemLélet“ – Ausstellung von Lajos Agárdi",
+    "pl": "„SzemLélet” – wystawa Lajosa Agárdiego",
+    "sk": "„SzemLélet“ – výstava Lajosa Agárdiho",
+    "ro": "„SzemLélet” – expoziția lui Lajos Agárdi",
+    "uk": "«SzemLélet» – виставка Лайоша Агарді"
+   },
+   "d": {
+    "hu": "Megnyitó december 4-én 16 órakor, a tárlat január 10-ig látható.",
+    "en": "Opening on 4 December at 4 pm; on view until 10 January.",
+    "de": "Eröffnung am 4. Dezember um 16 Uhr, zu sehen bis 10. Januar.",
+    "pl": "Otwarcie 4 grudnia o 16:00, wystawa czynna do 10 stycznia.",
+    "sk": "Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.",
+    "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
+    "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
+   }
+  },
+  {
+   "id": "nagytemplom-fenyek",
+   "date": "2026-12-08",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
+   "t": {
+    "hu": "Adventi fények a Nagytemplomból",
+    "en": "Advent Lights from the Great Church",
+    "de": "Adventslichter aus der Großen Kirche",
+    "pl": "Adwentowe światła z Wielkiego Kościoła",
+    "sk": "Adventné svetlá z Veľkého kostola",
+    "ro": "Lumini de Advent din Marea Biserică",
+    "uk": "Адвентські вогні з Великої церкви"
+   },
+   "d": {
+    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
+    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
+    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
+    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
+    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
+    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
+    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
+   },
+   "time": "17:00"
+  },
+  {
+   "id": "per-aspera",
+   "date": "2026-12-08",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/per-aspera-ad-astra",
+   "t": {
+    "hu": "Per aspera ad astra – komolyzenei koncert",
+    "en": "Per aspera ad astra – classical concert",
+    "de": "Per aspera ad astra – klassisches Konzert",
+    "pl": "Per aspera ad astra – koncert muzyki klasycznej",
+    "sk": "Per aspera ad astra – koncert vážnej hudby",
+    "ro": "Per aspera ad astra – concert de muzică clasică",
+    "uk": "Per aspera ad astra – концерт класичної музики"
+   },
+   "d": {
+    "hu": "Komolyzenei koncert a debreceni Kölcsey Központban.",
+    "en": "A classical music concert at the Kölcsey Centre in Debrecen.",
+    "de": "Klassisches Konzert im Kölcsey-Zentrum in Debrecen.",
+    "pl": "Koncert muzyki klasycznej w Centrum Kölcsey w Debreczynie.",
+    "sk": "Koncert vážnej hudby v Centre Kölcsey v Debrecíne.",
+    "ro": "Concert de muzică clasică la Centrul Kölcsey din Debrețin.",
+    "uk": "Концерт класичної музики в Центрі Кельчеї в Дебрецені."
+   },
+   "time": "19:00"
+  },
+  {
+   "id": "deb-deri-tarlat",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Déri Múzeum",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/farkas-es-holdvilag",
+   "t": {
+    "hu": "Farkas és holdvilág – régészeti tárlatvezetés",
+    "en": "Wolf and Moonlight – archaeology guided tour",
+    "de": "Wolf und Mondlicht – archäologische Führung",
+    "pl": "Wilk i księżyc – oprowadzanie archeologiczne",
+    "sk": "Vlk a mesačný svit – archeologická prehliadka",
+    "ro": "Lupul și lumina lunii – tur ghidat arheologic",
+    "uk": "Вовк і місячне сяйво – археологічна екскурсія"
+   },
+   "d": {
+    "hu": "Szolnoki László régész vezetése a „Szepes anno” kiállításban, múzeumi belépővel.",
+    "en": "Archaeologist László Szolnoki guides the “Szepes anno” exhibition; museum ticket required.",
+    "de": "Der Archäologe László Szolnoki führt durch die Ausstellung „Szepes anno“; mit Museumsticket.",
+    "pl": "Archeolog László Szolnoki oprowadza po wystawie „Szepes anno”; bilet muzealny.",
+    "sk": "Archeológ László Szolnoki sprevádza výstavou „Szepes anno“; so vstupenkou do múzea.",
+    "ro": "Arheologul László Szolnoki prezintă expoziția „Szepes anno”; cu bilet de muzeu.",
+    "uk": "Археолог Ласло Сольноки проводить екскурсію виставкою «Szepes anno»; за квитком до музею."
+   }
+  },
+  {
+   "id": "funny-money",
+   "date": "2026-12-09",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "VOKE Egyetértés Művelődési Központ",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/banfalvy-studio-funny-money",
+   "t": {
+    "hu": "Ray Cooney: Funny Money",
+    "en": "Ray Cooney: Funny Money",
+    "de": "Ray Cooney: Funny Money",
+    "pl": "Ray Cooney: Funny Money",
+    "sk": "Ray Cooney: Funny Money",
+    "ro": "Ray Cooney: Funny Money",
+    "uk": "Рей Куні: Funny Money"
+   },
+   "d": {
+    "hu": "Ray Cooney vígjátéka a Bánfalvy Stúdió előadásában.",
+    "en": "Ray Cooney's comedy performed by the Bánfalvy Stúdió.",
+    "de": "Ray Cooneys Komödie, gespielt vom Bánfalvy Stúdió.",
+    "pl": "Komedia Raya Cooneya w wykonaniu Bánfalvy Stúdió.",
+    "sk": "Komédia Raya Cooneyho v podaní Bánfalvy Stúdió.",
+    "ro": "Comedia lui Ray Cooney în interpretarea Bánfalvy Stúdió.",
+    "uk": "Комедія Рея Куні у виконанні Bánfalvy Stúdió."
+   },
+   "time": "19:00"
+  },
+  {
+   "id": "deb-sinatra",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/the-best-of-sinatra",
+   "t": {
+    "hu": "The Best of Sinatra – tribute koncert",
+    "en": "The Best of Sinatra – tribute concert",
+    "de": "The Best of Sinatra – Tribute-Konzert",
+    "pl": "The Best of Sinatra – koncert tribute",
+    "sk": "The Best of Sinatra – tribute koncert",
+    "ro": "The Best of Sinatra – concert tribut",
+    "uk": "The Best of Sinatra – триб'ют-концерт"
+   },
+   "d": {
+    "hu": "Robert Scott és a Budapest Jazz Orchestra Frank Sinatra legszebb dalaival.",
+    "en": "Robert Scott and the Budapest Jazz Orchestra perform Frank Sinatra's greatest songs.",
+    "de": "Robert Scott und das Budapest Jazz Orchestra mit Frank Sinatras schönsten Songs.",
+    "pl": "Robert Scott i Budapest Jazz Orchestra w największych przebojach Franka Sinatry.",
+    "sk": "Robert Scott a Budapest Jazz Orchestra s najkrajšími piesňami Franka Sinatru.",
+    "ro": "Robert Scott și Budapest Jazz Orchestra cu cele mai frumoase cântece ale lui Frank Sinatra.",
+    "uk": "Роберт Скотт і Budapest Jazz Orchestra з найкращими піснями Френка Сінатри."
+   }
+  },
+  {
+   "id": "deb-szekeres",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/szekeres-adrien-unnepi-koncertje",
+   "t": {
+    "hu": "Szekeres Adrien ünnepi koncertje",
+    "en": "Adrien Szekeres – festive concert",
+    "de": "Adrien Szekeres – Festkonzert",
+    "pl": "Adrien Szekeres – koncert świąteczny",
+    "sk": "Adrien Szekeres – sviatočný koncert",
+    "ro": "Adrien Szekeres – concert festiv",
+    "uk": "Адрієн Секереш – святковий концерт"
+   },
+   "d": {
+    "hu": "Tradicionális és saját karácsonyi dalok a Nagytemplomban.",
+    "en": "Traditional and original Christmas songs in the Great Church.",
+    "de": "Traditionelle und eigene Weihnachtslieder in der Großen Kirche.",
+    "pl": "Tradycyjne i autorskie piosenki świąteczne w Wielkim Kościele.",
+    "sk": "Tradičné aj vlastné vianočné piesne vo Veľkom kostole.",
+    "ro": "Cântece de Crăciun tradiționale și proprii în Marea Biserică.",
+    "uk": "Традиційні та власні різдвяні пісні у Великій церкві."
+   }
+  },
+  {
+   "id": "nagytemplom-fenyek2",
+   "date": "2026-12-10",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
+   "t": {
+    "hu": "Adventi fények a Nagytemplomból",
+    "en": "Advent Lights from the Great Church",
+    "de": "Adventslichter aus der Großen Kirche",
+    "pl": "Adwentowe światła z Wielkiego Kościoła",
+    "sk": "Adventné svetlá z Veľkého kostola",
+    "ro": "Lumini de Advent din Marea Biserică",
+    "uk": "Адвентські вогні з Великої церкви"
+   },
+   "d": {
+    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
+    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
+    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
+    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
+    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
+    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
+    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
+   },
+   "time": "17:00"
+  },
+  {
+   "id": "deb-campus-jeg",
+   "date": "2026-12-10",
+   "time": "17:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér, jégpálya",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/campus-a-jegen-vol3-forest-bump",
+   "t": {
+    "hu": "Campus a jégen – Forest Bump",
+    "en": "Campus on Ice – Forest Bump",
+    "de": "Campus auf dem Eis – Forest Bump",
+    "pl": "Campus na lodzie – Forest Bump",
+    "sk": "Campus na ľade – Forest Bump",
+    "ro": "Campus pe gheață – Forest Bump",
+    "uk": "Campus на льоду – Forest Bump"
+   },
+   "d": {
+    "hu": "Koncert a korcsolyapályán az adventi vásárban, jégpálya-belépővel.",
+    "en": "Concert on the ice rink at the Advent market, with rink admission.",
+    "de": "Konzert auf der Eisbahn am Adventsmarkt, mit Eisbahn-Eintritt.",
+    "pl": "Koncert na lodowisku na jarmarku adwentowym, z biletem na lodowisko.",
+    "sk": "Koncert na klzisku na adventných trhoch, so vstupom na klzisko.",
+    "ro": "Concert pe patinoarul de la târgul de Advent, cu bilet la patinoar.",
+    "uk": "Концерт на ковзанці адвентського ярмарку, за квитком на ковзанку."
+   }
+  },
+  {
+   "id": "hangfurdo",
+   "date": "2026-12-10",
+   "time": "17:30",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Bocskai István Múzeum",
+   "ic": "wellness",
+   "url": "https://hajduszoboszlo.hu/rendezveny/leleksimogato-hangfurdo/",
+   "t": {
+    "hu": "Léleksimogató hangfürdő",
+    "en": "Soothing sound bath",
+    "de": "Entspannendes Klangbad",
+    "pl": "Kojąca kąpiel dźwiękowa",
+    "sk": "Upokojujúci zvukový kúpeľ",
+    "ro": "Baie de sunete relaxantă",
+    "uk": "Заспокійлива звукова ванна"
+   },
+   "d": {
+    "hu": "60 perces relaxáció, legfeljebb 15 fő, előzetes bejelentkezéssel.",
+    "en": "60-minute relaxation for up to 15 people; booking required.",
+    "de": "60 Minuten Entspannung, max. 15 Personen, Anmeldung nötig.",
+    "pl": "60 minut relaksu, maks. 15 osób, wymagana rejestracja.",
+    "sk": "60-minútová relaxácia, max. 15 osôb, nutné prihlásenie.",
+    "ro": "Relaxare de 60 de minute, max. 15 persoane, cu înscriere.",
+    "uk": "60 хвилин релаксу, до 15 осіб, за попереднім записом."
+   }
+  },
+  {
+   "id": "iparmuveszet",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Gábor Galéria",
+   "ic": "info",
+   "url": "https://hajduszoboszlo.hu/rendezveny/iparmuveszeti-kiallitas/",
+   "t": {
+    "hu": "Ifj. Fazekas István fazekas kiállítása",
+    "en": "Pottery exhibition by István Fazekas Jr.",
+    "de": "Töpferausstellung von István Fazekas d. J.",
+    "pl": "Wystawa ceramiki Istvána Fazekasa juniora",
+    "sk": "Výstava keramiky Istvána Fazekasa ml.",
+    "ro": "Expoziția de ceramică a lui István Fazekas Jr.",
+    "uk": "Виставка кераміки Іштвана Фазекаша-молодшого"
+   },
+   "d": {
+    "hu": "„Hagyományaiban modern” – népi iparművészeti kiállítás megnyitója.",
+    "en": "“Modern in its traditions” – folk applied-art exhibition opening.",
+    "de": "„Modern in seinen Traditionen“ – Eröffnung einer Volkskunstausstellung.",
+    "pl": "„Nowoczesny w tradycji” – otwarcie wystawy sztuki ludowej.",
+    "sk": "„Moderný v tradíciách“ – otvorenie výstavy ľudového umenia.",
+    "ro": "„Modern în tradiții” – vernisajul unei expoziții de artă populară.",
+    "uk": "«Сучасне в традиціях» – відкриття виставки народного мистецтва."
+   }
+  },
+  {
+   "id": "betlehem",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "zene",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/betlehem-betlehem-adventi-koncert-hajduszoboszlon/",
+   "t": {
+    "hu": "„Betlehem, Betlehem” – adventi koncert",
+    "en": "“Betlehem, Betlehem” – Advent concert",
+    "de": "„Betlehem, Betlehem“ – Adventskonzert",
+    "pl": "„Betlehem, Betlehem” – koncert adwentowy",
+    "sk": "„Betlehem, Betlehem“ – adventný koncert",
+    "ro": "„Betlehem, Betlehem” – concert de Advent",
+    "uk": "«Betlehem, Betlehem» – адвентський концерт"
+   },
+   "d": {
+    "hu": "A Bokros zenekar ünnepi műsora, ingyenes.",
+    "en": "Festive show by the Bokros band, free of charge.",
+    "de": "Festliches Programm der Band Bokros, kostenlos.",
+    "pl": "Świąteczny program zespołu Bokros, bezpłatnie.",
+    "sk": "Sviatočný program kapely Bokros, zadarmo.",
+    "ro": "Spectacol festiv al trupei Bokros, gratuit.",
+    "uk": "Святкова програма гурту Bokros, безкоштовно."
+   }
+  },
+  {
+   "id": "onmagunk",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "info",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/utazas-onmagunk-fele-vii/",
+   "t": {
+    "hu": "Utazás önmagunk felé VIII. – előadás",
+    "en": "Journey to Ourselves VIII – talk",
+    "de": "Reise zu uns selbst VIII – Vortrag",
+    "pl": "Podróż ku sobie VIII – wykład",
+    "sk": "Cesta k sebe VIII – prednáška",
+    "ro": "Călătorie spre sine VIII – prelegere",
+    "uk": "Подорож до себе VIII – лекція"
+   },
+   "d": {
+    "hu": "Kutykó Zsolt előadása a lélek és az elme kapcsolatáról. Ingyenes, magyar nyelvű.",
+    "en": "Zsolt Kutykó's talk on the link between soul and mind. Free, in Hungarian.",
+    "de": "Vortrag von Zsolt Kutykó über Seele und Verstand. Kostenlos, auf Ungarisch.",
+    "pl": "Wykład Zsolta Kutykó o duszy i umyśle. Bezpłatnie, po węgiersku.",
+    "sk": "Prednáška Zsolta Kutykóa o duši a mysli. Zadarmo, v maďarčine.",
+    "ro": "Prelegerea lui Zsolt Kutykó despre suflet și minte. Gratuit, în limba maghiară.",
+    "uk": "Лекція Жолта Кутико про душу й розум. Безкоштовно, угорською мовою."
+   }
+  },
+  {
+   "id": "deb-attraction",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/the-box-attraction-latvanyszinhaz",
+   "t": {
+    "hu": "The Box – Attraction Látványszínház",
+    "en": "The Box – Attraction Shadow Theatre",
+    "de": "The Box – Attraction Schattentheater",
+    "pl": "The Box – teatr cieni Attraction",
+    "sk": "The Box – tieňové divadlo Attraction",
+    "ro": "The Box – teatrul de umbre Attraction",
+    "uk": "The Box – тіньовий театр Attraction"
+   },
+   "d": {
+    "hu": "A Britain’s Got Talent győztes árnyékszínház látványos előadása.",
+    "en": "Spectacular show by the Britain’s Got Talent–winning shadow theatre.",
+    "de": "Spektakuläre Show des Britain’s-Got-Talent-Siegers.",
+    "pl": "Widowiskowy pokaz zwycięzców Britain’s Got Talent.",
+    "sk": "Veľkolepá šou víťazov Britain’s Got Talent.",
+    "ro": "Spectacolul câștigătorilor Britain’s Got Talent.",
+    "uk": "Видовищне шоу переможців Britain’s Got Talent."
+   }
+  },
+  {
+   "id": "retro",
+   "date": "2026-12-11",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
+   "t": {
+    "hu": "Retro Party – DJ Simon + Big Steve",
+    "en": "Retro Party – DJ Simon + Big Steve",
+    "de": "Retro-Party – DJ Simon + Big Steve",
+    "pl": "Retro Party – DJ Simon + Big Steve",
+    "sk": "Retro Party – DJ Simon + Big Steve",
+    "ro": "Retro Party – DJ Simon + Big Steve",
+    "uk": "Ретро-вечірка – DJ Simon + Big Steve"
+   },
+   "d": {
+    "hu": "Retro buli a Rock Cafe-ban.",
+    "en": "Retro party at Rock Cafe.",
+    "de": "Retro-Party im Rock Cafe.",
+    "pl": "Impreza retro w Rock Cafe.",
+    "sk": "Retro párty v Rock Cafe.",
+    "ro": "Petrecere retro la Rock Cafe.",
+    "uk": "Ретро-вечірка в Rock Cafe."
+   }
+  },
+  {
+   "id": "ruyter-piac",
+   "date": "2026-12-12",
+   "time": "08:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Ruyter utca, Derce udvar",
+   "ic": "naptar",
+   "url": "https://www.programturizmus.hu/ajanlat-ruyter-utca-termeloi-piac-debrecen.html",
+   "t": {
+    "hu": "Ruyter utcai termelői piac",
+    "en": "Ruyter Street farmers' market",
+    "de": "Bauernmarkt in der Ruyter-Straße",
+    "pl": "Targ rolników na ulicy Ruyter",
+    "sk": "Farmársky trh na Ruyterovej ulici",
+    "ro": "Piața producătorilor din strada Ruyter",
+    "uk": "Фермерський ринок на вулиці Руйтер"
+   },
+   "d": {
+    "hu": "Helyi termelők piaca 8 és 12 óra között: méz, sajt, pékáru és más finomságok.",
+    "en": "Local producers' market from 8 to 12: honey, cheese, bakery goods and more.",
+    "de": "Markt lokaler Erzeuger von 8 bis 12 Uhr: Honig, Käse, Backwaren und mehr.",
+    "pl": "Targ lokalnych producentów od 8 do 12: miód, ser, pieczywo i więcej.",
+    "sk": "Trh miestnych výrobcov od 8 do 12 hod.: med, syr, pečivo a ďalšie.",
+    "ro": "Piața producătorilor locali între 8 și 12: miere, brânză, produse de panificație și altele.",
+    "uk": "Ринок місцевих виробників з 8 до 12: мед, сир, випічка тощо."
+   }
+  },
+  {
+   "id": "kreativ",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "naptar",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/adventi-kreativ-market/",
+   "t": {
+    "hu": "Adventi Kreatív Market",
+    "en": "Advent Creative Market",
+    "de": "Adventlicher Kreativmarkt",
+    "pl": "Adwentowy jarmark rękodzieła",
+    "sk": "Adventný kreatívny trh",
+    "ro": "Târg creativ de Advent",
+    "uk": "Адвентський креативний ярмарок"
+   },
+   "d": {
+    "hu": "Kézműves ajándékok és ünnepi portékák, ingyenes belépés.",
+    "en": "Handmade gifts and festive goods, free entry.",
+    "de": "Handgemachte Geschenke und Festliches, freier Eintritt.",
+    "pl": "Rękodzieło i świąteczne prezenty, wstęp wolny.",
+    "sk": "Ručne robené darčeky a sviatočný tovar, vstup voľný.",
+    "ro": "Cadouri lucrate manual și produse festive, intrare liberă.",
+    "uk": "Подарунки ручної роботи та святкові товари, вхід вільний."
+   }
+  },
+  {
+   "id": "deb-agora",
+   "date": "2026-12-12",
+   "time": "10:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Agóra Tudományos Élményközpont",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/hetvegi-tudomany-teli-tulelok",
+   "t": {
+    "hu": "Hétvégi tudomány: Téli túlélők",
+    "en": "Weekend Science: Winter Survivors",
+    "de": "Wochenend-Wissenschaft: Winterüberlebende",
+    "pl": "Weekendowa nauka: Zimowi przetrwańcy",
+    "sk": "Víkendová veda: Zimní preživší",
+    "ro": "Știința de weekend: Supraviețuitorii iernii",
+    "uk": "Наука вихідного дня: Зимові виживальники"
+   },
+   "d": {
+    "hu": "Interaktív foglalkozás gyerekeknek arról, hogyan telelnek az állatok.",
+    "en": "Interactive children's session on how animals survive the winter.",
+    "de": "Interaktives Kinderprogramm: Wie Tiere den Winter überstehen.",
+    "pl": "Interaktywne zajęcia dla dzieci o tym, jak zwierzęta zimują.",
+    "sk": "Interaktívny program pre deti o tom, ako zvieratá prezimujú.",
+    "ro": "Atelier interactiv pentru copii despre cum iernează animalele.",
+    "uk": "Інтерактивне заняття для дітей про те, як тварини зимують."
+   }
+  },
+  {
+   "id": "nadudvar",
+   "date": "2026-12-12",
+   "time": "16:30",
+   "city": "Nádudvar",
+   "km": 18,
+   "place": "Nádudvar",
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/rendezveny/i-nadudvari-adventi-feny-es-traktoros-felvonulas/",
+   "t": {
+    "hu": "Adventi fény- és traktoros felvonulás",
+    "en": "Advent light and tractor parade",
+    "de": "Advents-Licht- und Traktorenumzug",
+    "pl": "Adwentowa parada świateł i traktorów",
+    "sk": "Adventný svetelný a traktorový sprievod",
+    "ro": "Parada de Advent cu lumini și tractoare",
+    "uk": "Адвентський парад вогнів і тракторів"
+   },
+   "d": {
+    "hu": "Kivilágított traktorok vonulása Nádudvaron, családoknak.",
+    "en": "Illuminated tractors parade through Nádudvar – great for families.",
+    "de": "Beleuchtete Traktoren ziehen durch Nádudvar – ideal für Familien.",
+    "pl": "Podświetlone traktory na ulicach Nádudvar – dla rodzin.",
+    "sk": "Osvetlené traktory v Nádudvare – pre rodiny.",
+    "ro": "Tractoare iluminate defilează prin Nádudvar – pentru familii.",
+    "uk": "Освітлені трактори вулицями Надудвара – для родин."
+   }
+  },
+  {
+   "id": "orgona",
+   "date": "2026-12-12",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/filmzenek-orgonan-karacsonyi-kiadas",
+   "t": {
+    "hu": "Filmzenék orgonán – karácsonyi kiadás",
+    "en": "Film music on the organ – Christmas edition",
+    "de": "Filmmusik auf der Orgel – Weihnachtsausgabe",
+    "pl": "Muzyka filmowa na organach – wydanie świąteczne",
+    "sk": "Filmová hudba na organe – vianočné vydanie",
+    "ro": "Muzică de film la orgă – ediție de Crăciun",
+    "uk": "Кіномузика на органі – різдвяний випуск"
+   },
+   "d": {
+    "hu": "Ismert filmzenék a Nagytemplom orgonáján.",
+    "en": "Famous film scores on the Great Church organ.",
+    "de": "Bekannte Filmmusik auf der Orgel der Großen Kirche.",
+    "pl": "Znane motywy filmowe na organach Wielkiego Kościoła.",
+    "sk": "Známa filmová hudba na organe Veľkého kostola.",
+    "ro": "Coloane sonore celebre la orga Marii Biserici.",
+    "uk": "Відома кіномузика на органі Великої церкви."
+   },
+   "time": "18:00"
+  },
+  {
+   "id": "zichy",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "zene",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/zichy-geza-zenei-alapfoku-muveszeti-iskola-karacsonyi-galakoncertje/",
+   "t": {
+    "hu": "Karácsonyi gálakoncert",
+    "en": "Christmas gala concert",
+    "de": "Weihnachtliches Galakonzert",
+    "pl": "Świąteczny koncert galowy",
+    "sk": "Vianočný galakoncert",
+    "ro": "Concert de gală de Crăciun",
+    "uk": "Різдвяний гала-концерт"
+   },
+   "d": {
+    "hu": "A Zichy Géza zeneiskola növendékeinek ünnepi koncertje, ingyenes.",
+    "en": "Festive concert by the Zichy Géza music school, free of charge.",
+    "de": "Festkonzert der Musikschule Zichy Géza, kostenlos.",
+    "pl": "Świąteczny koncert szkoły muzycznej Zichy Géza, bezpłatnie.",
+    "sk": "Sviatočný koncert hudobnej školy Zichy Géza, zadarmo.",
+    "ro": "Concert festiv al școlii de muzică Zichy Géza, gratuit.",
+    "uk": "Святковий концерт музичної школи Zichy Géza, безкоштовно."
+   }
+  },
+  {
+   "id": "sisterbig",
+   "date": "2026-12-12",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
+   "t": {
+    "hu": "Mr. Big és Linkin Park tribute koncert",
+    "en": "Mr. Big and Linkin Park tribute concert",
+    "de": "Mr.-Big- und Linkin-Park-Tribute-Konzert",
+    "pl": "Koncert tribute Mr. Big i Linkin Park",
+    "sk": "Tribute koncert Mr. Big a Linkin Park",
+    "ro": "Concert tribut Mr. Big și Linkin Park",
+    "uk": "Триб'ют-концерт Mr. Big і Linkin Park"
+   },
+   "d": {
+    "hu": "Sister Big + Lost Myself a Rock Cafe-ban.",
+    "en": "Sister Big + Lost Myself at Rock Cafe.",
+    "de": "Sister Big + Lost Myself im Rock Cafe.",
+    "pl": "Sister Big + Lost Myself w Rock Cafe.",
+    "sk": "Sister Big + Lost Myself v Rock Cafe.",
+    "ro": "Sister Big + Lost Myself la Rock Cafe.",
+    "uk": "Sister Big + Lost Myself у Rock Cafe."
+   }
+  },
+  {
+   "id": "design",
+   "date": "2026-12-12",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Méliusz Juhász Péter Könyvtár",
+   "ic": "naptar",
+   "url": "https://www.programturizmus.hu/ajanlat-csak-design-vasar.html",
+   "t": {
+    "hu": "CSAK Design Vásár",
+    "en": "CSAK Design Fair",
+    "de": "CSAK-Designmarkt",
+    "pl": "Targi designu CSAK",
+    "sk": "Dizajnový trh CSAK",
+    "ro": "Târgul de design CSAK",
+    "uk": "Дизайн-ярмарок CSAK"
+   },
+   "d": {
+    "hu": "Magyar tervezők karácsonyi design vására.",
+    "en": "Christmas design fair of Hungarian designers.",
+    "de": "Weihnachtlicher Designmarkt ungarischer Designer.",
+    "pl": "Świąteczne targi węgierskich projektantów.",
+    "sk": "Vianočný trh maďarských dizajnérov.",
+    "ro": "Târg de Crăciun al designerilor maghiari.",
+    "uk": "Різдвяний ярмарок угорських дизайнерів."
+   }
+  },
+  {
+   "id": "muzeumfalu-advent",
+   "date": "2026-12-12",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Sóstói Múzeumfalu",
+   "ic": "tanya",
+   "url": "https://www.programturizmus.hu/ajanlat-adventi-programok-nyiregyhaza.html",
+   "t": {
+    "hu": "Adventi készülődés a Sóstói Múzeumfaluban",
+    "en": "Advent preparations at the Sóstó Museum Village",
+    "de": "Adventsvorbereitungen im Freilichtmuseum Sóstó",
+    "pl": "Przygotowania adwentowe w skansenie Sóstó",
+    "sk": "Adventné prípravy v skanzene Sóstó",
+    "ro": "Pregătiri de Advent la Satul-muzeu Sóstó",
+    "uk": "Адвентські приготування в музеї-селі Шошто"
+   },
+   "d": {
+    "hu": "Hagyományos téli népszokások a szabadtéri múzeumban.",
+    "en": "Traditional winter customs in the open-air museum.",
+    "de": "Traditionelle Winterbräuche im Freilichtmuseum.",
+    "pl": "Tradycyjne zimowe zwyczaje w skansenie.",
+    "sk": "Tradičné zimné zvyky v skanzene.",
+    "ro": "Obiceiuri tradiționale de iarnă în muzeul în aer liber.",
+    "uk": "Традиційні зимові звичаї в музеї просто неба."
+   }
+  },
+  {
+   "id": "jotekonysagi",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Református templom",
+   "ic": "zene",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/adventi-jotekonysagi-koncert/",
+   "t": {
+    "hu": "„Amíg van kire várnom…” – adventi jótékonysági koncert",
+    "en": "Advent charity concert by Attila László",
+    "de": "Advents-Benefizkonzert von Attila László",
+    "pl": "Adwentowy koncert charytatywny Attili Lászla",
+    "sk": "Adventný benefičný koncert Attilu Lászlóa",
+    "ro": "Concert caritabil de Advent – Attila László",
+    "uk": "Адвентський благодійний концерт Аттіли Ласло"
+   },
+   "d": {
+    "hu": "László Attila koncertje a református templomban.",
+    "en": "Concert by Attila László in the Reformed Church.",
+    "de": "Konzert von Attila László in der reformierten Kirche.",
+    "pl": "Koncert Attili Lászla w kościele reformowanym.",
+    "sk": "Koncert Attilu Lászlóa v reformovanom kostole.",
+    "ro": "Concertul lui Attila László în biserica reformată.",
+    "uk": "Концерт Аттіли Ласло в реформатській церкві."
+   }
+  },
+  {
+   "id": "deb-vojtina",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-laposi-terka-a-zsoltareneklo-madar-3",
+   "t": {
+    "hu": "Mesés bábszínházi előadások gyerekeknek",
+    "en": "Puppet shows for children",
+    "de": "Puppentheater für Kinder",
+    "pl": "Spektakle lalkowe dla dzieci",
+    "sk": "Bábkové predstavenia pre deti",
+    "ro": "Spectacole de păpuși pentru copii",
+    "uk": "Лялькові вистави для дітей"
+   },
+   "d": {
+    "hu": "Benedek Elek meséi a Vojtina Bábszínházban (3+ és 5+), magyar nyelven.",
+    "en": "Tales by Elek Benedek at the Vojtina Puppet Theatre (ages 3+ and 5+), in Hungarian.",
+    "de": "Märchen von Elek Benedek im Vojtina-Puppentheater (ab 3 und 5), auf Ungarisch.",
+    "pl": "Baśnie Eleka Benedeka w teatrze Vojtina (3+ i 5+), po węgiersku.",
+    "sk": "Rozprávky Eleka Benedeka v bábkovom divadle Vojtina (3+ a 5+), po maďarsky.",
+    "ro": "Povești de Elek Benedek la Teatrul de păpuși Vojtina (3+ și 5+), în maghiară.",
+    "uk": "Казки Елека Бенедека в ляльковому театрі Vojtina (3+ і 5+), угорською."
+   }
+  },
+  {
+   "id": "deb-legyen-ho",
+   "date": "2026-12-13",
+   "time": "10:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "VOKE Egyetértés Művelődési Központ",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/legyen-ho-koncert",
+   "t": {
+    "hu": "Legyen hó – Disney-mesedal koncert",
+    "en": "Let It Snow – Disney songs concert",
+    "de": "Lass es schneien – Disney-Liederkonzert",
+    "pl": "Niech pada śnieg – koncert piosenek Disneya",
+    "sk": "Nech sneží – koncert Disney piesní",
+    "ro": "Să ningă – concert cu cântece Disney",
+    "uk": "Хай падає сніг – концерт пісень Disney"
+   },
+   "d": {
+    "hu": "Dalok a Jégvarázsból, az Aranyhajból és más mesékből, 4 éves kortól.",
+    "en": "Songs from Frozen, Tangled and other films, recommended from age 4.",
+    "de": "Lieder aus Die Eiskönigin, Rapunzel und mehr, ab 4 Jahren.",
+    "pl": "Piosenki z Krainy lodu, Zaplątanych i innych bajek, od 4 lat.",
+    "sk": "Piesne z Ľadového kráľovstva, Na vlásku a ďalších, od 4 rokov.",
+    "ro": "Cântece din Regatul de gheață, O poveste încâlcită și altele, de la 4 ani.",
+    "uk": "Пісні з «Крижаного серця», «Рапунцель» та інших, від 4 років."
+   }
+  },
+  {
+   "id": "gyertya3",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Halasi Fekete Péter tér",
+   "ic": "naptar",
+   "url": "https://hajduszoboszlo.hu/rendezveny/kozos-adventi-gyertyagyujtas/",
+   "t": {
+    "hu": "Harmadik adventi gyertyagyújtás",
+    "en": "Lighting of the third Advent candle",
+    "de": "Anzünden der dritten Adventskerze",
+    "pl": "Zapalenie trzeciej świecy adwentowej",
+    "sk": "Zapálenie tretej adventnej sviece",
+    "ro": "Aprinderea celei de-a treia lumânări de Advent",
+    "uk": "Запалення третьої адвентської свічки"
+   },
+   "d": {
+    "hu": "Ünnepi műsor kórussal és a művészeti iskola diákjaival.",
+    "en": "Festive programme with a choir and art school students.",
+    "de": "Festprogramm mit Chor und Kunstschülern.",
+    "pl": "Świąteczny program z chórem i uczniami szkoły artystycznej.",
+    "sk": "Sviatočný program so zborom a žiakmi umeleckej školy.",
+    "ro": "Program festiv cu cor și elevi de la școala de artă.",
+    "uk": "Святкова програма з хором та учнями мистецької школи."
+   }
+  },
+  {
+   "id": "deb-gyertya3",
+   "date": "2026-12-13",
+   "time": "16:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér",
+   "ic": "naptar",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/iii-adventi-gyertyagyujtas-1",
+   "t": {
+    "hu": "Harmadik adventi gyertyagyújtás Debrecenben",
+    "en": "Third Advent candle lighting in Debrecen",
+    "de": "Dritte Adventskerze in Debrecen",
+    "pl": "Trzecia świeca adwentowa w Debreczynie",
+    "sk": "Tretia adventná svieca v Debrecíne",
+    "ro": "A treia lumânare de Advent la Debrecen",
+    "uk": "Третя адвентська свічка в Дебрецені"
+   },
+   "d": {
+    "hu": "Közös ünnepi gyertyagyújtás és éneklés a főtéren.",
+    "en": "Festive candle lighting and singing together on the main square.",
+    "de": "Gemeinsames Kerzenanzünden und Singen auf dem Hauptplatz.",
+    "pl": "Wspólne zapalenie świecy i śpiewy na rynku.",
+    "sk": "Spoločné zapálenie sviece a spev na hlavnom námestí.",
+    "ro": "Aprinderea lumânării și cântece în piața centrală.",
+    "uk": "Спільне запалення свічки та співи на головній площі."
+   }
+  },
+  {
+   "id": "deb-hajdu-tanc",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/fenybol-csodabola-debreceni-hajdu-tancegyuttes-unnepi-musora",
+   "t": {
+    "hu": "„Fényből, csodából…” – a Hajdú Táncegyüttes ünnepi műsora",
+    "en": "“Of light and wonder…” – Hajdú Dance Ensemble festive show",
+    "de": "„Aus Licht und Wunder…“ – Festprogramm des Hajdú-Tanzensembles",
+    "pl": "„Ze światła i cudu…” – świąteczny występ zespołu Hajdú",
+    "sk": "„Zo svetla a zázraku…“ – sviatočný program súboru Hajdú",
+    "ro": "„Din lumină și minune…” – spectacolul festiv al ansamblului Hajdú",
+    "uk": "«Зі світла і дива…» – святкова програма ансамблю Hajdú"
+   },
+   "d": {
+    "hu": "Néptánc és népzene ünnepi hangulatban a díjnyertes együttessel.",
+    "en": "Folk dance and music in a festive mood by the award-winning ensemble.",
+    "de": "Volkstanz und Volksmusik in festlicher Stimmung vom preisgekrönten Ensemble.",
+    "pl": "Taniec i muzyka ludowa w świątecznym nastroju, nagradzany zespół.",
+    "sk": "Ľudový tanec a hudba vo sviatočnej nálade s oceňovaným súborom.",
+    "ro": "Dans și muzică populară în atmosferă festivă, cu ansamblul premiat.",
+    "uk": "Народний танець і музика у святковому настрої від відзначеного ансамблю."
+   }
+  },
+  {
+   "id": "lovasi",
+   "date": "2026-12-14",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/lovasi-trio",
+   "t": {
+    "hu": "Lovasi Trió koncert",
+    "en": "Lovasi Trio concert",
+    "de": "Konzert des Lovasi Trios",
+    "pl": "Koncert Lovasi Trió",
+    "sk": "Koncert Lovasi Trió",
+    "ro": "Concertul Lovasi Trió",
+    "uk": "Концерт Lovasi Trió"
+   },
+   "d": {
+    "hu": "Lovasi András trió koncertje a Nagytemplomban.",
+    "en": "András Lovasi's trio live in the Great Church.",
+    "de": "Das Trio von András Lovasi live in der Großen Kirche.",
+    "pl": "Trio Andrása Lovasiego na żywo w Wielkim Kościele.",
+    "sk": "Trio Andrása Lovasiho naživo vo Veľkom kostole.",
+    "ro": "Trio-ul lui András Lovasi, live în Marea Biserică.",
+    "uk": "Тріо Андраша Ловаші наживо у Великій церкві."
+   },
+   "time": "19:00"
+  },
+  {
+   "id": "deb-bereczki",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/bereczki-karacsony",
+   "t": {
+    "hu": "Bereczki Karácsony – Bereczki Zoltán koncertje",
+    "en": "A Bereczki Christmas – Zoltán Bereczki concert",
+    "de": "Bereczki-Weihnacht – Konzert von Zoltán Bereczki",
+    "pl": "Święta z Bereczkim – koncert Zoltána Bereczkiego",
+    "sk": "Bereczkiho Vianoce – koncert Zoltána Bereczkiho",
+    "ro": "Crăciunul Bereczki – concertul lui Zoltán Bereczki",
+    "uk": "Різдво з Берецкі – концерт Золтана Берецкі"
+   },
+   "d": {
+    "hu": "Bereczki Zoltán karácsonyi koncertje.",
+    "en": "Zoltán Bereczki's Christmas concert.",
+    "de": "Weihnachtskonzert von Zoltán Bereczki.",
+    "pl": "Świąteczny koncert Zoltána Bereczkiego.",
+    "sk": "Vianočný koncert Zoltána Bereczkiho.",
+    "ro": "Concertul de Crăciun al lui Zoltán Bereczki.",
+    "uk": "Різдвяний концерт Золтана Берецкі."
+   }
+  },
+  {
+   "id": "zichy-tanarok",
+   "date": "2026-12-15",
+   "time": "17:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/zichy-geza-alapfoku-muveszeti-iskola-muvesztanarainak-karacsonyi-koncertje/",
+   "t": {
+    "hu": "A zeneiskola tanárainak karácsonyi koncertje",
+    "en": "Christmas concert by the music school's teachers",
+    "de": "Weihnachtskonzert der Musikschullehrer",
+    "pl": "Świąteczny koncert nauczycieli szkoły muzycznej",
+    "sk": "Vianočný koncert učiteľov hudobnej školy",
+    "ro": "Concertul de Crăciun al profesorilor școlii de muzică",
+    "uk": "Різдвяний концерт викладачів музичної школи"
+   },
+   "d": {
+    "hu": "A Zichy Géza művészeti iskola tanárainak ünnepi kamarazenei és szólóprodukciói.",
+    "en": "Festive chamber music and solo pieces by the Zichy Géza art school's teachers.",
+    "de": "Festliche Kammermusik und Solostücke der Lehrer der Kunstschule Zichy Géza.",
+    "pl": "Świąteczna muzyka kameralna i solowa w wykonaniu nauczycieli szkoły Zichy Géza.",
+    "sk": "Sviatočná komorná a sólová hudba v podaní učiteľov umeleckej školy Zichy Géza.",
+    "ro": "Muzică de cameră și solo festivă, interpretată de profesorii școlii Zichy Géza.",
+    "uk": "Святкова камерна та сольна музика у виконанні викладачів школи Zichy Géza."
+   }
+  },
+  {
+   "id": "nagytemplom-fenyek3",
+   "date": "2026-12-15",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
+   "t": {
+    "hu": "Adventi fények a Nagytemplomból",
+    "en": "Advent Lights from the Great Church",
+    "de": "Adventslichter aus der Großen Kirche",
+    "pl": "Adwentowe światła z Wielkiego Kościoła",
+    "sk": "Adventné svetlá z Veľkého kostola",
+    "ro": "Lumini de Advent din Marea Biserică",
+    "uk": "Адвентські вогні з Великої церкви"
+   },
+   "d": {
+    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
+    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
+    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
+    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
+    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
+    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
+    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
+   },
+   "time": "17:00"
+  },
+  {
+   "id": "triasz",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/triasz-koncert-2/",
+   "t": {
+    "hu": "Triász koncert",
+    "en": "Triász concert",
+    "de": "Triász-Konzert",
+    "pl": "Koncert zespołu Triász",
+    "sk": "Koncert skupiny Triász",
+    "ro": "Concert Triász",
+    "uk": "Концерт гурту Triász"
+   },
+   "d": {
+    "hu": "Élőzenés rockest a Rock Cafe-ban, kapunyitás 19, koncert 20 órakor.",
+    "en": "Live rock night at Rock Cafe, doors at 19:00, concert at 20:00.",
+    "de": "Live-Rockabend im Rock Cafe, Einlass 19 Uhr, Konzertbeginn 20 Uhr.",
+    "pl": "Wieczór rockowy na żywo w Rock Cafe, wejście od 19:00, koncert o 20:00.",
+    "sk": "Rockový večer naživo v Rock Cafe, vstup od 19:00, koncert o 20:00.",
+    "ro": "Seară rock live la Rock Cafe, acces de la 19:00, concert la 20:00.",
+    "uk": "Рок-вечір наживо в Rock Cafe, вхід з 19:00, концерт о 20:00."
+   }
+  },
+  {
+   "id": "pal-denes",
+   "date": "2026-12-18",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/pal-denes-karacsony-hangjai",
+   "t": {
+    "hu": "Pál Dénes – Karácsony hangjai",
+    "en": "Dénes Pál – Sounds of Christmas",
+    "de": "Dénes Pál – Klänge der Weihnacht",
+    "pl": "Dénes Pál – Dźwięki Bożego Narodzenia",
+    "sk": "Dénes Pál – Zvuky Vianoc",
+    "ro": "Dénes Pál – Sunetele Crăciunului",
+    "uk": "Денеш Пал – Звуки Різдва"
+   },
+   "d": {
+    "hu": "Pál Dénes koncertje a debreceni Református Nagytemplomban.",
+    "en": "Dénes Pál live in Debrecen's Reformed Great Church.",
+    "de": "Dénes Pál live in der Reformierten Großen Kirche von Debrecen.",
+    "pl": "Dénes Pál na żywo w Wielkim Kościele Reformowanym w Debreczynie.",
+    "sk": "Dénes Pál naživo vo Veľkom reformovanom kostole v Debrecíne.",
+    "ro": "Dénes Pál live în Marea Biserică Reformată din Debrecen.",
+    "uk": "Денеш Пал наживо у Великій реформатській церкві Дебрецена."
+   },
+   "time": "19:00"
+  },
+  {
+   "id": "white-christmas",
+   "date": "2026-12-18",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Váci Mihály Kulturális Központ, Színházterem",
+   "ic": "zene",
+   "url": "https://www.programturizmus.hu/ajanlat-koncert-nyiregyhaza.html",
+   "t": {
+    "hu": "White Christmas – adventi koncert",
+    "en": "White Christmas – Advent concert",
+    "de": "White Christmas – Adventskonzert",
+    "pl": "White Christmas – koncert adwentowy",
+    "sk": "White Christmas – adventný koncert",
+    "ro": "White Christmas – concert de Advent",
+    "uk": "White Christmas – адвентський концерт"
+   },
+   "d": {
+    "hu": "Adventi koncert a nyíregyházi Váci Mihály Kulturális Központ színháztermében.",
+    "en": "Advent concert in the theatre hall of the Váci Mihály Cultural Centre, Nyíregyháza.",
+    "de": "Adventskonzert im Theatersaal des Kulturzentrums Váci Mihály in Nyíregyháza.",
+    "pl": "Koncert adwentowy w sali teatralnej Centrum Kultury Váci Mihály w Nyíregyházie.",
+    "sk": "Adventný koncert v divadelnej sále Kultúrneho centra Váci Mihálya v Níređháze.",
+    "ro": "Concert de Advent în sala de teatru a Centrului Cultural Váci Mihály din Nyíregyháza.",
+    "uk": "Адвентський концерт у театральній залі Культурного центру Ваці Міхая в Ніредьгазі."
+   }
+  }
  ]
 }

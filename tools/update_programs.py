@@ -2,13 +2,15 @@
 
 Források:
   1. hajduszoboszlo.hu hivatalos rendezvény-API (/wp-json/hsz/v1/rendezvenyek)
-  2. programturizmus.hu programoldalak (Hajdúszoboszló, Debrecen, Nyíregyháza, Hortobágy, Tisza-tó)
+  2. debreceniprogramok.com – Debrecen hivatalos programnaptára (részletes: időpont, helyszín, címkék, leírás)
+  3. programturizmus.hu programoldalak (Hajdúszoboszló, Debrecen, Nyíregyháza, Hortobágy, Tisza-tó)
 Kimenet: data/events_raw.json (magyar nyelvű nyers lista, a következő DAYS napra).
 A fordítást és a rövid leírásokat a napi frissítés (Claude) készíti el belőle: data/programs.json.
 """
 import json, re, sys, os, datetime as dt, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from scrape import rows
+import debrecen
 
 DAYS = 10
 UA = {"User-Agent": "Mozilla/5.0 (DelibabKiosk/1.0)"}
@@ -44,7 +46,12 @@ def main(today=None):
                         "cat": r.get("kategoria"), "free": bool(r.get("ingyenes")),
                         "details": (r.get("leiras") or "")[:1500], "url": r.get("link"), "source": "hajduszoboszlo.hu"})
     except Exception as e: print("HIBA hajduszoboszlo.hu", e, file=sys.stderr)
-    # 2. programturizmus.hu
+    # 2. debreceniprogramok.com
+    try:
+        for r in debrecen.events(today, DAYS):
+            r["km"] = 20; out.append(r)
+    except Exception as e: print("HIBA debreceniprogramok.com", e, file=sys.stderr)
+    # 3. programturizmus.hu
     for region, pages in HUBS.items():
         for p in pages:
             try:
@@ -58,7 +65,8 @@ def main(today=None):
             except Exception as e: print("HIBA", p, e, file=sys.stderr)
     # szűrés: időablak, konkurensek, ismétlődések, gyűjtőoldalak
     res, seen = [], set()
-    for r in sorted(out, key=lambda r: (r["source"] != "hajduszoboszlo.hu", r["date"], r["time"] or "")):
+    prio = {"hajduszoboszlo.hu": 0, "debreceniprogramok.com": 1}
+    for r in sorted(out, key=lambda r: (prio.get(r["source"], 2), r["date"], r["time"] or "")):
         start = dt.date.fromisoformat(r["date"]); end = dt.date.fromisoformat(r["end"]) if r["end"] else start
         if end < today or start > last: continue
         if (end - start).days > 45: continue                       # egész éves gyűjtőajánlatok

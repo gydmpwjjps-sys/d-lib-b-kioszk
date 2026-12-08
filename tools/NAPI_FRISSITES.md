@@ -17,6 +17,7 @@ Ezt a leírást a naponta futó ütemezett feladat követi. Cél: a kioszk „Pr
    ```
    Szabályok:
    - **Konkurens szállodák, éttermek, panziók, apartmanok, cukrászdák ajánlatait és helyszíneit hagyd ki** (pl. Hotel Silver, Barátság Hotel, Nelson Hotel bowling/étterem). A Hungarospa / Aqua-Palace fürdő nem konkurens, maradhat.
+   - **Debrecen** (forrás: debreceniprogramok.com, a `tags` mezőben a címkékkel): a szállodai vendégnek érdekes programokat válogasd ki, naponta legfeljebb kb. 5-öt. Előnyben: advent és ünnepi programok, koncertek, családi és gyerekprogramok, kiállításmegnyitók és tárlatvezetések, színház, bábszínház, táncműsor, vásár. Hagyd ki: rendszeres sport- és fitneszórák (aquafitness, jóga, gerinctorna stb.), egyetemi bulik és klubestek, átlagos mozivetítések, kerekasztal-beszélgetések és szakmai előadások. Az időpontot, helyszínt és a jegyárat (ha a leírásban szerepel) a debreceniprogramok.com adataiból vedd.
    - Az ismétlődő tételeket (ugyanaz az esemény két forrásból, eltérő címmel) vond össze; a hajduszoboszlo.hu adatát részesítsd előnyben.
    - Hagyd ki az egész éves gyűjtőajánlatokat és a 45 napnál hosszabb tételeket; a többnapos vásárok (advent stb.) maradhatnak.
    - Csak valódi, dátumozott programok kerüljenek be. Ne találj ki időpontot, árat vagy részletet: ami a forrásban nincs benne, azt hagyd el.
