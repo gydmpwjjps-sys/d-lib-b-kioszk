@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T12:00",
- "from": "2026-12-08",
- "to": "2026-12-18",
+ "updated": "2026-12-09T04:45",
+ "from": "2026-12-09",
+ "to": "2026-12-19",
  "events": [
   {
    "id": "deb-advent",
@@ -116,62 +116,6 @@
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
    }
-  },
-  {
-   "id": "nagytemplom-fenyek",
-   "date": "2026-12-08",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
-   "t": {
-    "hu": "Adventi fények a Nagytemplomból",
-    "en": "Advent Lights from the Great Church",
-    "de": "Adventslichter aus der Großen Kirche",
-    "pl": "Adwentowe światła z Wielkiego Kościoła",
-    "sk": "Adventné svetlá z Veľkého kostola",
-    "ro": "Lumini de Advent din Marea Biserică",
-    "uk": "Адвентські вогні з Великої церкви"
-   },
-   "d": {
-    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
-    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
-    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
-    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
-    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
-    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
-    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
-   },
-   "time": "17:00"
-  },
-  {
-   "id": "per-aspera",
-   "date": "2026-12-08",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/per-aspera-ad-astra",
-   "t": {
-    "hu": "Per aspera ad astra – komolyzenei koncert",
-    "en": "Per aspera ad astra – classical concert",
-    "de": "Per aspera ad astra – klassisches Konzert",
-    "pl": "Per aspera ad astra – koncert muzyki klasycznej",
-    "sk": "Per aspera ad astra – koncert vážnej hudby",
-    "ro": "Per aspera ad astra – concert de muzică clasică",
-    "uk": "Per aspera ad astra – концерт класичної музики"
-   },
-   "d": {
-    "hu": "Komolyzenei koncert a debreceni Kölcsey Központban.",
-    "en": "A classical music concert at the Kölcsey Centre in Debrecen.",
-    "de": "Klassisches Konzert im Kölcsey-Zentrum in Debrecen.",
-    "pl": "Koncert muzyki klasycznej w Centrum Kölcsey w Debreczynie.",
-    "sk": "Koncert vážnej hudby v Centre Kölcsey v Debrecíne.",
-    "ro": "Concert de muzică clasică la Centrul Kölcsey din Debrețin.",
-    "uk": "Концерт класичної музики в Центрі Кельчеї в Дебрецені."
-   },
-   "time": "19:00"
   },
   {
    "id": "deb-deri-tarlat",
@@ -395,6 +339,34 @@
     "sk": "„Moderný v tradíciách“ – otvorenie výstavy ľudového umenia.",
     "ro": "„Modern în tradiții” – vernisajul unei expoziții de artă populară.",
     "uk": "«Сучасне в традиціях» – відкриття виставки народного мистецтва."
+   }
+  },
+  {
+   "id": "deb-tanc-ut",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Csokonai Fórum",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/vagyok-az-uton-en-vagyok-az-ut-a-modern-tanc-jatek-studio-tanceloadasa",
+   "t": {
+    "hu": "Vagyok az úton – táncszínházi előadás",
+    "en": "I Am on the Way – dance theatre",
+    "de": "Ich bin unterwegs – Tanztheater",
+    "pl": "Jestem w drodze – teatr tańca",
+    "sk": "Som na ceste – tanečné divadlo",
+    "ro": "Sunt pe drum – teatru-dans",
+    "uk": "Я в дорозі – танцювальний театр"
+   },
+   "d": {
+    "hu": "A Modern Tánc-Játék Stúdió előadása a hitről és az emberi útkeresésről.",
+    "en": "The Modern Tánc-Játék Studio's performance on faith and the search for one's path.",
+    "de": "Aufführung des Modern Tánc-Játék Studios über Glauben und Sinnsuche.",
+    "pl": "Spektakl Modern Tánc-Játék Stúdió o wierze i poszukiwaniu własnej drogi.",
+    "sk": "Predstavenie štúdia Modern Tánc-Játék o viere a hľadaní vlastnej cesty.",
+    "ro": "Spectacolul studioului Modern Tánc-Játék despre credință și căutarea drumului.",
+    "uk": "Вистава студії Modern Tánc-Játék про віру та пошук свого шляху."
    }
   },
   {
@@ -1044,6 +1016,119 @@
    "time": "17:00"
   },
   {
+   "id": "deb-modem-tarlat",
+   "date": "2026-12-15",
+   "time": "17:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "MODEM Modern és Kortárs Művészeti Központ",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/torok-krisztian-gabor-kuratori-tarlatvezetese-az-eletmuvelok-cimu-kiallitason",
+   "t": {
+    "hu": "Kurátori tárlatvezetés: Életművelők",
+    "en": "Curator's tour: Cultivators of Life",
+    "de": "Kuratorenführung: Lebenskultivierende",
+    "pl": "Oprowadzanie kuratorskie: Kultywatorzy życia",
+    "sk": "Kurátorská prehliadka: Pestovatelia života",
+    "ro": "Tur ghidat de curator: Cultivatorii vieții",
+    "uk": "Кураторська екскурсія: Плекачі життя"
+   },
+   "d": {
+    "hu": "Török Krisztián Gábor kurátor vezetésével a művészet és az ökológia kapcsolatáról.",
+    "en": "Guided by curator Krisztián Gábor Török, on the links between art and ecology.",
+    "de": "Mit Kurator Krisztián Gábor Török über Kunst und Ökologie.",
+    "pl": "Z kuratorem Krisztiánem Gáborem Törökiem o sztuce i ekologii.",
+    "sk": "S kurátorom Krisztiánom Gáborom Törökom o umení a ekológii.",
+    "ro": "Cu curatorul Krisztián Gábor Török, despre artă și ecologie.",
+    "uk": "З куратором Крістіаном Габором Тьорьоком про мистецтво та екологію."
+   }
+  },
+  {
+   "id": "eroforrasok",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "info",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/rejtett-eroforrasaink-kapcsolatok/",
+   "t": {
+    "hu": "Rejtett erőforrásaink – Kapcsolatok – előadás",
+    "en": "Our Hidden Resources – Relationships – talk",
+    "de": "Unsere verborgenen Ressourcen – Beziehungen – Vortrag",
+    "pl": "Nasze ukryte zasoby – Relacje – wykład",
+    "sk": "Naše skryté zdroje – Vzťahy – prednáška",
+    "ro": "Resursele noastre ascunse – Relațiile – prelegere",
+    "uk": "Наші приховані ресурси – Стосунки – лекція"
+   },
+   "d": {
+    "hu": "Uzsalyné dr. Pécsi Rita előadása az emberi kapcsolatokról. Ingyenes, magyar nyelvű.",
+    "en": "Dr Rita Uzsalyné Pécsi's talk on human relationships. Free, in Hungarian.",
+    "de": "Vortrag von Dr. Rita Uzsalyné Pécsi über Beziehungen. Kostenlos, auf Ungarisch.",
+    "pl": "Wykład dr Rity Uzsalyné Pécsi o relacjach. Bezpłatnie, po węgiersku.",
+    "sk": "Prednáška Dr. Rity Uzsalyné Pécsi o vzťahoch. Zadarmo, v maďarčine.",
+    "ro": "Prelegerea dr. Rita Uzsalyné Pécsi despre relații. Gratuit, în limba maghiară.",
+    "uk": "Лекція д-ри Ріти Ужаляне Печі про стосунки. Безкоштовно, угорською."
+   }
+  },
+  {
+   "id": "deb-koruti",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "VOKE Egyetértés Művelődési Központ",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/oszi-szinhazi-estek-koruti-szinhaz-a-szerencsetlen-es-a-ket-hulye-occse-komedia",
+   "t": {
+    "hu": "A szerencsétlen és a két hülye öccse – vígjáték",
+    "en": "The Unlucky One and His Two Silly Brothers – comedy",
+    "de": "Der Pechvogel und seine zwei dummen Brüder – Komödie",
+    "pl": "Pechowiec i jego dwaj głupi bracia – komedia",
+    "sk": "Smoliar a jeho dvaja hlúpi bratia – komédia",
+    "ro": "Ghinionistul și cei doi frați proști – comedie",
+    "uk": "Невдаха та двоє його дурних братів – комедія"
+   },
+   "d": {
+    "hu": "A Körúti Színház vígjátéka egy örökbefogadás körüli bonyodalmakról, magyar nyelven.",
+    "en": "Körúti Theatre comedy about mix-ups around an adoption, in Hungarian.",
+    "de": "Komödie des Körúti-Theaters über Verwicklungen bei einer Adoption, auf Ungarisch.",
+    "pl": "Komedia Teatru Körúti o perypetiach wokół adopcji, po węgiersku.",
+    "sk": "Komédia divadla Körúti o zápletkách okolo adopcie, v maďarčine.",
+    "ro": "Comedia Teatrului Körúti despre încurcături legate de o adopție, în maghiară.",
+    "uk": "Комедія театру Körúti про плутанину довкола всиновлення, угорською."
+   }
+  },
+  {
+   "id": "deb-modem-pulcsi",
+   "date": "2026-12-18",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "MODEM Modern és Kortárs Művészeti Központ",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/ez-a-nap-azoke-akik-ingyenes-kiallitaslatogatas-a-modem-ben-2",
+   "t": {
+    "hu": "Ingyenes MODEM-látogatás karácsonyi pulóverben",
+    "en": "Free MODEM visit in a Christmas jumper",
+    "de": "Freier MODEM-Besuch im Weihnachtspullover",
+    "pl": "Bezpłatne zwiedzanie MODEM w świątecznym swetrze",
+    "sk": "Bezplatná návšteva MODEM vo vianočnom svetri",
+    "ro": "Vizită gratuită la MODEM în pulover de Crăciun",
+    "uk": "Безкоштовне відвідування MODEM у різдвяному светрі"
+   },
+   "d": {
+    "hu": "Karácsonyi pulóverben érkezve ingyenesen látogathatók a MODEM kiállításai.",
+    "en": "Wear a Christmas jumper and visit MODEM's exhibitions free of charge.",
+    "de": "Mit Weihnachtspullover sind die MODEM-Ausstellungen kostenlos.",
+    "pl": "W świątecznym swetrze wystawy MODEM można zwiedzać bezpłatnie.",
+    "sk": "Vo vianočnom svetri sú výstavy MODEM zadarmo.",
+    "ro": "Cu un pulover de Crăciun, expozițiile MODEM pot fi vizitate gratuit.",
+    "uk": "У різдвяному светрі виставки MODEM можна відвідати безкоштовно."
+   }
+  },
+  {
    "id": "triasz",
    "date": "2026-12-18",
    "time": "19:00",
@@ -1124,6 +1209,119 @@
     "sk": "Adventný koncert v divadelnej sále Kultúrneho centra Váci Mihálya v Níređháze.",
     "ro": "Concert de Advent în sala de teatru a Centrului Cultural Váci Mihály din Nyíregyháza.",
     "uk": "Адвентський концерт у театральній залі Культурного центру Ваці Міхая в Ніредьгазі."
+   }
+  },
+  {
+   "id": "deb-kisauto",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "VOKE Egyetértés Művelődési Központ",
+   "ic": "gyerek",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/kisautoborze-4",
+   "t": {
+    "hu": "Kisautóbörze",
+    "en": "Toy car fair",
+    "de": "Modellautobörse",
+    "pl": "Giełda samochodzików",
+    "sk": "Burza autíčok",
+    "ro": "Târg de mașinuțe",
+    "uk": "Ярмарок іграшкових автомобілів"
+   },
+   "d": {
+    "hu": "Játék- és modellautók vására gyűjtőknek és családoknak. A belépés díjtalan.",
+    "en": "Toy and model car fair for collectors and families. Free entry.",
+    "de": "Spielzeug- und Modellautobörse für Sammler und Familien. Eintritt frei.",
+    "pl": "Giełda zabawkowych i modelarskich aut dla kolekcjonerów i rodzin. Wstęp wolny.",
+    "sk": "Burza hračkových a modelových áut pre zberateľov a rodiny. Vstup voľný.",
+    "ro": "Târg de mașinuțe și machete pentru colecționari și familii. Intrare liberă.",
+    "uk": "Ярмарок іграшкових і моделей авто для колекціонерів і родин. Вхід вільний."
+   }
+  },
+  {
+   "id": "baptista",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Kovács Máté Városi Művelődési Központ",
+   "ic": "zene",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-koncert-hajduszoboszloi-baptista-gyulekezet/",
+   "t": {
+    "hu": "Karácsonyi koncert – Baptista Gyülekezet",
+    "en": "Christmas concert – Baptist Congregation",
+    "de": "Weihnachtskonzert – Baptistengemeinde",
+    "pl": "Koncert bożonarodzeniowy – Zbór Baptystów",
+    "sk": "Vianočný koncert – Baptistický zbor",
+    "ro": "Concert de Crăciun – Comunitatea Baptistă",
+    "uk": "Різдвяний концерт – Баптистська громада"
+   },
+   "d": {
+    "hu": "Ünnepi dallamok a Hajdúszoboszlói Baptista Gyülekezet zenei csapatával. Ingyenes.",
+    "en": "Festive music by the Hajdúszoboszló Baptist Congregation's band. Free.",
+    "de": "Festliche Melodien mit der Musikgruppe der Baptistengemeinde. Kostenlos.",
+    "pl": "Świąteczne melodie w wykonaniu zespołu zboru baptystów. Bezpłatnie.",
+    "sk": "Sviatočné melódie v podaní hudobnej skupiny baptistického zboru. Zadarmo.",
+    "ro": "Melodii de sărbătoare cu formația Comunității Baptiste. Gratuit.",
+    "uk": "Святкові мелодії у виконанні гурту баптистської громади. Безкоштовно."
+   }
+  },
+  {
+   "id": "deb-retro",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Főnix Aréna",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/retro-sensation-the-no1",
+   "t": {
+    "hu": "Retro Sensation – retró zenei fesztivál",
+    "en": "Retro Sensation – retro music festival",
+    "de": "Retro Sensation – Retro-Musikfestival",
+    "pl": "Retro Sensation – festiwal muzyki retro",
+    "sk": "Retro Sensation – retro hudobný festival",
+    "ro": "Retro Sensation – festival de muzică retro",
+    "uk": "Retro Sensation – фестиваль ретро-музики"
+   },
+   "d": {
+    "hu": "Koncertek és látványshow a 90-es és 2000-es évek slágereivel, kapunyitás 18 órakor.",
+    "en": "Concerts and a light show with 90s and 2000s hits; doors open at 18:00.",
+    "de": "Konzerte und Lichtshow mit Hits der 90er und 2000er, Einlass 18 Uhr.",
+    "pl": "Koncerty i show z przebojami lat 90. i 2000., wejście od 18:00.",
+    "sk": "Koncerty a svetelná šou s hitmi 90. a 2000. rokov, vstup od 18:00.",
+    "ro": "Concerte și show cu hituri din anii '90 și 2000, acces de la 18:00.",
+    "uk": "Концерти та шоу з хітами 90-х і 2000-х, вхід з 18:00."
+   }
+  },
+  {
+   "id": "rock-jotekonysagi",
+   "date": "2026-12-19",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/jotekonysagi-koncert-a-rock-cafeban/",
+   "t": {
+    "hu": "Jótékonysági Rock Karácsony",
+    "en": "Charity Rock Christmas",
+    "de": "Benefiz-Rockweihnacht",
+    "pl": "Charytatywne Rockowe Święta",
+    "sk": "Charitatívne rockové Vianoce",
+    "ro": "Crăciun rock caritabil",
+    "uk": "Благодійне рок-Різдво"
+   },
+   "d": {
+    "hu": "Helyi zenészek koncertje állatvédők javára. Belépő 4 000 Ft, csak a helyszínen.",
+    "en": "Local musicians play for an animal welfare charity. Tickets HUF 4,000, at the door only.",
+    "de": "Lokale Musiker spielen für den Tierschutz. Eintritt 4.000 Ft, nur an der Abendkasse.",
+    "pl": "Lokalni muzycy grają na rzecz ochrony zwierząt. Bilet 4000 Ft, tylko na miejscu.",
+    "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
+    "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
+    "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
    }
   }
  ]
