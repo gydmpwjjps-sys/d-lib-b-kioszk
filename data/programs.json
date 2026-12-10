@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T04:45",
- "from": "2026-12-09",
- "to": "2026-12-19",
+ "updated": "2026-12-10T04:39",
+ "from": "2026-12-10",
+ "to": "2026-12-20",
  "events": [
   {
    "id": "deb-advent",
@@ -115,118 +115,6 @@
     "sk": "Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.",
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
-   }
-  },
-  {
-   "id": "deb-deri-tarlat",
-   "date": "2026-12-09",
-   "time": "17:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Déri Múzeum",
-   "ic": "info",
-   "url": "https://debreceniprogramok.com/hu/programok/farkas-es-holdvilag",
-   "t": {
-    "hu": "Farkas és holdvilág – régészeti tárlatvezetés",
-    "en": "Wolf and Moonlight – archaeology guided tour",
-    "de": "Wolf und Mondlicht – archäologische Führung",
-    "pl": "Wilk i księżyc – oprowadzanie archeologiczne",
-    "sk": "Vlk a mesačný svit – archeologická prehliadka",
-    "ro": "Lupul și lumina lunii – tur ghidat arheologic",
-    "uk": "Вовк і місячне сяйво – археологічна екскурсія"
-   },
-   "d": {
-    "hu": "Szolnoki László régész vezetése a „Szepes anno” kiállításban, múzeumi belépővel.",
-    "en": "Archaeologist László Szolnoki guides the “Szepes anno” exhibition; museum ticket required.",
-    "de": "Der Archäologe László Szolnoki führt durch die Ausstellung „Szepes anno“; mit Museumsticket.",
-    "pl": "Archeolog László Szolnoki oprowadza po wystawie „Szepes anno”; bilet muzealny.",
-    "sk": "Archeológ László Szolnoki sprevádza výstavou „Szepes anno“; so vstupenkou do múzea.",
-    "ro": "Arheologul László Szolnoki prezintă expoziția „Szepes anno”; cu bilet de muzeu.",
-    "uk": "Археолог Ласло Сольноки проводить екскурсію виставкою «Szepes anno»; за квитком до музею."
-   }
-  },
-  {
-   "id": "funny-money",
-   "date": "2026-12-09",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "VOKE Egyetértés Művelődési Központ",
-   "ic": "info",
-   "url": "https://debreceniprogramok.com/hu/programok/banfalvy-studio-funny-money",
-   "t": {
-    "hu": "Ray Cooney: Funny Money",
-    "en": "Ray Cooney: Funny Money",
-    "de": "Ray Cooney: Funny Money",
-    "pl": "Ray Cooney: Funny Money",
-    "sk": "Ray Cooney: Funny Money",
-    "ro": "Ray Cooney: Funny Money",
-    "uk": "Рей Куні: Funny Money"
-   },
-   "d": {
-    "hu": "Ray Cooney vígjátéka a Bánfalvy Stúdió előadásában.",
-    "en": "Ray Cooney's comedy performed by the Bánfalvy Stúdió.",
-    "de": "Ray Cooneys Komödie, gespielt vom Bánfalvy Stúdió.",
-    "pl": "Komedia Raya Cooneya w wykonaniu Bánfalvy Stúdió.",
-    "sk": "Komédia Raya Cooneyho v podaní Bánfalvy Stúdió.",
-    "ro": "Comedia lui Ray Cooney în interpretarea Bánfalvy Stúdió.",
-    "uk": "Комедія Рея Куні у виконанні Bánfalvy Stúdió."
-   },
-   "time": "19:00"
-  },
-  {
-   "id": "deb-sinatra",
-   "date": "2026-12-09",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/the-best-of-sinatra",
-   "t": {
-    "hu": "The Best of Sinatra – tribute koncert",
-    "en": "The Best of Sinatra – tribute concert",
-    "de": "The Best of Sinatra – Tribute-Konzert",
-    "pl": "The Best of Sinatra – koncert tribute",
-    "sk": "The Best of Sinatra – tribute koncert",
-    "ro": "The Best of Sinatra – concert tribut",
-    "uk": "The Best of Sinatra – триб'ют-концерт"
-   },
-   "d": {
-    "hu": "Robert Scott és a Budapest Jazz Orchestra Frank Sinatra legszebb dalaival.",
-    "en": "Robert Scott and the Budapest Jazz Orchestra perform Frank Sinatra's greatest songs.",
-    "de": "Robert Scott und das Budapest Jazz Orchestra mit Frank Sinatras schönsten Songs.",
-    "pl": "Robert Scott i Budapest Jazz Orchestra w największych przebojach Franka Sinatry.",
-    "sk": "Robert Scott a Budapest Jazz Orchestra s najkrajšími piesňami Franka Sinatru.",
-    "ro": "Robert Scott și Budapest Jazz Orchestra cu cele mai frumoase cântece ale lui Frank Sinatra.",
-    "uk": "Роберт Скотт і Budapest Jazz Orchestra з найкращими піснями Френка Сінатри."
-   }
-  },
-  {
-   "id": "deb-szekeres",
-   "date": "2026-12-09",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/szekeres-adrien-unnepi-koncertje",
-   "t": {
-    "hu": "Szekeres Adrien ünnepi koncertje",
-    "en": "Adrien Szekeres – festive concert",
-    "de": "Adrien Szekeres – Festkonzert",
-    "pl": "Adrien Szekeres – koncert świąteczny",
-    "sk": "Adrien Szekeres – sviatočný koncert",
-    "ro": "Adrien Szekeres – concert festiv",
-    "uk": "Адрієн Секереш – святковий концерт"
-   },
-   "d": {
-    "hu": "Tradicionális és saját karácsonyi dalok a Nagytemplomban.",
-    "en": "Traditional and original Christmas songs in the Great Church.",
-    "de": "Traditionelle und eigene Weihnachtslieder in der Großen Kirche.",
-    "pl": "Tradycyjne i autorskie piosenki świąteczne w Wielkim Kościele.",
-    "sk": "Tradičné aj vlastné vianočné piesne vo Veľkom kostole.",
-    "ro": "Cântece de Crăciun tradiționale și proprii în Marea Biserică.",
-    "uk": "Традиційні та власні різдвяні пісні у Великій церкві."
    }
   },
   {
@@ -653,6 +541,34 @@
    }
   },
   {
+   "id": "deb-thuroczy",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Apolló Mozi",
+   "ic": "info",
+   "url": "https://debreceniprogramok.com/hu/programok/egyeletem-thuroczy-szabolcs",
+   "t": {
+    "hu": "EgyÉletem – Thuróczy Szabolcs",
+    "en": "EgyÉletem – Szabolcs Thuróczy",
+    "de": "EgyÉletem – Szabolcs Thuróczy",
+    "pl": "EgyÉletem – Szabolcs Thuróczy",
+    "sk": "EgyÉletem – Szabolcs Thuróczy",
+    "ro": "EgyÉletem – Szabolcs Thuróczy",
+    "uk": "EgyÉletem – Саболч Туроці"
+   },
+   "d": {
+    "hu": "A népszerű színész személyes, humoros élettörténet-estje, magyar nyelven.",
+    "en": "A personal, humorous life-story evening by the popular actor, in Hungarian.",
+    "de": "Persönlicher, humorvoller Lebensgeschichten-Abend des beliebten Schauspielers, auf Ungarisch.",
+    "pl": "Osobisty, humorystyczny wieczór wspomnień popularnego aktora, po węgiersku.",
+    "sk": "Osobný, humorný večer životných príbehov populárneho herca, v maďarčine.",
+    "ro": "O seară personală și plină de umor a îndrăgitului actor, în limba maghiară.",
+    "uk": "Особистий, гумористичний вечір життєвих історій популярного актора, угорською."
+   }
+  },
+  {
    "id": "sisterbig",
    "date": "2026-12-12",
    "city": "Hajdúszoboszló",
@@ -731,6 +647,33 @@
     "sk": "Tradičné zimné zvyky v skanzene.",
     "ro": "Obiceiuri tradiționale de iarnă în muzeul în aer liber.",
     "uk": "Традиційні зимові звичаї в музеї просто неба."
+   }
+  },
+  {
+   "id": "hortobagy-fogathajto",
+   "date": "2026-12-12",
+   "city": "Hortobágy",
+   "km": 40,
+   "place": "Mátai Ménes",
+   "ic": "tanya",
+   "url": "https://www.programturizmus.hu/ajanlat-hortobagyi-fogathajto-verseny.html",
+   "t": {
+    "hu": "Hortobágyi fedeles fogathajtó verseny",
+    "en": "Hortobágy indoor carriage driving competition",
+    "de": "Hortobágyer Hallen-Fahrturnier",
+    "pl": "Halowe zawody powożenia w Hortobágy",
+    "sk": "Hortobáďské halové preteky záprahov",
+    "ro": "Concurs de atelaje în manej la Hortobágy",
+    "uk": "Змагання з керування упряжками в манежі Гортобадя"
+   },
+   "d": {
+    "hu": "A téli fogathajtó versenysorozat fordulója a Mátai Ménesben.",
+    "en": "A round of the winter carriage driving series at the Máta Stud.",
+    "de": "Eine Runde der winterlichen Fahrsport-Serie im Gestüt Máta.",
+    "pl": "Runda zimowej serii zawodów powożenia w Stadninie Máta.",
+    "sk": "Kolo zimnej série pretekov záprahov v žrebčíne Máta.",
+    "ro": "O etapă a seriei de iarnă de atelaje la herghelia Máta.",
+    "uk": "Етап зимової серії змагань упряжок на кінному заводі Мата."
    }
   },
   {
@@ -816,6 +759,35 @@
     "sk": "Piesne z Ľadového kráľovstva, Na vlásku a ďalších, od 4 rokov.",
     "ro": "Cântece din Regatul de gheață, O poveste încâlcită și altele, de la 4 ani.",
     "uk": "Пісні з «Крижаного серця», «Рапунцель» та інших, від 4 років."
+   }
+  },
+  {
+   "id": "deb-kovacs",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Régi Városháza udvara",
+   "ic": "naptar",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/adventi-talalkozas-kovacsmesterekkel",
+   "t": {
+    "hu": "Adventi találkozás kovácsmesterekkel",
+    "en": "Advent meeting with master blacksmiths",
+    "de": "Adventstreffen mit Schmiedemeistern",
+    "pl": "Adwentowe spotkanie z mistrzami kowalstwa",
+    "sk": "Adventné stretnutie s kováčskymi majstrami",
+    "ro": "Întâlnire de Advent cu meșteri fierari",
+    "uk": "Адвентова зустріч із майстрами-ковалями"
+   },
+   "d": {
+    "hu": "Kovácsbemutató 11 és 19 óra között, a mesterséget gyerekek is kipróbálhatják.",
+    "en": "Blacksmithing demonstration from 11:00 to 19:00; children can try the craft too.",
+    "de": "Schmiedevorführung von 11 bis 19 Uhr; auch Kinder können es selbst ausprobieren.",
+    "pl": "Pokaz kowalstwa od 11:00 do 19:00, dzieci też mogą spróbować.",
+    "sk": "Ukážka kováčstva od 11:00 do 19:00, vyskúšať si ho môžu aj deti.",
+    "ro": "Demonstrație de fierărie între 11:00 și 19:00; și copiii pot încerca meșteșugul.",
+    "uk": "Ковальські показові виступи з 11:00 до 19:00, діти також можуть спробувати."
    }
   },
   {
@@ -1101,6 +1073,35 @@
    }
   },
   {
+   "id": "deb-lampas",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "gyerek",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/lampaskeszito-workshop",
+   "t": {
+    "hu": "Lámpáskészítő workshop",
+    "en": "Lantern-making workshop",
+    "de": "Laternen-Bastelworkshop",
+    "pl": "Warsztaty robienia lampionów",
+    "sk": "Workshop výroby lampášov",
+    "ro": "Atelier de confecționat felinare",
+    "uk": "Майстер-клас із виготовлення ліхтариків"
+   },
+   "d": {
+    "hu": "Adventi lámpáskészítés családoknak 16 és 19 óra között.",
+    "en": "Advent lantern-making for families from 16:00 to 19:00.",
+    "de": "Adventliches Laternenbasteln für Familien von 16 bis 19 Uhr.",
+    "pl": "Adwentowe robienie lampionów dla rodzin od 16:00 do 19:00.",
+    "sk": "Adventná výroba lampášov pre rodiny od 16:00 do 19:00.",
+    "ro": "Confecționare de felinare de Advent pentru familii, între 16:00 și 19:00.",
+    "uk": "Адвентове виготовлення ліхтариків для родин з 16:00 до 19:00."
+   }
+  },
+  {
    "id": "deb-modem-pulcsi",
    "date": "2026-12-18",
    "time": "10:00",
@@ -1241,6 +1242,34 @@
    }
   },
   {
+   "id": "deb-agora2",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Agóra Tudományos Élményközpont",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/hetvegi-tudomany-a-jeg-birodalma-1",
+   "t": {
+    "hu": "Hétvégi tudomány: A jég birodalma",
+    "en": "Weekend Science: The Realm of Ice",
+    "de": "Wochenend-Wissenschaft: Das Reich des Eises",
+    "pl": "Weekendowa nauka: Królestwo lodu",
+    "sk": "Víkendová veda: Ríša ľadu",
+    "ro": "Știința de weekend: Tărâmul gheții",
+    "uk": "Наука вихідного дня: Царство льоду"
+   },
+   "d": {
+    "hu": "Interaktív foglalkozás a sarkvidékekről 8 éves kortól, Agóra-belépővel.",
+    "en": "Interactive session on the polar regions for ages 8+, with Agóra admission.",
+    "de": "Interaktive Stunde über die Polarregionen ab 8 Jahren, mit Agóra-Eintritt.",
+    "pl": "Interaktywne zajęcia o regionach polarnych od 8 lat, z biletem do Agóry.",
+    "sk": "Interaktívny program o polárnych oblastiach od 8 rokov, so vstupenkou do Agóry.",
+    "ro": "Atelier interactiv despre regiunile polare, de la 8 ani, cu bilet Agóra.",
+    "uk": "Інтерактивне заняття про полярні регіони з 8 років, за квитком до Агори."
+   }
+  },
+  {
    "id": "baptista",
    "date": "2026-12-19",
    "time": "17:00",
@@ -1322,6 +1351,90 @@
     "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
     "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
     "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
+   }
+  },
+  {
+   "id": "deb-grincs",
+   "date": "2026-12-20",
+   "time": "10:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "VOKE Egyetértés Művelődési Központ",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/grincs-aki-elrabolta-a-karacsonyt",
+   "t": {
+    "hu": "Grincs, aki elrabolta a karácsonyt",
+    "en": "The Grinch Who Stole Christmas",
+    "de": "Der Grinch, der Weihnachten stahl",
+    "pl": "Grinch, który ukradł święta",
+    "sk": "Grinch, ktorý ukradol Vianoce",
+    "ro": "Grinch, cel care a furat Crăciunul",
+    "uk": "Ґрінч, який викрав Різдво"
+   },
+   "d": {
+    "hu": "Vidám, szívmelengető gyerekszínházi előadás, magyar nyelven.",
+    "en": "A cheerful, heart-warming children's theatre show, in Hungarian.",
+    "de": "Fröhliches, herzerwärmendes Kindertheater, auf Ungarisch.",
+    "pl": "Wesoły, wzruszający spektakl dla dzieci, po węgiersku.",
+    "sk": "Veselé a srdečné detské divadelné predstavenie, v maďarčine.",
+    "ro": "Spectacol de teatru pentru copii, vesel și emoționant, în limba maghiară.",
+    "uk": "Весела, зворушлива дитяча вистава угорською мовою."
+   }
+  },
+  {
+   "id": "gyertya4",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Halasi Fekete Péter tér",
+   "ic": "naptar",
+   "url": "https://hajduszoboszlo.hu/rendezveny/kozos-adventi-gyertyagyujtas/",
+   "t": {
+    "hu": "Negyedik adventi gyertyagyújtás",
+    "en": "Lighting of the fourth Advent candle",
+    "de": "Entzünden der vierten Adventskerze",
+    "pl": "Zapalenie czwartej świecy adwentowej",
+    "sk": "Zapálenie štvrtej adventnej sviece",
+    "ro": "Aprinderea celei de-a patra lumânări de Advent",
+    "uk": "Запалення четвертої адвентової свічки"
+   },
+   "d": {
+    "hu": "Közös ünnepi gyertyagyújtás a város főterén.",
+    "en": "Shared festive candle lighting on the town's main square.",
+    "de": "Gemeinsames festliches Kerzenanzünden auf dem Hauptplatz.",
+    "pl": "Wspólne świąteczne zapalenie świecy na głównym placu miasta.",
+    "sk": "Spoločné slávnostné zapálenie sviece na hlavnom námestí.",
+    "ro": "Aprindere festivă a lumânării în piața centrală a orașului.",
+    "uk": "Спільне святкове запалення свічки на головній площі міста."
+   }
+  },
+  {
+   "id": "deb-gyertya4",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér",
+   "ic": "naptar",
+   "url": "https://debreceniprogramok.com/hu/programok/iv-adventi-gyertyagyutjas",
+   "t": {
+    "hu": "Negyedik adventi gyertyagyújtás Debrecenben",
+    "en": "Fourth Advent candle lighting in Debrecen",
+    "de": "Vierte Adventskerze in Debrecen",
+    "pl": "Czwarta świeca adwentowa w Debreczynie",
+    "sk": "Štvrtá adventná svieca v Debrecíne",
+    "ro": "A patra lumânare de Advent la Debrecen",
+    "uk": "Четверта адвентова свічка в Дебрецені"
+   },
+   "d": {
+    "hu": "Közös gyertyagyújtás az adventi színpadon, a Régi Városháza előtt.",
+    "en": "Shared candle lighting on the Advent stage in front of the Old Town Hall.",
+    "de": "Gemeinsames Kerzenanzünden auf der Adventsbühne vor dem Alten Rathaus.",
+    "pl": "Wspólne zapalenie świecy na scenie adwentowej przed Starym Ratuszem.",
+    "sk": "Spoločné zapálenie sviece na adventnom pódiu pred Starou radnicou.",
+    "ro": "Aprindere comună a lumânării pe scena de Advent, în fața Vechii Primării.",
+    "uk": "Спільне запалення свічки на адвентовій сцені перед Старою ратушею."
    }
   }
  ]
