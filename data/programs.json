@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T04:39",
- "from": "2026-12-10",
- "to": "2026-12-20",
+ "updated": "2026-12-11T05:38",
+ "from": "2026-12-11",
+ "to": "2026-12-21",
  "events": [
   {
    "id": "deb-advent",
@@ -115,90 +115,6 @@
     "sk": "Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.",
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
-   }
-  },
-  {
-   "id": "nagytemplom-fenyek2",
-   "date": "2026-12-10",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
-   "t": {
-    "hu": "Adventi fények a Nagytemplomból",
-    "en": "Advent Lights from the Great Church",
-    "de": "Adventslichter aus der Großen Kirche",
-    "pl": "Adwentowe światła z Wielkiego Kościoła",
-    "sk": "Adventné svetlá z Veľkého kostola",
-    "ro": "Lumini de Advent din Marea Biserică",
-    "uk": "Адвентські вогні з Великої церкви"
-   },
-   "d": {
-    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
-    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
-    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
-    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
-    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
-    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
-    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
-   },
-   "time": "17:00"
-  },
-  {
-   "id": "deb-campus-jeg",
-   "date": "2026-12-10",
-   "time": "17:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér, jégpálya",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/campus-a-jegen-vol3-forest-bump",
-   "t": {
-    "hu": "Campus a jégen – Forest Bump",
-    "en": "Campus on Ice – Forest Bump",
-    "de": "Campus auf dem Eis – Forest Bump",
-    "pl": "Campus na lodzie – Forest Bump",
-    "sk": "Campus na ľade – Forest Bump",
-    "ro": "Campus pe gheață – Forest Bump",
-    "uk": "Campus на льоду – Forest Bump"
-   },
-   "d": {
-    "hu": "Koncert a korcsolyapályán az adventi vásárban, jégpálya-belépővel.",
-    "en": "Concert on the ice rink at the Advent market, with rink admission.",
-    "de": "Konzert auf der Eisbahn am Adventsmarkt, mit Eisbahn-Eintritt.",
-    "pl": "Koncert na lodowisku na jarmarku adwentowym, z biletem na lodowisko.",
-    "sk": "Koncert na klzisku na adventných trhoch, so vstupom na klzisko.",
-    "ro": "Concert pe patinoarul de la târgul de Advent, cu bilet la patinoar.",
-    "uk": "Концерт на ковзанці адвентського ярмарку, за квитком на ковзанку."
-   }
-  },
-  {
-   "id": "hangfurdo",
-   "date": "2026-12-10",
-   "time": "17:30",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Bocskai István Múzeum",
-   "ic": "wellness",
-   "url": "https://hajduszoboszlo.hu/rendezveny/leleksimogato-hangfurdo/",
-   "t": {
-    "hu": "Léleksimogató hangfürdő",
-    "en": "Soothing sound bath",
-    "de": "Entspannendes Klangbad",
-    "pl": "Kojąca kąpiel dźwiękowa",
-    "sk": "Upokojujúci zvukový kúpeľ",
-    "ro": "Baie de sunete relaxantă",
-    "uk": "Заспокійлива звукова ванна"
-   },
-   "d": {
-    "hu": "60 perces relaxáció, legfeljebb 15 fő, előzetes bejelentkezéssel.",
-    "en": "60-minute relaxation for up to 15 people; booking required.",
-    "de": "60 Minuten Entspannung, max. 15 Personen, Anmeldung nötig.",
-    "pl": "60 minut relaksu, maks. 15 osób, wymagana rejestracja.",
-    "sk": "60-minútová relaxácia, max. 15 osôb, nutné prihlásenie.",
-    "ro": "Relaxare de 60 de minute, max. 15 persoane, cu înscriere.",
-    "uk": "60 хвилин релаксу, до 15 осіб, за попереднім записом."
    }
   },
   {
@@ -1102,6 +1018,35 @@
    }
   },
   {
+   "id": "deb-campus-jeg4",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér, jégpálya",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/campus-a-jegen-vol4-kolibri",
+   "t": {
+    "hu": "Campus a jégen – Kolibri",
+    "en": "Campus on Ice – Kolibri",
+    "de": "Campus auf dem Eis – Kolibri",
+    "pl": "Campus na lodzie – Kolibri",
+    "sk": "Campus na ľade – Kolibri",
+    "ro": "Campus pe gheață – Kolibri",
+    "uk": "Campus на льоду – Kolibri"
+   },
+   "d": {
+    "hu": "Koncert a korcsolyapályán az adventi vásárban, jégpálya-belépővel, 2500 Ft/fő.",
+    "en": "Concert at the ice rink in the Advent market, with rink admission, 2,500 HUF per person.",
+    "de": "Konzert auf der Eisbahn im Adventsmarkt, mit Eisbahn-Eintritt, 2.500 HUF pro Person.",
+    "pl": "Koncert na lodowisku na jarmarku adwentowym, z biletem na lodowisko, 2500 HUF/os.",
+    "sk": "Koncert na klzisku na adventných trhoch, so vstupenkou na klzisko, 2 500 HUF/os.",
+    "ro": "Concert la patinoarul din târgul de Advent, cu bilet la patinoar, 2.500 HUF/pers.",
+    "uk": "Концерт на ковзанці адвент-ярмарку, із вхідним квитком на ковзанку, 2500 HUF з особи."
+   }
+  },
+  {
    "id": "deb-modem-pulcsi",
    "date": "2026-12-18",
    "time": "10:00",
@@ -1435,6 +1380,35 @@
     "sk": "Spoločné zapálenie sviece na adventnom pódiu pred Starou radnicou.",
     "ro": "Aprindere comună a lumânării pe scena de Advent, în fața Vechii Primării.",
     "uk": "Спільне запалення свічки на адвентовій сцені перед Старою ратушею."
+   }
+  },
+  {
+   "id": "deb-demjen80",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/demjen-80-a-szuletesnap",
+   "t": {
+    "hu": "Demjén 80 – A születésnap",
+    "en": "Demjén 80 – The Birthday Concert",
+    "de": "Demjén 80 – Das Geburtstagskonzert",
+    "pl": "Demjén 80 – Koncert urodzinowy",
+    "sk": "Demjén 80 – Narodeninový koncert",
+    "ro": "Demjén 80 – Concertul aniversar",
+    "uk": "Demjén 80 – Концерт до дня народження"
+   },
+   "d": {
+    "hu": "Demjén Ferenc születésnapi koncertje 80. születésnapja napján, ismert dalaival.",
+    "en": "Ferenc Demjén's concert on his 80th birthday, featuring his well-known songs.",
+    "de": "Konzert von Ferenc Demjén an seinem 80. Geburtstag mit seinen bekannten Liedern.",
+    "pl": "Koncert Ferenca Demjéna w dniu jego 80. urodzin, z jego znanymi przebojami.",
+    "sk": "Koncert Ferenca Demjéna v deň jeho 80. narodenín s jeho známymi piesňami.",
+    "ro": "Concertul lui Ferenc Demjén chiar de ziua sa de 80 de ani, cu piesele sale cunoscute.",
+    "uk": "Концерт Ференца Дем'єна в день його 80-річчя з відомими піснями."
    }
   }
  ]
