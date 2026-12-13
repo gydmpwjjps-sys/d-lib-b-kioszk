@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T04:39",
- "from": "2026-12-12",
- "to": "2026-12-22",
+ "updated": "2026-12-13T04:39",
+ "from": "2026-12-13",
+ "to": "2026-12-23",
  "events": [
   {
    "id": "deb-advent",
@@ -118,312 +118,6 @@
    }
   },
   {
-   "id": "ruyter-piac",
-   "date": "2026-12-12",
-   "time": "08:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Ruyter utca, Derce udvar",
-   "ic": "naptar",
-   "url": "https://www.programturizmus.hu/ajanlat-ruyter-utca-termeloi-piac-debrecen.html",
-   "t": {
-    "hu": "Ruyter utcai termelői piac",
-    "en": "Ruyter Street farmers' market",
-    "de": "Bauernmarkt in der Ruyter-Straße",
-    "pl": "Targ rolników na ulicy Ruyter",
-    "sk": "Farmársky trh na Ruyterovej ulici",
-    "ro": "Piața producătorilor din strada Ruyter",
-    "uk": "Фермерський ринок на вулиці Руйтер"
-   },
-   "d": {
-    "hu": "Helyi termelők piaca 8 és 12 óra között: méz, sajt, pékáru és más finomságok.",
-    "en": "Local producers' market from 8 to 12: honey, cheese, bakery goods and more.",
-    "de": "Markt lokaler Erzeuger von 8 bis 12 Uhr: Honig, Käse, Backwaren und mehr.",
-    "pl": "Targ lokalnych producentów od 8 do 12: miód, ser, pieczywo i więcej.",
-    "sk": "Trh miestnych výrobcov od 8 do 12 hod.: med, syr, pečivo a ďalšie.",
-    "ro": "Piața producătorilor locali între 8 și 12: miere, brânză, produse de panificație și altele.",
-    "uk": "Ринок місцевих виробників з 8 до 12: мед, сир, випічка тощо."
-   }
-  },
-  {
-   "id": "kreativ",
-   "date": "2026-12-12",
-   "time": "10:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Kovács Máté Városi Művelődési Központ",
-   "ic": "naptar",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/adventi-kreativ-market/",
-   "t": {
-    "hu": "Adventi Kreatív Market",
-    "en": "Advent Creative Market",
-    "de": "Adventlicher Kreativmarkt",
-    "pl": "Adwentowy jarmark rękodzieła",
-    "sk": "Adventný kreatívny trh",
-    "ro": "Târg creativ de Advent",
-    "uk": "Адвентський креативний ярмарок"
-   },
-   "d": {
-    "hu": "Kézműves ajándékok és ünnepi portékák, ingyenes belépés.",
-    "en": "Handmade gifts and festive goods, free entry.",
-    "de": "Handgemachte Geschenke und Festliches, freier Eintritt.",
-    "pl": "Rękodzieło i świąteczne prezenty, wstęp wolny.",
-    "sk": "Ručne robené darčeky a sviatočný tovar, vstup voľný.",
-    "ro": "Cadouri lucrate manual și produse festive, intrare liberă.",
-    "uk": "Подарунки ручної роботи та святкові товари, вхід вільний."
-   }
-  },
-  {
-   "id": "deb-agora",
-   "date": "2026-12-12",
-   "time": "10:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Agóra Tudományos Élményközpont",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/hetvegi-tudomany-teli-tulelok",
-   "t": {
-    "hu": "Hétvégi tudomány: Téli túlélők",
-    "en": "Weekend Science: Winter Survivors",
-    "de": "Wochenend-Wissenschaft: Winterüberlebende",
-    "pl": "Weekendowa nauka: Zimowi przetrwańcy",
-    "sk": "Víkendová veda: Zimní preživší",
-    "ro": "Știința de weekend: Supraviețuitorii iernii",
-    "uk": "Наука вихідного дня: Зимові виживальники"
-   },
-   "d": {
-    "hu": "Interaktív foglalkozás gyerekeknek arról, hogyan telelnek az állatok.",
-    "en": "Interactive children's session on how animals survive the winter.",
-    "de": "Interaktives Kinderprogramm: Wie Tiere den Winter überstehen.",
-    "pl": "Interaktywne zajęcia dla dzieci o tym, jak zwierzęta zimują.",
-    "sk": "Interaktívny program pre deti o tom, ako zvieratá prezimujú.",
-    "ro": "Atelier interactiv pentru copii despre cum iernează animalele.",
-    "uk": "Інтерактивне заняття для дітей про те, як тварини зимують."
-   }
-  },
-  {
-   "id": "nadudvar",
-   "date": "2026-12-12",
-   "time": "16:30",
-   "city": "Nádudvar",
-   "km": 18,
-   "place": "Nádudvar",
-   "ic": "gyerek",
-   "url": "https://hajduszoboszlo.hu/rendezveny/i-nadudvari-adventi-feny-es-traktoros-felvonulas/",
-   "t": {
-    "hu": "Adventi fény- és traktoros felvonulás",
-    "en": "Advent light and tractor parade",
-    "de": "Advents-Licht- und Traktorenumzug",
-    "pl": "Adwentowa parada świateł i traktorów",
-    "sk": "Adventný svetelný a traktorový sprievod",
-    "ro": "Parada de Advent cu lumini și tractoare",
-    "uk": "Адвентський парад вогнів і тракторів"
-   },
-   "d": {
-    "hu": "Kivilágított traktorok vonulása Nádudvaron, családoknak.",
-    "en": "Illuminated tractors parade through Nádudvar – great for families.",
-    "de": "Beleuchtete Traktoren ziehen durch Nádudvar – ideal für Familien.",
-    "pl": "Podświetlone traktory na ulicach Nádudvar – dla rodzin.",
-    "sk": "Osvetlené traktory v Nádudvare – pre rodiny.",
-    "ro": "Tractoare iluminate defilează prin Nádudvar – pentru familii.",
-    "uk": "Освітлені трактори вулицями Надудвара – для родин."
-   }
-  },
-  {
-   "id": "orgona",
-   "date": "2026-12-12",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/filmzenek-orgonan-karacsonyi-kiadas",
-   "t": {
-    "hu": "Filmzenék orgonán – karácsonyi kiadás",
-    "en": "Film music on the organ – Christmas edition",
-    "de": "Filmmusik auf der Orgel – Weihnachtsausgabe",
-    "pl": "Muzyka filmowa na organach – wydanie świąteczne",
-    "sk": "Filmová hudba na organe – vianočné vydanie",
-    "ro": "Muzică de film la orgă – ediție de Crăciun",
-    "uk": "Кіномузика на органі – різдвяний випуск"
-   },
-   "d": {
-    "hu": "Ismert filmzenék a Nagytemplom orgonáján.",
-    "en": "Famous film scores on the Great Church organ.",
-    "de": "Bekannte Filmmusik auf der Orgel der Großen Kirche.",
-    "pl": "Znane motywy filmowe na organach Wielkiego Kościoła.",
-    "sk": "Známa filmová hudba na organe Veľkého kostola.",
-    "ro": "Coloane sonore celebre la orga Marii Biserici.",
-    "uk": "Відома кіномузика на органі Великої церкви."
-   },
-   "time": "18:00"
-  },
-  {
-   "id": "zichy",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Kovács Máté Városi Művelődési Központ",
-   "ic": "zene",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/zichy-geza-zenei-alapfoku-muveszeti-iskola-karacsonyi-galakoncertje/",
-   "t": {
-    "hu": "Karácsonyi gálakoncert",
-    "en": "Christmas gala concert",
-    "de": "Weihnachtliches Galakonzert",
-    "pl": "Świąteczny koncert galowy",
-    "sk": "Vianočný galakoncert",
-    "ro": "Concert de gală de Crăciun",
-    "uk": "Різдвяний гала-концерт"
-   },
-   "d": {
-    "hu": "A Zichy Géza zeneiskola növendékeinek ünnepi koncertje, ingyenes.",
-    "en": "Festive concert by the Zichy Géza music school, free of charge.",
-    "de": "Festkonzert der Musikschule Zichy Géza, kostenlos.",
-    "pl": "Świąteczny koncert szkoły muzycznej Zichy Géza, bezpłatnie.",
-    "sk": "Sviatočný koncert hudobnej školy Zichy Géza, zadarmo.",
-    "ro": "Concert festiv al școlii de muzică Zichy Géza, gratuit.",
-    "uk": "Святковий концерт музичної школи Zichy Géza, безкоштовно."
-   }
-  },
-  {
-   "id": "deb-thuroczy",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Apolló Mozi",
-   "ic": "info",
-   "url": "https://debreceniprogramok.com/hu/programok/egyeletem-thuroczy-szabolcs",
-   "t": {
-    "hu": "EgyÉletem – Thuróczy Szabolcs",
-    "en": "EgyÉletem – Szabolcs Thuróczy",
-    "de": "EgyÉletem – Szabolcs Thuróczy",
-    "pl": "EgyÉletem – Szabolcs Thuróczy",
-    "sk": "EgyÉletem – Szabolcs Thuróczy",
-    "ro": "EgyÉletem – Szabolcs Thuróczy",
-    "uk": "EgyÉletem – Саболч Туроці"
-   },
-   "d": {
-    "hu": "A népszerű színész személyes, humoros élettörténet-estje, magyar nyelven.",
-    "en": "A personal, humorous life-story evening by the popular actor, in Hungarian.",
-    "de": "Persönlicher, humorvoller Lebensgeschichten-Abend des beliebten Schauspielers, auf Ungarisch.",
-    "pl": "Osobisty, humorystyczny wieczór wspomnień popularnego aktora, po węgiersku.",
-    "sk": "Osobný, humorný večer životných príbehov populárneho herca, v maďarčine.",
-    "ro": "O seară personală și plină de umor a îndrăgitului actor, în limba maghiară.",
-    "uk": "Особистий, гумористичний вечір життєвих історій популярного актора, угорською."
-   }
-  },
-  {
-   "id": "sisterbig",
-   "date": "2026-12-12",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
-   "t": {
-    "hu": "Mr. Big és Linkin Park tribute koncert",
-    "en": "Mr. Big and Linkin Park tribute concert",
-    "de": "Mr.-Big- und Linkin-Park-Tribute-Konzert",
-    "pl": "Koncert tribute Mr. Big i Linkin Park",
-    "sk": "Tribute koncert Mr. Big a Linkin Park",
-    "ro": "Concert tribut Mr. Big și Linkin Park",
-    "uk": "Триб'ют-концерт Mr. Big і Linkin Park"
-   },
-   "d": {
-    "hu": "Sister Big + Lost Myself a Rock Cafe-ban.",
-    "en": "Sister Big + Lost Myself at Rock Cafe.",
-    "de": "Sister Big + Lost Myself im Rock Cafe.",
-    "pl": "Sister Big + Lost Myself w Rock Cafe.",
-    "sk": "Sister Big + Lost Myself v Rock Cafe.",
-    "ro": "Sister Big + Lost Myself la Rock Cafe.",
-    "uk": "Sister Big + Lost Myself у Rock Cafe."
-   }
-  },
-  {
-   "id": "design",
-   "date": "2026-12-12",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Méliusz Juhász Péter Könyvtár",
-   "ic": "naptar",
-   "url": "https://www.programturizmus.hu/ajanlat-csak-design-vasar.html",
-   "t": {
-    "hu": "CSAK Design Vásár",
-    "en": "CSAK Design Fair",
-    "de": "CSAK-Designmarkt",
-    "pl": "Targi designu CSAK",
-    "sk": "Dizajnový trh CSAK",
-    "ro": "Târgul de design CSAK",
-    "uk": "Дизайн-ярмарок CSAK"
-   },
-   "d": {
-    "hu": "Magyar tervezők karácsonyi design vására.",
-    "en": "Christmas design fair of Hungarian designers.",
-    "de": "Weihnachtlicher Designmarkt ungarischer Designer.",
-    "pl": "Świąteczne targi węgierskich projektantów.",
-    "sk": "Vianočný trh maďarských dizajnérov.",
-    "ro": "Târg de Crăciun al designerilor maghiari.",
-    "uk": "Різдвяний ярмарок угорських дизайнерів."
-   }
-  },
-  {
-   "id": "muzeumfalu-advent",
-   "date": "2026-12-12",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Sóstói Múzeumfalu",
-   "ic": "tanya",
-   "url": "https://www.programturizmus.hu/ajanlat-adventi-programok-nyiregyhaza.html",
-   "t": {
-    "hu": "Adventi készülődés a Sóstói Múzeumfaluban",
-    "en": "Advent preparations at the Sóstó Museum Village",
-    "de": "Adventsvorbereitungen im Freilichtmuseum Sóstó",
-    "pl": "Przygotowania adwentowe w skansenie Sóstó",
-    "sk": "Adventné prípravy v skanzene Sóstó",
-    "ro": "Pregătiri de Advent la Satul-muzeu Sóstó",
-    "uk": "Адвентські приготування в музеї-селі Шошто"
-   },
-   "d": {
-    "hu": "Hagyományos téli népszokások a szabadtéri múzeumban.",
-    "en": "Traditional winter customs in the open-air museum.",
-    "de": "Traditionelle Winterbräuche im Freilichtmuseum.",
-    "pl": "Tradycyjne zimowe zwyczaje w skansenie.",
-    "sk": "Tradičné zimné zvyky v skanzene.",
-    "ro": "Obiceiuri tradiționale de iarnă în muzeul în aer liber.",
-    "uk": "Традиційні зимові звичаї в музеї просто неба."
-   }
-  },
-  {
-   "id": "hortobagy-fogathajto",
-   "date": "2026-12-12",
-   "city": "Hortobágy",
-   "km": 40,
-   "place": "Mátai Ménes",
-   "ic": "tanya",
-   "url": "https://www.programturizmus.hu/ajanlat-hortobagyi-fogathajto-verseny.html",
-   "t": {
-    "hu": "Hortobágyi fedeles fogathajtó verseny",
-    "en": "Hortobágy indoor carriage driving competition",
-    "de": "Hortobágyer Hallen-Fahrturnier",
-    "pl": "Halowe zawody powożenia w Hortobágy",
-    "sk": "Hortobáďské halové preteky záprahov",
-    "ro": "Concurs de atelaje în manej la Hortobágy",
-    "uk": "Змагання з керування упряжками в манежі Гортобадя"
-   },
-   "d": {
-    "hu": "A téli fogathajtó versenysorozat fordulója a Mátai Ménesben.",
-    "en": "A round of the winter carriage driving series at the Máta Stud.",
-    "de": "Eine Runde der winterlichen Fahrsport-Serie im Gestüt Máta.",
-    "pl": "Runda zimowej serii zawodów powożenia w Stadninie Máta.",
-    "sk": "Kolo zimnej série pretekov záprahov v žrebčíne Máta.",
-    "ro": "O etapă a seriei de iarnă de atelaje la herghelia Máta.",
-    "uk": "Етап зимової серії змагань упряжок на кінному заводі Мата."
-   }
-  },
-  {
    "id": "jotekonysagi",
    "date": "2026-12-13",
    "time": "10:00",
@@ -432,7 +126,7 @@
    "place": "Református templom",
    "ic": "zene",
    "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/adventi-jotekonysagi-koncert/",
+   "url": "https://hajduszoboszlo.hu/rendezveny/adventi-jotekonysagi-koncert-a-reformatus-templomban/",
    "t": {
     "hu": "„Amíg van kire várnom…” – adventi jótékonysági koncert",
     "en": "Advent charity concert by Attila László",
@@ -1240,6 +934,33 @@
     "sk": "Koncert Ferenca Demjéna v deň jeho 80. narodenín s jeho známymi piesňami.",
     "ro": "Concertul lui Ferenc Demjén chiar de ziua sa de 80 de ani, cu piesele sale cunoscute.",
     "uk": "Концерт Ференца Дем'єна в день його 80-річчя з відомими піснями."
+   }
+  },
+  {
+   "id": "number-of-the-east",
+   "date": "2026-12-23",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
+   "t": {
+    "hu": "Number Of The East – Iron Maiden és Black Sabbath tribute",
+    "en": "Number Of The East – Iron Maiden and Black Sabbath tribute",
+    "de": "Number Of The East – Iron-Maiden- und Black-Sabbath-Tribute",
+    "pl": "Number Of The East – tribute Iron Maiden i Black Sabbath",
+    "sk": "Number Of The East – tribute Iron Maiden a Black Sabbath",
+    "ro": "Number Of The East – tribut Iron Maiden și Black Sabbath",
+    "uk": "Number Of The East – триб'ют Iron Maiden і Black Sabbath"
+   },
+   "d": {
+    "hu": "Két tribute zenekar rockkoncertje a Rock Cafe-ban.",
+    "en": "Rock concert by two tribute bands at the Rock Cafe.",
+    "de": "Rockkonzert zweier Tribute-Bands im Rock Cafe.",
+    "pl": "Koncert rockowy dwóch zespołów tribute w Rock Cafe.",
+    "sk": "Rockový koncert dvoch tribute kapiel v Rock Cafe.",
+    "ro": "Concert rock cu două trupe tribut la Rock Cafe.",
+    "uk": "Рок-концерт двох триб'ют-гуртів у Rock Cafe."
    }
   }
  ]
