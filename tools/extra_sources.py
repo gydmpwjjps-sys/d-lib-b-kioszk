@@ -118,3 +118,26 @@ if __name__ == "__main__":
     print(len(ev), "nagyváradi esemény;", len(arts), "cikk/oldal")
     for e in ev: print(" ", e["date"], e["end"] or "", e["time"] or "", "|", e["title"][:60], "|", (e["place"] or "")[:30], "|", e["cat"])
     for a in arts: print(" ", a["source"], a["published"], "|", a["title"][:70], "|", len(a["text"]))
+
+
+def nagyvarad_walks(today, days):
+    """Csatlakozós (nyilvános) magyar nyelvű KultúrSéták a nagyvárad.hu foglalási naptárából."""
+    import datetime as dt
+    d = json.loads(get("https://xn--nagyvrad-dza.hu/wp-json/nagyvarad/v1/szabad-idopontok"))
+    out = []
+    for day, v in sorted(d.get("days", {}).items()):
+        dd = dt.date.fromisoformat(day)
+        if not (today <= dd < today + dt.timedelta(days=days)): continue
+        for j in v.get("joins") or []:
+            m = j if isinstance(j, (int, float)) else (j[0] if isinstance(j, list) and j else (j.get("start") or j.get("t") if isinstance(j, dict) else None))
+            tm = None
+            if isinstance(m, (int, float)):
+                m = int(m) - 60  # román idő -> magyar idő
+                tm = f"{m//60:02d}:{m%60:02d}"
+            out.append({"date": day, "end": None, "time": tm, "until": None,
+                        "title": "Csatlakozós belvárosi KultúrSéta magyarul (1,5 óra, 3000 Ft/fő)",
+                        "place": "Nagyvárad belváros (találkozó egyeztetéskor)", "city": "Nagyvárad", "cat": "kultur", "free": False,
+                        "details": "Magyar nyelvű idegenvezetett séta, bárki csatlakozhat. Foglalás: +36 30 541 6447. Nyers adat: " + json.dumps(j, ensure_ascii=False),
+                        "url": "https://nagyvárad.hu/setaljunk-egyutt-nagyvaradon/#idopontok", "source": "nagyvárad.hu",
+                        "note": "Románia – az időpont magyar idő szerint (helyi idő -1 óra); ellenőrizd a nyers adatot"})
+    return out

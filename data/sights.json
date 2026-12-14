@@ -326,6 +326,24 @@
    }
   },
   {
+   "id": "nv-kulturseta",
+   "name": "Magyar nyelvű KultúrSéta Nagyváradon",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "info",
+   "url": "https://nagyvárad.hu/setaljunk-egyutt-nagyvaradon/#idopontok",
+   "abroad": true,
+   "d": {
+    "hu": "Egész évben, akár 1 főtől: idegenvezetett séták magyarul (Fórián Andrea, Sola Fide Egyesület). Belvárosi rövid séta kb. 1,5 óra (1–5 fő 15 000 Ft/csoport); tematikus séták 2,5 óra: szecessziós paloták, a vár és Szent László, szakrális Nagyvárad. Foglalás: +36 30 541 6447.",
+    "en": "Year-round, from 1 person: guided walks in Hungarian (Andrea Fórián, Sola Fide Association). Short city-centre walk approx. 1.5 h (1–5 people HUF 15,000/group); themed walks 2.5 h: Art Nouveau palaces, the fortress and St Ladislaus, sacred Oradea. Booking: +36 30 541 6447.",
+    "de": "Ganzjährig, schon ab 1 Person: Stadtführungen auf Ungarisch (Andrea Fórián, Verein Sola Fide). Kurzer Innenstadtrundgang ca. 1,5 Std. (1–5 Pers. 15.000 HUF/Gruppe); Themenrundgänge 2,5 Std.: Jugendstilpaläste, Burg und hl. Ladislaus, sakrales Oradea. Buchung: +36 30 541 6447.",
+    "pl": "Przez cały rok, już od 1 osoby: spacery z przewodnikiem po węgiersku (Andrea Fórián, Stowarzyszenie Sola Fide). Krótki spacer po centrum ok. 1,5 godz. (1–5 osób 15 000 HUF/grupa); spacery tematyczne 2,5 godz.: secesyjne pałace, twierdza i św. Władysław, sakralna Oradea. Rezerwacja: +36 30 541 6447.",
+    "sk": "Celoročne, už od 1 osoby: prehliadky so sprievodcom v maďarčine (Andrea Fórián, združenie Sola Fide). Krátka prechádzka centrom cca 1,5 h (1–5 osôb 15 000 HUF/skupina); tematické prechádzky 2,5 h: secesné paláce, pevnosť a sv. Ladislav, sakrálna Oradea. Rezervácia: +36 30 541 6447.",
+    "ro": "Tot anul, de la 1 persoană: tururi ghidate în limba maghiară (Andrea Fórián, Asociația Sola Fide). Tur scurt prin centru cca 1,5 h (1–5 pers. 15.000 HUF/grup); tururi tematice 2,5 h: palate Art Nouveau, cetatea și Sf. Ladislau, Oradea sacră. Rezervări: +36 30 541 6447.",
+    "uk": "Цілий рік, навіть для 1 особи: екскурсії угорською мовою (Андреа Форіан, товариство Sola Fide). Коротка прогулянка центром бл. 1,5 год (1–5 осіб 15 000 HUF/група); тематичні прогулянки 2,5 год: палаци модерну, фортеця і святий Ласло, сакральна Орадя. Бронювання: +36 30 541 6447."
+   }
+  },
+  {
    "id": "nv-seta",
    "name": "Ingyenes városnéző séta idegenvezetővel",
    "city": "Nagyvárad (Románia)",

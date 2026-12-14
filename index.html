@@ -757,7 +757,8 @@ const dayOf = i => { const d=new Date(); d.setHours(0,0,0,0); d.setDate(d.getDat
 const iso = d => ymd(d);
 const evOn = (e, d) => { const s=iso(d); return e.date<=s && (e.end||e.date)>=s; };
 const longEv = e => e.end && (new Date(e.end)-new Date(e.date))/864e5 >= 2;
-const abt = x => (x.abroad||x.city==="Nagyvárad") ? `<span class="abt">⚠ ${t("abroadT")}</span>` : "";
+const isAbroad = x => lang!=="ro" && (x.abroad||x.city==="Nagyvárad");
+const abt = x => isAbroad(x) ? `<span class="abt">⚠ ${t("abroadT")}</span>` : "";
 const areaOk = x => pArea==="all" || (pArea==="here" ? x.km===0 : x.km>0);
 function todayCount(){ if(!PROG) return null; const d=dayOf(0); return PROG.events.filter(e=>evOn(e,d)&&!longEv(e)).length; }
 function kmTxt(km){ return km ? `${km<=20?"":t("approx")+" "}${km} km` : "Hajdúszoboszló"; }
@@ -794,11 +795,11 @@ function evModal(id){
   const e = PROG.events.find(x=>x.id===id); if (!e) return;
   const fd = new Intl.DateTimeFormat(loc(),{month:"long",day:"numeric",weekday:"long"});
   const when = esc(fd.format(new Date(e.date+"T12:00"))) + (e.end&&e.end!==e.date?` – ${esc(fd.format(new Date(e.end+"T12:00")))}`:"") + (e.time?`, ${esc(e.time)}`:"");
-  itemModal(tx(e.t), `${when} · ${esc(e.place||"")}${e.km?`, ${esc(e.city)}`:""}${e.free?` · ${t("free")}`:""}`, tx(e.d), e.url, e.km, (e.abroad||e.city==="Nagyvárad")?t("abroad"):"");
+  itemModal(tx(e.t), `${when} · ${esc(e.place||"")}${e.km?`, ${esc(e.city)}`:""}${e.free?` · ${t("free")}`:""}`, tx(e.d), e.url, e.km, isAbroad(e)?t("abroad"):"");
 }
 function sightModal(id){
   const s = SIGHTS.find(x=>x.id===id); if (!s) return;
-  itemModal(esc(s.name), esc(s.city), tx(s.d), s.url, s.km, s.abroad?t("abroadS"):"");
+  itemModal(esc(s.name), esc(s.city), tx(s.d), s.url, s.km, isAbroad(s)?t("abroadS"):"");
 }
 
 /* ---------------- views ---------------- */

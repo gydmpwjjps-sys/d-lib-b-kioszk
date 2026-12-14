@@ -56,6 +56,7 @@ def main(today=None):
     # 2b. nagyvárad.hu (Google-naptárak)
     try:
         for r in extra_sources.nagyvarad(today, DAYS): out.append(r)
+        for r in extra_sources.nagyvarad_walks(today, DAYS): out.append(r)
     except Exception as e: print("HIBA nagyvárad.hu", e, file=sys.stderr)
     # 3. programturizmus.hu
     for region, pages in HUBS.items():
