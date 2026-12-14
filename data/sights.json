@@ -1,43 +1,437 @@
 {
  "note": "Látnivalók a szálloda 75–85 km-es körzetében. Ritkán változik; a napi frissítés nem írja felül.",
  "sights": [
-  {"id":"hungarospa","name":"Hungarospa Gyógyfürdő és Aqua-Palace","city":"Hajdúszoboszló","km":0,"ic":"wellness","url":"https://hajduszoboszlo.hu/program/elmenyfurdozes-az-aqua-palace-ban/",
-   "d":{"hu":"Gyógyfürdő és fedett élményfürdő a szálloda szomszédságában, közvetlen átjáróval.","en":"Thermal spa and indoor water park right next to the hotel, with a direct passage.","de":"Heilbad und überdachtes Erlebnisbad direkt neben dem Hotel, mit direktem Übergang.","pl":"Uzdrowisko i kryty park wodny tuż obok hotelu, z bezpośrednim przejściem.","sk":"Liečebné kúpele a krytý aquapark hneď vedľa hotela, s priamym prechodom.","ro":"Baie termală și aquapark acoperit chiar lângă hotel, cu acces direct.","uk":"Термальні купальні та критий аквапарк поруч із готелем, із прямим переходом."}},
-  {"id":"jegpalya","name":"Hajdúszoboszlói Jégpálya","city":"Hajdúszoboszló","km":0,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/korizas-a-hajduszoboszloi-jegpalyan/","season":"tél",
-   "d":{"hu":"Téli korcsolyázás a város szívében, korcsolyabérléssel.","en":"Winter ice skating in the heart of town, with skate hire.","de":"Eislaufen im Winter im Stadtzentrum, mit Schlittschuhverleih.","pl":"Zimowe łyżwy w centrum miasta, z wypożyczalnią łyżew.","sk":"Zimné korčuľovanie v centre mesta s požičovňou korčúľ.","ro":"Patinaj de iarnă în centrul orașului, cu închiriere de patine.","uk":"Зимова ковзанка в центрі міста з прокатом ковзанів."}},
-  {"id":"bocskai","name":"Bocskai István Múzeum","city":"Hajdúszoboszló","km":0,"ic":"info","url":"https://hajduszoboszlo.hu/program/bocskai-istvan-muzeum/",
-   "d":{"hu":"A hajdúk és a fürdőváros története, időszaki kiállítások és családi programok.","en":"History of the Hajdú people and the spa town, temporary exhibitions and family events.","de":"Geschichte der Haiducken und der Kurstadt, Sonderausstellungen und Familienprogramme.","pl":"Historia hajduków i uzdrowiska, wystawy czasowe i programy rodzinne.","sk":"Dejiny hajdúchov a kúpeľného mesta, dočasné výstavy a rodinné programy.","ro":"Istoria haiducilor și a stațiunii, expoziții temporare și programe pentru familii.","uk":"Історія гайдуків і курортного міста, тимчасові виставки та сімейні заходи."}},
-  {"id":"fazekashaz","name":"Hajdúszoboszlói Fazekasház","city":"Hajdúszoboszló","km":0,"ic":"tanya","url":"https://hajduszoboszlo.hu/program/hajduszoboszloi-fazekashaz/",
-   "d":{"hu":"Népi fazekasság bemutatója, ahol a korongozást is ki lehet próbálni.","en":"Folk pottery workshop where you can try the potter's wheel.","de":"Volkstöpferei, in der man das Töpfern an der Scheibe ausprobieren kann.","pl":"Pracownia ludowej ceramiki, gdzie można spróbować toczenia na kole.","sk":"Ukážka ľudového hrnčiarstva, kde si môžete vyskúšať hrnčiarsky kruh.","ro":"Atelier de olărit popular, unde puteți încerca roata olarului.","uk":"Народна гончарна майстерня, де можна спробувати гончарний круг."}},
-  {"id":"forditotthaz","name":"Fordított ház","city":"Hajdúszoboszló","km":0,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/forditott-haz/",
-   "d":{"hu":"Fejjel lefelé berendezett ház – vicces fotók garantálva.","en":"An upside-down house – funny photos guaranteed.","de":"Ein auf den Kopf gestelltes Haus – lustige Fotos garantiert.","pl":"Dom do góry nogami – zabawne zdjęcia gwarantowane.","sk":"Dom hore nohami – vtipné fotky zaručené.","ro":"O casă cu susul în jos – fotografii amuzante garantate.","uk":"Будинок догори дриґом – веселі фото гарантовані."}},
-  {"id":"mesekorzo","name":"MeseKorzó","city":"Hajdúszoboszló","km":0,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/mesekorzo/",
-   "d":{"hu":"Mesefigurás sétány a kisebbeknek a belvárosban.","en":"A fairy-tale promenade with story characters for little ones.","de":"Märchenpromenade mit Figuren für die Kleinen.","pl":"Bajkowa promenada z postaciami dla najmłodszych.","sk":"Rozprávková promenáda s postavičkami pre najmenších.","ro":"Promenadă cu personaje din povești pentru cei mici.","uk":"Казкова алея з персонажами для найменших."}},
-  {"id":"nagytemplom","name":"Debreceni Református Nagytemplom","city":"Debrecen","km":20,"ic":"info","url":"https://www.nagytemplom.hu/",
-   "d":{"hu":"Debrecen jelképe; kilátás a toronyból, adventi orgonakoncertek.","en":"Symbol of Debrecen; tower views and Advent organ concerts.","de":"Wahrzeichen Debrecens; Turmaussicht und Orgelkonzerte im Advent.","pl":"Symbol Debreczyna; widok z wieży i adwentowe koncerty organowe.","sk":"Symbol Debrecína; výhľad z veže a adventné organové koncerty.","ro":"Simbolul Debrecenului; priveliște din turn și concerte de orgă de Advent.","uk":"Символ Дебрецена; краєвид із вежі та адвентські органні концерти."}},
-  {"id":"deri","name":"Déri Múzeum","city":"Debrecen","km":20,"ic":"info","url":"https://hajduszoboszlo.hu/program/deri-muzeum/",
-   "d":{"hu":"Munkácsy Mihály Krisztus-trilógiája és gazdag régészeti gyűjtemény.","en":"Mihály Munkácsy's Christ Trilogy and a rich archaeological collection.","de":"Munkácsys Christus-Trilogie und eine reiche archäologische Sammlung.","pl":"Trylogia Chrystusowa Munkácsyego i bogate zbiory archeologiczne.","sk":"Munkácsyho Kristova trilógia a bohatá archeologická zbierka.","ro":"Trilogia lui Hristos de Munkácsy și o bogată colecție arheologică.","uk":"Христова трилогія Мункачі та багата археологічна колекція."}},
-  {"id":"modem","name":"MODEM – Modern és Kortárs Művészeti Központ","city":"Debrecen","km":20,"ic":"info","url":"https://hajduszoboszlo.hu/program/modem-modern-es-kortars-muveszeti-kozpont/",
-   "d":{"hu":"Nagyszabású kortárs képzőművészeti kiállítások.","en":"Large-scale contemporary art exhibitions.","de":"Große Ausstellungen zeitgenössischer Kunst.","pl":"Duże wystawy sztuki współczesnej.","sk":"Veľké výstavy súčasného umenia.","ro":"Expoziții ample de artă contemporană.","uk":"Масштабні виставки сучасного мистецтва."}},
-  {"id":"kulturpark","name":"Nagyerdei Kultúrpark – Állatkert","city":"Debrecen","km":20,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/nagyerdei-kulturpark/",
-   "d":{"hu":"Állatkert és vidámpark a Nagyerdő fái között.","en":"Zoo and amusement park among the trees of the Great Forest.","de":"Zoo und Freizeitpark im Stadtwald Nagyerdő.","pl":"Zoo i wesołe miasteczko wśród drzew Nagyerdő.","sk":"Zoologická záhrada a zábavný park v lese Nagyerdő.","ro":"Grădină zoologică și parc de distracții în pădurea Nagyerdő.","uk":"Зоопарк і парк розваг серед дерев лісу Надьєрдьо."}},
-  {"id":"agora","name":"Agóra Tudományos Élményközpont","city":"Debrecen","km":20,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/agora-tudomanyos-elmenykozpont/",
-   "d":{"hu":"Interaktív tudományos kiállítások gyerekeknek és felnőtteknek.","en":"Interactive science exhibitions for children and adults.","de":"Interaktive Wissenschaftsausstellungen für Kinder und Erwachsene.","pl":"Interaktywne wystawy naukowe dla dzieci i dorosłych.","sk":"Interaktívne vedecké výstavy pre deti aj dospelých.","ro":"Expoziții științifice interactive pentru copii și adulți.","uk":"Інтерактивні наукові виставки для дітей і дорослих."}},
-  {"id":"feketekeramia","name":"Feketekerámia Bemutatóház","city":"Nádudvar","km":18,"ic":"tanya","url":"https://hajduszoboszlo.hu/program/a-feketekeramia-bemutato-haz-nadudvar/",
-   "d":{"hu":"A híres nádudvari fekete kerámia készítésének bemutatása.","en":"Demonstrations of Nádudvar's famous black pottery.","de":"Vorführung der berühmten schwarzen Keramik aus Nádudvar.","pl":"Pokazy słynnej czarnej ceramiki z Nádudvar.","sk":"Ukážky slávnej čiernej keramiky z Nádudvaru.","ro":"Demonstrații ale celebrei ceramici negre din Nádudvar.","uk":"Показ знаменитої чорної кераміки з Надудвара."}},
-  {"id":"semsey","name":"Semsey-kastély","city":"Balmazújváros","km":25,"ic":"info","url":"https://hajduszoboszlo.hu/program/semsey-kastely-balmazujvaros/",
-   "d":{"hu":"Felújított kastély kiállításokkal és parkkal.","en":"Restored manor house with exhibitions and a park.","de":"Restauriertes Schloss mit Ausstellungen und Park.","pl":"Odnowiony pałac z wystawami i parkiem.","sk":"Obnovený kaštieľ s výstavami a parkom.","ro":"Conac restaurat cu expoziții și parc.","uk":"Відреставрований палац із виставками та парком."}},
-  {"id":"hortobagy","name":"Hortobágyi Nemzeti Park – Kilenclyukú híd","city":"Hortobágy","km":40,"ic":"tanya","url":"https://www.hnp.hu/",
-   "d":{"hu":"A puszta világörökségi tája, a Kilenclyukú híddal és a Pásztormúzeummal.","en":"The World Heritage puszta landscape, with the Nine-Arch Bridge and Herdsmen's Museum.","de":"Die Puszta als Welterbe, mit der Neunbogenbrücke und dem Hirtenmuseum.","pl":"Puszta z listy UNESCO, z Mostem Dziewięciołukowym i Muzeum Pasterstwa.","sk":"Puszta zo zoznamu UNESCO s Deväťoblúkovým mostom a Pastierskym múzeom.","ro":"Pusta din patrimoniul UNESCO, cu Podul cu nouă arce și Muzeul păstorilor.","uk":"Пуста зі списку ЮНЕСКО: Дев'ятиарковий міст і Музей пастухів."}},
-  {"id":"allatpark","name":"Pusztai Állatpark","city":"Hortobágy","km":40,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/pusztai-allatpark-hortobagy/",
-   "d":{"hu":"Ősi magyar háziállatok: szürke marha, racka, bivaly, mangalica.","en":"Ancient Hungarian breeds: grey cattle, racka sheep, buffalo, mangalica.","de":"Alte ungarische Rassen: Graurind, Racka-Schaf, Büffel, Mangalica.","pl":"Dawne węgierskie rasy: bydło szare, owce racka, bawoły, mangalica.","sk":"Staré maďarské plemená: sivý dobytok, ovca racka, byvol, mangalica.","ro":"Rase maghiare vechi: vită sură, oaie racka, bivol, mangalița.","uk":"Давні угорські породи: сіра худоба, вівці ракка, буйволи, мангалиці."}},
-  {"id":"vadaspark","name":"Hortobágyi Vadaspark","city":"Hortobágy","km":40,"ic":"tanya","url":"https://hajduszoboszlo.hu/program/hortobagyi-vadaspark/",
-   "d":{"hu":"A puszta vadon élő állatai természetes környezetben, kilátóval.","en":"Wildlife of the puszta in a natural setting, with a lookout tower.","de":"Wildtiere der Puszta in natürlicher Umgebung, mit Aussichtsturm.","pl":"Dzikie zwierzęta puszty w naturalnym otoczeniu, z wieżą widokową.","sk":"Divé zvieratá puszty v prírodnom prostredí s vyhliadkou.","ro":"Animale sălbatice ale pustei în mediu natural, cu turn de observație.","uk":"Дикі тварини пусти в природному середовищі, з оглядовою вежею."}},
-  {"id":"zoo","name":"Nyíregyházi Állatpark","city":"Nyíregyháza","km":70,"ic":"gyerek","url":"https://hajduszoboszlo.hu/program/nyiregyhazi-allatpark/",
-   "d":{"hu":"Az ország egyik legszebb állatkertje Sóstógyógyfürdőn.","en":"One of Hungary's finest zoos, in Sóstógyógyfürdő.","de":"Einer der schönsten Zoos Ungarns, in Sóstógyógyfürdő.","pl":"Jeden z najpiękniejszych ogrodów zoologicznych na Węgrzech, w Sóstó.","sk":"Jedna z najkrajších zoologických záhrad v Maďarsku, v Sóstó.","ro":"Una dintre cele mai frumoase grădini zoologice din Ungaria, la Sóstó.","uk":"Один із найкращих зоопарків Угорщини, у Шоштоґьоґфюрдьо."}},
-  {"id":"muzeumfalu","name":"Sóstói Múzeumfalu","city":"Nyíregyháza","km":70,"ic":"tanya","url":"https://muzeumfalu.hu/",
-   "d":{"hu":"Szabadtéri néprajzi múzeum, adventben ünnepi programokkal.","en":"Open-air folk museum with festive events during Advent.","de":"Freilichtmuseum mit festlichen Programmen im Advent.","pl":"Skansen z świątecznymi wydarzeniami w Adwencie.","sk":"Skanzen so sviatočnými podujatiami počas adventu.","ro":"Muzeu etnografic în aer liber, cu programe festive în Advent.","uk":"Етнографічний музей просто неба зі святковими заходами в Адвент."}},
-  {"id":"okocentrum","name":"Tisza-tavi Ökocentrum","city":"Poroszló (Tisza-tó)","km":85,"ic":"wellness","url":"https://www.tiszataviokocentrum.hu/",
-   "d":{"hu":"Közép-Európa legnagyobb édesvízi akváriuma a Tisza-tó partján.","en":"Central Europe's largest freshwater aquarium on Lake Tisza.","de":"Das größte Süßwasseraquarium Mitteleuropas am Theiß-See.","pl":"Największe akwarium słodkowodne w Europie Środkowej nad jeziorem Cisa.","sk":"Najväčšie sladkovodné akvárium v strednej Európe pri Tisianskom jazere.","ro":"Cel mai mare acvariu cu apă dulce din Europa Centrală, la Lacul Tisa.","uk":"Найбільший прісноводний акваріум Центральної Європи на озері Тиса."}}
+  {
+   "id": "hungarospa",
+   "name": "Hungarospa Gyógyfürdő és Aqua-Palace",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "ic": "wellness",
+   "url": "https://hajduszoboszlo.hu/program/elmenyfurdozes-az-aqua-palace-ban/",
+   "d": {
+    "hu": "Gyógyfürdő és fedett élményfürdő a szálloda szomszédságában, közvetlen átjáróval.",
+    "en": "Thermal spa and indoor water park right next to the hotel, with a direct passage.",
+    "de": "Heilbad und überdachtes Erlebnisbad direkt neben dem Hotel, mit direktem Übergang.",
+    "pl": "Uzdrowisko i kryty park wodny tuż obok hotelu, z bezpośrednim przejściem.",
+    "sk": "Liečebné kúpele a krytý aquapark hneď vedľa hotela, s priamym prechodom.",
+    "ro": "Baie termală și aquapark acoperit chiar lângă hotel, cu acces direct.",
+    "uk": "Термальні купальні та критий аквапарк поруч із готелем, із прямим переходом."
+   }
+  },
+  {
+   "id": "jegpalya",
+   "name": "Hajdúszoboszlói Jégpálya",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/korizas-a-hajduszoboszloi-jegpalyan/",
+   "season": "tél",
+   "d": {
+    "hu": "Téli korcsolyázás a város szívében, korcsolyabérléssel.",
+    "en": "Winter ice skating in the heart of town, with skate hire.",
+    "de": "Eislaufen im Winter im Stadtzentrum, mit Schlittschuhverleih.",
+    "pl": "Zimowe łyżwy w centrum miasta, z wypożyczalnią łyżew.",
+    "sk": "Zimné korčuľovanie v centre mesta s požičovňou korčúľ.",
+    "ro": "Patinaj de iarnă în centrul orașului, cu închiriere de patine.",
+    "uk": "Зимова ковзанка в центрі міста з прокатом ковзанів."
+   }
+  },
+  {
+   "id": "bocskai",
+   "name": "Bocskai István Múzeum",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "ic": "info",
+   "url": "https://hajduszoboszlo.hu/program/bocskai-istvan-muzeum/",
+   "d": {
+    "hu": "A hajdúk és a fürdőváros története, időszaki kiállítások és családi programok.",
+    "en": "History of the Hajdú people and the spa town, temporary exhibitions and family events.",
+    "de": "Geschichte der Haiducken und der Kurstadt, Sonderausstellungen und Familienprogramme.",
+    "pl": "Historia hajduków i uzdrowiska, wystawy czasowe i programy rodzinne.",
+    "sk": "Dejiny hajdúchov a kúpeľného mesta, dočasné výstavy a rodinné programy.",
+    "ro": "Istoria haiducilor și a stațiunii, expoziții temporare și programe pentru familii.",
+    "uk": "Історія гайдуків і курортного міста, тимчасові виставки та сімейні заходи."
+   }
+  },
+  {
+   "id": "fazekashaz",
+   "name": "Hajdúszoboszlói Fazekasház",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "ic": "tanya",
+   "url": "https://hajduszoboszlo.hu/program/hajduszoboszloi-fazekashaz/",
+   "d": {
+    "hu": "Népi fazekasság bemutatója, ahol a korongozást is ki lehet próbálni.",
+    "en": "Folk pottery workshop where you can try the potter's wheel.",
+    "de": "Volkstöpferei, in der man das Töpfern an der Scheibe ausprobieren kann.",
+    "pl": "Pracownia ludowej ceramiki, gdzie można spróbować toczenia na kole.",
+    "sk": "Ukážka ľudového hrnčiarstva, kde si môžete vyskúšať hrnčiarsky kruh.",
+    "ro": "Atelier de olărit popular, unde puteți încerca roata olarului.",
+    "uk": "Народна гончарна майстерня, де можна спробувати гончарний круг."
+   }
+  },
+  {
+   "id": "forditotthaz",
+   "name": "Fordított ház",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/forditott-haz/",
+   "d": {
+    "hu": "Fejjel lefelé berendezett ház – vicces fotók garantálva.",
+    "en": "An upside-down house – funny photos guaranteed.",
+    "de": "Ein auf den Kopf gestelltes Haus – lustige Fotos garantiert.",
+    "pl": "Dom do góry nogami – zabawne zdjęcia gwarantowane.",
+    "sk": "Dom hore nohami – vtipné fotky zaručené.",
+    "ro": "O casă cu susul în jos – fotografii amuzante garantate.",
+    "uk": "Будинок догори дриґом – веселі фото гарантовані."
+   }
+  },
+  {
+   "id": "mesekorzo",
+   "name": "MeseKorzó",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/mesekorzo/",
+   "d": {
+    "hu": "Mesefigurás sétány a kisebbeknek a belvárosban.",
+    "en": "A fairy-tale promenade with story characters for little ones.",
+    "de": "Märchenpromenade mit Figuren für die Kleinen.",
+    "pl": "Bajkowa promenada z postaciami dla najmłodszych.",
+    "sk": "Rozprávková promenáda s postavičkami pre najmenších.",
+    "ro": "Promenadă cu personaje din povești pentru cei mici.",
+    "uk": "Казкова алея з персонажами для найменших."
+   }
+  },
+  {
+   "id": "nagytemplom",
+   "name": "Debreceni Református Nagytemplom",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "info",
+   "url": "https://www.nagytemplom.hu/",
+   "d": {
+    "hu": "Debrecen jelképe; kilátás a toronyból, adventi orgonakoncertek.",
+    "en": "Symbol of Debrecen; tower views and Advent organ concerts.",
+    "de": "Wahrzeichen Debrecens; Turmaussicht und Orgelkonzerte im Advent.",
+    "pl": "Symbol Debreczyna; widok z wieży i adwentowe koncerty organowe.",
+    "sk": "Symbol Debrecína; výhľad z veže a adventné organové koncerty.",
+    "ro": "Simbolul Debrecenului; priveliște din turn și concerte de orgă de Advent.",
+    "uk": "Символ Дебрецена; краєвид із вежі та адвентські органні концерти."
+   }
+  },
+  {
+   "id": "deri",
+   "name": "Déri Múzeum",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "info",
+   "url": "https://hajduszoboszlo.hu/program/deri-muzeum/",
+   "d": {
+    "hu": "Munkácsy Mihály Krisztus-trilógiája és gazdag régészeti gyűjtemény.",
+    "en": "Mihály Munkácsy's Christ Trilogy and a rich archaeological collection.",
+    "de": "Munkácsys Christus-Trilogie und eine reiche archäologische Sammlung.",
+    "pl": "Trylogia Chrystusowa Munkácsyego i bogate zbiory archeologiczne.",
+    "sk": "Munkácsyho Kristova trilógia a bohatá archeologická zbierka.",
+    "ro": "Trilogia lui Hristos de Munkácsy și o bogată colecție arheologică.",
+    "uk": "Христова трилогія Мункачі та багата археологічна колекція."
+   }
+  },
+  {
+   "id": "modem",
+   "name": "MODEM – Modern és Kortárs Művészeti Központ",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "info",
+   "url": "https://hajduszoboszlo.hu/program/modem-modern-es-kortars-muveszeti-kozpont/",
+   "d": {
+    "hu": "Nagyszabású kortárs képzőművészeti kiállítások.",
+    "en": "Large-scale contemporary art exhibitions.",
+    "de": "Große Ausstellungen zeitgenössischer Kunst.",
+    "pl": "Duże wystawy sztuki współczesnej.",
+    "sk": "Veľké výstavy súčasného umenia.",
+    "ro": "Expoziții ample de artă contemporană.",
+    "uk": "Масштабні виставки сучасного мистецтва."
+   }
+  },
+  {
+   "id": "kulturpark",
+   "name": "Nagyerdei Kultúrpark – Állatkert",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/nagyerdei-kulturpark/",
+   "d": {
+    "hu": "Állatkert és vidámpark a Nagyerdő fái között.",
+    "en": "Zoo and amusement park among the trees of the Great Forest.",
+    "de": "Zoo und Freizeitpark im Stadtwald Nagyerdő.",
+    "pl": "Zoo i wesołe miasteczko wśród drzew Nagyerdő.",
+    "sk": "Zoologická záhrada a zábavný park v lese Nagyerdő.",
+    "ro": "Grădină zoologică și parc de distracții în pădurea Nagyerdő.",
+    "uk": "Зоопарк і парк розваг серед дерев лісу Надьєрдьо."
+   }
+  },
+  {
+   "id": "agora",
+   "name": "Agóra Tudományos Élményközpont",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/agora-tudomanyos-elmenykozpont/",
+   "d": {
+    "hu": "Interaktív tudományos kiállítások gyerekeknek és felnőtteknek.",
+    "en": "Interactive science exhibitions for children and adults.",
+    "de": "Interaktive Wissenschaftsausstellungen für Kinder und Erwachsene.",
+    "pl": "Interaktywne wystawy naukowe dla dzieci i dorosłych.",
+    "sk": "Interaktívne vedecké výstavy pre deti aj dospelých.",
+    "ro": "Expoziții științifice interactive pentru copii și adulți.",
+    "uk": "Інтерактивні наукові виставки для дітей і дорослих."
+   }
+  },
+  {
+   "id": "feketekeramia",
+   "name": "Feketekerámia Bemutatóház",
+   "city": "Nádudvar",
+   "km": 18,
+   "ic": "tanya",
+   "url": "https://hajduszoboszlo.hu/program/a-feketekeramia-bemutato-haz-nadudvar/",
+   "d": {
+    "hu": "A híres nádudvari fekete kerámia készítésének bemutatása.",
+    "en": "Demonstrations of Nádudvar's famous black pottery.",
+    "de": "Vorführung der berühmten schwarzen Keramik aus Nádudvar.",
+    "pl": "Pokazy słynnej czarnej ceramiki z Nádudvar.",
+    "sk": "Ukážky slávnej čiernej keramiky z Nádudvaru.",
+    "ro": "Demonstrații ale celebrei ceramici negre din Nádudvar.",
+    "uk": "Показ знаменитої чорної кераміки з Надудвара."
+   }
+  },
+  {
+   "id": "semsey",
+   "name": "Semsey-kastély",
+   "city": "Balmazújváros",
+   "km": 25,
+   "ic": "info",
+   "url": "https://hajduszoboszlo.hu/program/semsey-kastely-balmazujvaros/",
+   "d": {
+    "hu": "Felújított kastély kiállításokkal és parkkal.",
+    "en": "Restored manor house with exhibitions and a park.",
+    "de": "Restauriertes Schloss mit Ausstellungen und Park.",
+    "pl": "Odnowiony pałac z wystawami i parkiem.",
+    "sk": "Obnovený kaštieľ s výstavami a parkom.",
+    "ro": "Conac restaurat cu expoziții și parc.",
+    "uk": "Відреставрований палац із виставками та парком."
+   }
+  },
+  {
+   "id": "hortobagy",
+   "name": "Hortobágyi Nemzeti Park – Kilenclyukú híd",
+   "city": "Hortobágy",
+   "km": 40,
+   "ic": "tanya",
+   "url": "https://www.hnp.hu/",
+   "d": {
+    "hu": "A puszta világörökségi tája, a Kilenclyukú híddal és a Pásztormúzeummal.",
+    "en": "The World Heritage puszta landscape, with the Nine-Arch Bridge and Herdsmen's Museum.",
+    "de": "Die Puszta als Welterbe, mit der Neunbogenbrücke und dem Hirtenmuseum.",
+    "pl": "Puszta z listy UNESCO, z Mostem Dziewięciołukowym i Muzeum Pasterstwa.",
+    "sk": "Puszta zo zoznamu UNESCO s Deväťoblúkovým mostom a Pastierskym múzeom.",
+    "ro": "Pusta din patrimoniul UNESCO, cu Podul cu nouă arce și Muzeul păstorilor.",
+    "uk": "Пуста зі списку ЮНЕСКО: Дев'ятиарковий міст і Музей пастухів."
+   }
+  },
+  {
+   "id": "allatpark",
+   "name": "Pusztai Állatpark",
+   "city": "Hortobágy",
+   "km": 40,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/pusztai-allatpark-hortobagy/",
+   "d": {
+    "hu": "Ősi magyar háziállatok: szürke marha, racka, bivaly, mangalica.",
+    "en": "Ancient Hungarian breeds: grey cattle, racka sheep, buffalo, mangalica.",
+    "de": "Alte ungarische Rassen: Graurind, Racka-Schaf, Büffel, Mangalica.",
+    "pl": "Dawne węgierskie rasy: bydło szare, owce racka, bawoły, mangalica.",
+    "sk": "Staré maďarské plemená: sivý dobytok, ovca racka, byvol, mangalica.",
+    "ro": "Rase maghiare vechi: vită sură, oaie racka, bivol, mangalița.",
+    "uk": "Давні угорські породи: сіра худоба, вівці ракка, буйволи, мангалиці."
+   }
+  },
+  {
+   "id": "vadaspark",
+   "name": "Hortobágyi Vadaspark",
+   "city": "Hortobágy",
+   "km": 40,
+   "ic": "tanya",
+   "url": "https://hajduszoboszlo.hu/program/hortobagyi-vadaspark/",
+   "d": {
+    "hu": "A puszta vadon élő állatai természetes környezetben, kilátóval.",
+    "en": "Wildlife of the puszta in a natural setting, with a lookout tower.",
+    "de": "Wildtiere der Puszta in natürlicher Umgebung, mit Aussichtsturm.",
+    "pl": "Dzikie zwierzęta puszty w naturalnym otoczeniu, z wieżą widokową.",
+    "sk": "Divé zvieratá puszty v prírodnom prostredí s vyhliadkou.",
+    "ro": "Animale sălbatice ale pustei în mediu natural, cu turn de observație.",
+    "uk": "Дикі тварини пусти в природному середовищі, з оглядовою вежею."
+   }
+  },
+  {
+   "id": "zoo",
+   "name": "Nyíregyházi Állatpark",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "ic": "gyerek",
+   "url": "https://hajduszoboszlo.hu/program/nyiregyhazi-allatpark/",
+   "d": {
+    "hu": "Az ország egyik legszebb állatkertje Sóstógyógyfürdőn.",
+    "en": "One of Hungary's finest zoos, in Sóstógyógyfürdő.",
+    "de": "Einer der schönsten Zoos Ungarns, in Sóstógyógyfürdő.",
+    "pl": "Jeden z najpiękniejszych ogrodów zoologicznych na Węgrzech, w Sóstó.",
+    "sk": "Jedna z najkrajších zoologických záhrad v Maďarsku, v Sóstó.",
+    "ro": "Una dintre cele mai frumoase grădini zoologice din Ungaria, la Sóstó.",
+    "uk": "Один із найкращих зоопарків Угорщини, у Шоштоґьоґфюрдьо."
+   }
+  },
+  {
+   "id": "muzeumfalu",
+   "name": "Sóstói Múzeumfalu",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "ic": "tanya",
+   "url": "https://muzeumfalu.hu/",
+   "d": {
+    "hu": "Szabadtéri néprajzi múzeum, adventben ünnepi programokkal.",
+    "en": "Open-air folk museum with festive events during Advent.",
+    "de": "Freilichtmuseum mit festlichen Programmen im Advent.",
+    "pl": "Skansen z świątecznymi wydarzeniami w Adwencie.",
+    "sk": "Skanzen so sviatočnými podujatiami počas adventu.",
+    "ro": "Muzeu etnografic în aer liber, cu programe festive în Advent.",
+    "uk": "Етнографічний музей просто неба зі святковими заходами в Адвент."
+   }
+  },
+  {
+   "id": "okocentrum",
+   "name": "Tisza-tavi Ökocentrum",
+   "city": "Poroszló (Tisza-tó)",
+   "km": 85,
+   "ic": "wellness",
+   "url": "https://www.tiszataviokocentrum.hu/",
+   "d": {
+    "hu": "Közép-Európa legnagyobb édesvízi akváriuma a Tisza-tó partján.",
+    "en": "Central Europe's largest freshwater aquarium on Lake Tisza.",
+    "de": "Das größte Süßwasseraquarium Mitteleuropas am Theiß-See.",
+    "pl": "Największe akwarium słodkowodne w Europie Środkowej nad jeziorem Cisa.",
+    "sk": "Najväčšie sladkovodné akvárium v strednej Európe pri Tisianskom jazere.",
+    "ro": "Cel mai mare acvariu cu apă dulce din Europa Centrală, la Lacul Tisa.",
+    "uk": "Найбільший прісноводний акваріум Центральної Європи на озері Тиса."
+   }
+  },
+  {
+   "id": "nv-seta",
+   "name": "Ingyenes városnéző séta idegenvezetővel",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "info",
+   "url": "https://www.visitoradea.com/hu/ingyenes-varosnezes-idegenvezetessel",
+   "abroad": true,
+   "d": {
+    "hu": "Nyári szezonban hétvégente ingyenes, kb. 3 órás belvárosi séta akkreditált idegenvezetővel a Szent László téri Ferdinánd-szobortól. Magyar nyelven előzetes bejelentkezéssel: +40 744 570 661.",
+    "en": "In the summer season, a free walk of about 3 hours through the city centre with an accredited guide every weekend, starting at the King Ferdinand statue on Unirii Square. In English or Hungarian by prior booking: +40 744 570 661.",
+    "de": "In der Sommersaison an Wochenenden kostenloser, ca. 3-stündiger Stadtrundgang mit zertifiziertem Führer ab der König-Ferdinand-Statue am Unirii-Platz. Auf Englisch oder Ungarisch nach Voranmeldung: +40 744 570 661.",
+    "pl": "W sezonie letnim w weekendy bezpłatny, ok. 3-godzinny spacer po centrum z licencjonowanym przewodnikiem, start przy pomniku króla Ferdynanda na placu Unirii. Po angielsku lub węgiersku po wcześniejszym zgłoszeniu: +40 744 570 661.",
+    "sk": "V letnej sezóne cez víkendy bezplatná, asi 3-hodinová prechádzka centrom s akreditovaným sprievodcom od sochy kráľa Ferdinanda na námestí Unirii. V angličtine alebo maďarčine po predchádzajúcom prihlásení: +40 744 570 661.",
+    "ro": "În sezonul de vară, în weekend, tur pietonal gratuit de cca 3 ore prin centru cu ghid acreditat, de la statuia Regelui Ferdinand din Piața Unirii. În engleză sau maghiară cu rezervare prealabilă: +40 744 570 661.",
+    "uk": "У літній сезон на вихідних – безкоштовна прогулянка центром близько 3 годин з акредитованим гідом від пам'ятника королю Фердинанду на площі Уніре. Англійською чи угорською – за попереднім записом: +40 744 570 661."
+   }
+  },
+  {
+   "id": "nv-belvaros",
+   "name": "Szent László tér, Holdas-templom, városháza",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "hely",
+   "url": "https://www.visitoradea.com/hu/top-10-nagyvarad",
+   "abroad": true,
+   "d": {
+    "hu": "Nagyvárad főtere: a Holdas-templom különleges holdórájával, a tornyos városháza és a Sebes-Körös parti sétány.",
+    "en": "Oradea's main square: the Moon Church with its unique moon-phase clock, the City Hall with its tower and the riverside promenade along the Crișul Repede.",
+    "de": "Der Hauptplatz von Oradea: die Mondkirche mit ihrer besonderen Mondphasenuhr, das Rathaus mit Turm und die Uferpromenade an der Schnellen Kreisch.",
+    "pl": "Główny plac Oradei: Kościół Księżycowy z niezwykłym zegarem faz księżyca, ratusz z wieżą i promenada nad rzeką Crișul Repede.",
+    "sk": "Hlavné námestie Oradey: Mesačný kostol s unikátnymi hodinami fáz mesiaca, radnica s vežou a promenáda pozdĺž rieky Crișul Repede.",
+    "ro": "Piața centrală a Oradei: Biserica cu Lună și ceasul ei cu fazele lunii, Primăria cu turn și promenada de pe malul Crișului Repede.",
+    "uk": "Головна площа Ораді: Місячна церква з унікальним годинником фаз Місяця, ратуша з вежею та набережна вздовж річки Кришул-Репеде."
+   }
+  },
+  {
+   "id": "nv-feketesas",
+   "name": "Fekete Sas palota és a Köztársaság utca",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "hely",
+   "url": "https://www.visitoradea.com/hu/top-10-nagyvarad",
+   "abroad": true,
+   "d": {
+    "hu": "Erdély legszebb szecessziós épülete üvegtetős passzázzsal; a közeli sétálóutcát szecessziós és barokk paloták szegélyezik.",
+    "en": "Transylvania's finest Art Nouveau building with a glass-roofed arcade; the nearby pedestrian street is lined with Art Nouveau and Baroque palaces.",
+    "de": "Das schönste Jugendstilgebäude Siebenbürgens mit glasüberdachter Passage; die nahe Fußgängerzone säumen Jugendstil- und Barockpaläste.",
+    "pl": "Najpiękniejszy secesyjny budynek Siedmiogrodu z pasażem pod szklanym dachem; pobliski deptak otaczają secesyjne i barokowe pałace.",
+    "sk": "Najkrajšia secesná budova Sedmohradska s pasážou pod sklenenou strechou; blízku pešiu zónu lemujú secesné a barokové paláce.",
+    "ro": "Cea mai frumoasă clădire Art Nouveau din Transilvania, cu pasaj acoperit cu sticlă; pe strada pietonală din apropiere se înșiră palate Art Nouveau și baroce.",
+    "uk": "Найкрасивіша будівля модерну в Трансильванії з пасажем під скляним дахом; поруч пішохідна вулиця з палацами модерну та бароко."
+   }
+  },
+  {
+   "id": "nv-var",
+   "name": "Nagyváradi vár",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "hely",
+   "url": "https://www.visitoradea.com/hu/top-10-nagyvarad",
+   "abroad": true,
+   "d": {
+    "hu": "Erdély egyik legjelentősebb, csillag alakú késő középkori vára, ma kiállításokkal és rendezvényekkel.",
+    "en": "One of Transylvania's most important late-medieval fortresses, star-shaped, now with exhibitions and events.",
+    "de": "Eine der bedeutendsten spätmittelalterlichen Festungen Siebenbürgens, sternförmig, heute mit Ausstellungen und Veranstaltungen.",
+    "pl": "Jedna z najważniejszych późnośredniowiecznych twierdz Siedmiogrodu, w kształcie gwiazdy, dziś z wystawami i wydarzeniami.",
+    "sk": "Jedna z najvýznamnejších neskorostredovekých pevností Sedmohradska v tvare hviezdy, dnes s výstavami a podujatiami.",
+    "ro": "Una dintre cele mai importante cetăți medievale târzii din Transilvania, în formă de stea, astăzi cu expoziții și evenimente.",
+    "uk": "Одна з найважливіших пізньосередньовічних фортець Трансильванії у формі зірки, нині з виставками та подіями."
+   }
+  },
+  {
+   "id": "nv-bazilika",
+   "name": "Római katolikus bazilika és püspöki palota",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "hely",
+   "url": "https://www.visitoradea.com/hu/top-10-nagyvarad",
+   "abroad": true,
+   "d": {
+    "hu": "Románia legnagyobb barokk épületegyüttese: a székesegyház Szent László király hermájával és a 365 ablakos püspöki palota.",
+    "en": "Romania's largest Baroque ensemble: the cathedral holding the herm of King St Ladislaus and the bishop's palace with 365 windows.",
+    "de": "Das größte Barockensemble Rumäniens: die Kathedrale mit der Herme des hl. Königs Ladislaus und der Bischofspalast mit 365 Fenstern.",
+    "pl": "Największy barokowy zespół w Rumunii: katedra z hermą św. Władysława i pałac biskupi z 365 oknami.",
+    "sk": "Najväčší barokový komplex v Rumunsku: katedrála s hermou sv. Ladislava a biskupský palác s 365 oknami.",
+    "ro": "Cel mai mare ansamblu baroc din România: catedrala cu herma Sfântului Ladislau și palatul episcopal cu 365 de ferestre.",
+    "uk": "Найбільший барочний ансамбль Румунії: собор із гермою святого короля Ласло та єпископський палац із 365 вікнами."
+   }
+  },
+  {
+   "id": "nv-cion",
+   "name": "Cion zsinagóga",
+   "city": "Nagyvárad (Románia)",
+   "km": 70,
+   "ic": "hely",
+   "url": "https://www.visitoradea.com/hu/top-10-nagyvarad",
+   "abroad": true,
+   "d": {
+    "hu": "Az 1878-ban épült neológ zsinagóga a Sebes-Körös partján, ma felújítva kulturális központként és kiállítóhelyként működik.",
+    "en": "The Neolog synagogue built in 1878 on the bank of the Crișul Repede, now restored as a cultural centre and exhibition space.",
+    "de": "Die 1878 erbaute neologe Synagoge am Ufer der Schnellen Kreisch, heute restauriert als Kulturzentrum und Ausstellungsort.",
+    "pl": "Synagoga neologiczna z 1878 r. nad rzeką Crișul Repede, dziś odnowiona, działa jako centrum kultury i miejsce wystaw.",
+    "sk": "Neologická synagóga z roku 1878 na brehu rieky Crișul Repede, dnes obnovená ako kultúrne centrum a výstavný priestor.",
+    "ro": "Sinagoga neologă construită în 1878 pe malul Crișului Repede, astăzi restaurată ca centru cultural și spațiu expozițional.",
+    "uk": "Неологічна синагога 1878 року на березі Кришул-Репеде, нині відреставрована як культурний центр і виставковий простір."
+   }
+  }
  ]
 }
