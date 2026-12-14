@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:38",
+ "generated": "2026-12-14T12:07",
  "from": "2026-12-14",
  "to": "2026-12-24",
  "events": [
@@ -582,6 +582,38 @@
   {
    "date": "2026-12-19",
    "end": null,
+   "time": "18:00",
+   "until": null,
+   "title": "Te vagy a fény! 2026",
+   "place": "Kölcsey Központ",
+   "city": "Debrecen",
+   "cat": "zene, advent",
+   "free": false,
+   "price": null,
+   "details": "A Hetednapi Adventista Egyház és az Értékteremtő Egyesület szeretettel várja önt és kedves családját. 🎼Te vagy a fény! – Adventi Jótékonysági Dicsőítő Koncert : Időpont és helyszín: 2026. december 19. 18:00, Kölcsey Központ. Hálásak vagyunk Istenünknek, hogy idén harmadik alkalommal is el tudjuk hozni önöknek, nektek a Te vagy a fény! koncertet. Érdemes eljönni, mert idén is különleges, felemelő este vár az idei adventi várakozás utolsó hétvégéjén, amely Jézust, a világ világosságát és a tőle jövő reményt állítja középpontba. 🪙Támogatás 2026: A zene erejével idén azokért a gyerekekért fogunk össze, akik jelenleg családok átmeneti otthonában élnek. Az Ön támogatásával valódi karácsonyi csodát és személyre szabott ajándékokat szerezhetünk nekik, megmutatva, hogy nincsenek egyedül. A megvásárolt jegyek árának teljes összege(Az 1000FT, 3000Ft, 5000Ft forinton felüli összeg a Cooltix oldal ke",
+   "url": "https://debreceniprogramok.com/hu/programok/te-vagy-a-feny-2026",
+   "source": "debreceniprogramok.com",
+   "km": 20
+  },
+  {
+   "date": "2026-12-19",
+   "end": null,
+   "time": "18:00",
+   "until": null,
+   "title": "VALLOMÁS és SZÁMVETÉS - Orbán Miklós pódiumelőadása",
+   "place": "Teiului u. 26., 410477 Oradea, Romania",
+   "city": "Nagyvárad",
+   "cat": "kultur",
+   "free": false,
+   "details": "Három költő, három kor. Ady Endre, József Attila és Kinde Annamária versei Orbán Miklós előadásában – régi és új dalokkal, amelyekben a szavak és a zene egymást erősítik. Időpont: 2026. december 19., szombat, 19 óra Egy különleges pódiumest, ahol a három költő hangja találkozik: a múlt és a jelen, a vallomás és a számvetés. Orbán Miklós személyes, intenzív előadásában régi szerzemények és vadonatúj dalok is elhangzanak. Zongorán közreműködik Alina Orbán. Az est után lehetőség lesz tea vagy egy pohár bor mellett kötetlen beszélgetésre is. -> Belépő: 40 lej A helyszínen megvásárolhatók lesznek az előadó eddig megjelent lemezei. !! Különleges ajánlat: aki CD-t vásárol, annak a belépő csak 20 lej!! Az esemény szervezője a World Music Egyesület.",
+   "url": "https://facebook.com/events/s/vallomas-es-szamvetes-orban-mi/1128369619791066/",
+   "source": "nagyvárad.hu",
+   "note": "Románia – az időpont magyar idő szerint (helyi idő +1 óra)",
+   "km": 70
+  },
+  {
+   "date": "2026-12-19",
+   "end": null,
    "time": "19:30",
    "until": null,
    "title": "Esti Kornél 20, vendég: tigris szofi",
@@ -749,6 +781,21 @@
    "url": "https://debreceniprogramok.com/hu/programok/iv-adventi-gyertyagyutjas",
    "source": "debreceniprogramok.com",
    "km": 20
+  },
+  {
+   "date": "2026-12-20",
+   "end": null,
+   "time": "17:00",
+   "until": "18:00",
+   "title": "Karácsonyi hangverseny",
+   "place": "Református templom",
+   "city": "Hajdúszoboszló",
+   "cat": "Ünnepek",
+   "free": true,
+   "details": "Karácsonyi hangverseny a Református templomban\n2026. december 20-án 17:00 órától ünnepi hangversenyre várják az érdeklődőket a hajdúszoboszlói Református templomban.\nA Bárdos Lajos Városi és Pedagógus Énekkar karácsonyi koncertje a KÓTA – Magyar Kórusok (Hó)Napja 2026 rendezvénysorozat részeként valósul meg. Az esten közreműködnek a Zichy Géza Alapfokú Művészeti Iskola művésztanárai is.\nVezényel: Szentpáliné Páll Beáta\nZongorán kísér: Ficsor Erika\nFuvolán közreműködik: Griger Judit\nA műsort vezeti: Berényiné Szilaj Ilona\nIdőpont: 2026. december 20. (vasárnap), 17:00–18:00\nHelyszín: Református templom\nCím: 4200 Hajdúszoboszló, Kálvin tér 9.\nA belépés ingyenes!\nA koncert szervezői szeretettel várnak mindenkit, aki ünnepi kórusmuzsikával szeretne ráhangolódni a karácsonyra.",
+   "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-hangverseny/",
+   "source": "hajduszoboszlo.hu",
+   "km": 0
   },
   {
    "date": "2026-12-20",

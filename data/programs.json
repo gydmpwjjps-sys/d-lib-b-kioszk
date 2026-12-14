@@ -89,6 +89,34 @@
    }
   },
   {
+   "id": "hnp-dec",
+   "date": "2026-12-01",
+   "end": "2026-12-20",
+   "city": "Hortobágy",
+   "km": 40,
+   "place": "HNP Látogatóközpont, Pásztormúzeum, Vadaspark",
+   "ic": "info",
+   "url": "https://www.hnp.hu/hu/szervezeti-egyseg/turizmus/2350/decemberi-programok",
+   "t": {
+    "hu": "Hortobágy: Látogatóközpont, Pásztormúzeum és Vadaspark – nyitva dec. 20-ig",
+    "en": "Hortobágy: Visitor Centre, Herdsmen's Museum and Wildlife Park – open until 20 Dec",
+    "de": "Hortobágy: Besucherzentrum, Hirtenmuseum und Wildpark – geöffnet bis 20. Dez.",
+    "pl": "Hortobágy: Centrum dla Zwiedzających, Muzeum Pasterskie i Park Dzikich Zwierząt – otwarte do 20 grudnia",
+    "sk": "Hortobágy: návštevnícke centrum, pastierske múzeum a zverník – otvorené do 20. 12.",
+    "ro": "Hortobágy: Centrul de vizitare, Muzeul Păstorilor și Parcul faunei – deschise până la 20 dec.",
+    "uk": "Гортобадь: візит-центр, Музей пастухів і парк диких тварин – відкрито до 20 грудня"
+   },
+   "d": {
+    "hu": "Kedd–vasárnap 10–16 óra, hétfőn zárva. A Vadasparkba óránként indul a nemzeti park járműve, az utolsó 14 órakor. December 21. és január 4. között zárva.",
+    "en": "Tuesday–Sunday 10:00–16:00, closed on Mondays. The national park's vehicle leaves hourly for the Wildlife Park, the last one at 14:00. Closed from 21 December to 4 January.",
+    "de": "Dienstag–Sonntag 10–16 Uhr, montags geschlossen. Zum Wildpark fährt stündlich das Fahrzeug des Nationalparks, das letzte um 14 Uhr. Vom 21. Dezember bis 4. Januar geschlossen.",
+    "pl": "Wtorek–niedziela 10:00–16:00, w poniedziałki nieczynne. Pojazd parku narodowego kursuje do Parku Dzikich Zwierząt co godzinę, ostatni o 14:00. Nieczynne od 21 grudnia do 4 stycznia.",
+    "sk": "Utorok–nedeľa 10:00–16:00, v pondelok zatvorené. Do zverníka premáva každú hodinu vozidlo národného parku, posledné o 14:00. Od 21. decembra do 4. januára zatvorené.",
+    "ro": "Marți–duminică 10:00–16:00, luni închis. Vehiculul parcului național pleacă spre Parcul faunei din oră în oră, ultimul la 14:00. Închis între 21 decembrie și 4 ianuarie.",
+    "uk": "Вівторок–неділя 10:00–16:00, у понеділок вихідний. До парку диких тварин щогодини курсує транспорт нацпарку, останній о 14:00. З 21 грудня до 4 січня зачинено."
+   }
+  },
+  {
    "id": "szemlelet",
    "date": "2026-12-04",
    "end": "2027-01-10",
@@ -373,6 +401,34 @@
    }
   },
   {
+   "id": "nyh-bartok",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Vikár Sándor Zeneiskola",
+   "ic": "zene",
+   "url": "https://www.nyiregyhaza.hu/post/bartok-maraton-nyiregyhazan-hat-vonosnegyes-egyetlen-esten-2026-12-14",
+   "t": {
+    "hu": "Bartók-maraton – mind a hat vonósnégyes egy estén",
+    "en": "Bartók marathon – all six string quartets in one evening",
+    "de": "Bartók-Marathon – alle sechs Streichquartette an einem Abend",
+    "pl": "Maraton Bartóka – wszystkie sześć kwartetów smyczkowych jednego wieczoru",
+    "sk": "Bartókov maratón – všetkých šesť sláčikových kvartet za jeden večer",
+    "ro": "Maraton Bartók – toate cele șase cvartete de coarde într-o seară",
+    "uk": "Марафон Бартока – усі шість струнних квартетів за один вечір"
+   },
+   "d": {
+    "hu": "A Kelemen Kvartett egyetlen estén játssza el Bartók Béla hat vonósnégyesét, a szünetekben Bartók leveleiből olvasnak fel. Kb. 3,5–4 óra, belépő 2900 Ft.",
+    "en": "The Kelemen Quartet plays all six of Béla Bartók's string quartets in a single evening, with readings from Bartók's letters in the intervals. About 3.5–4 hours, ticket HUF 2,900.",
+    "de": "Das Kelemen-Quartett spielt an einem Abend alle sechs Streichquartette von Béla Bartók, in den Pausen werden Briefe Bartóks gelesen. Ca. 3,5–4 Stunden, Eintritt 2.900 HUF.",
+    "pl": "Kwartet Kelemen gra jednego wieczoru wszystkie sześć kwartetów smyczkowych Béli Bartóka, w przerwach czytane są listy kompozytora. Ok. 3,5–4 godz., bilet 2900 HUF.",
+    "sk": "Kelemen Kvartet zahrá za jeden večer všetkých šesť sláčikových kvartet Bélu Bartóka, cez prestávky zaznejú úryvky z jeho listov. Cca 3,5–4 hodiny, vstupné 2 900 HUF.",
+    "ro": "Cvartetul Kelemen interpretează într-o singură seară toate cele șase cvartete de coarde ale lui Béla Bartók, cu lecturi din scrisorile compozitorului în pauze. Cca 3,5–4 ore, bilet 2.900 HUF.",
+    "uk": "Квартет Kelemen за один вечір виконає всі шість струнних квартетів Бели Бартока, у перервах – читання листів композитора. Близько 3,5–4 год, квиток 2900 форинтів."
+   }
+  },
+  {
    "id": "deb-harom-kivansag",
    "date": "2026-12-17",
    "time": "18:00",
@@ -407,7 +463,7 @@
    "km": 70,
    "place": "Szindbád Rendezvényterem",
    "ic": "zene",
-   "url": "https://www.programturizmus.hu/ajanlat-szindbad-nyiregyhaza.html",
+   "url": "https://www.nyiregyhaza.hu/post/legyen-unnep-csernak-tibor-es-monika-karacsonyi-koncerttel-varja-a-nyiregyhaziakat-2026-11-14",
    "t": {
     "hu": "„Legyen ünnep” – Csernák Tibor és Mónika karácsonyi estje",
     "en": "“Legyen ünnep” – Christmas evening with Tibor and Mónika Csernák",
@@ -425,7 +481,8 @@
     "sk": "Hudobný vianočný večer v sále Szindbád v Nyíregyháze.",
     "ro": "Seară muzicală de Crăciun în sala Szindbád din Nyíregyháza.",
     "uk": "Музичний різдвяний вечір у залі Szindbád у Ньїредьгазі."
-   }
+   },
+   "time": "18:30"
   },
   {
    "id": "deb-modem-pulcsi",
@@ -518,7 +575,7 @@
    "km": 70,
    "place": "Váci Mihály Kulturális Központ, Színházterem",
    "ic": "zene",
-   "url": "https://www.programturizmus.hu/ajanlat-koncert-nyiregyhaza.html",
+   "url": "https://www.nyiregyhaza.hu/post/ajandekozz-elmenyt-karacsonyra-kiraly-linda-kiraly-viktor-lackfi-janos-es-kulonleges-koncertek-nyiregyhazan-2026-11-25",
    "t": {
     "hu": "White Christmas – adventi koncert",
     "en": "White Christmas – Advent concert",
@@ -536,7 +593,8 @@
     "sk": "Adventný koncert v divadelnej sále Kultúrneho centra Váci Mihálya v Níređháze.",
     "ro": "Concert de Advent în sala de teatru a Centrului Cultural Váci Mihály din Nyíregyháza.",
     "uk": "Адвентський концерт у театральній залі Культурного центру Ваці Міхая в Ніредьгазі."
-   }
+   },
+   "time": "19:00"
   },
   {
    "id": "deb-kisauto",
@@ -653,6 +711,34 @@
    }
   },
   {
+   "id": "nv-orban",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "city": "Nagyvárad",
+   "km": 70,
+   "place": "Teiului u. 26., Oradea",
+   "ic": "zene",
+   "url": "https://facebook.com/events/s/vallomas-es-szamvetes-orban-mi/1128369619791066/",
+   "t": {
+    "hu": "Vallomás és számvetés – Orbán Miklós pódiumestje",
+    "en": "Vallomás és számvetés – stage evening by Miklós Orbán",
+    "de": "Vallomás és számvetés – Bühnenabend von Miklós Orbán",
+    "pl": "Vallomás és számvetés – wieczór sceniczny Miklósa Orbána",
+    "sk": "Vallomás és számvetés – pódiový večer Miklósa Orbána",
+    "ro": "Vallomás és számvetés – seară scenică cu Miklós Orbán",
+    "uk": "Vallomás és számvetés – сценічний вечір Міклоша Орбана"
+   },
+   "d": {
+    "hu": "Ady Endre, József Attila és Kinde Annamária versei dalokban, zongorán Alina Orbán; belépő 40 lej. Romániában van: határátlépés, személyi igazolvány vagy útlevél kell. Az időpont magyar idő szerint.",
+    "en": "Poems by Endre Ady, Attila József and Annamária Kinde set to song, piano: Alina Orbán; entry 40 lei. In Romania: border crossing, ID card or passport required. Time shown in Hungarian time.",
+    "de": "Gedichte von Endre Ady, Attila József und Annamária Kinde als Lieder, am Klavier Alina Orbán; Eintritt 40 Lei. In Rumänien: Grenzübertritt, Personalausweis oder Reisepass nötig. Zeitangabe in ungarischer Zeit.",
+    "pl": "Wiersze Endre Adyego, Attili Józsefa i Annamárii Kinde w formie piosenek, przy fortepianie Alina Orbán; wstęp 40 lei. W Rumunii: przekroczenie granicy, potrzebny dowód osobisty lub paszport. Godzina według czasu węgierskiego.",
+    "sk": "Básne Endreho Adyho, Attilu Józsefa a Annamárie Kinde v piesňach, na klavíri Alina Orbán; vstupné 40 lei. V Rumunsku: prechod hranice, potrebný občiansky preukaz alebo pas. Čas podľa maďarského času.",
+    "ro": "Poezii de Endre Ady, Attila József și Annamária Kinde puse pe muzică, la pian Alina Orbán; intrare 40 lei. În România: trecere a frontierei, necesită carte de identitate sau pașaport. Ora afișată este ora Ungariei.",
+    "uk": "Вірші Ендре Аді, Аттіли Йожефа та Аннамарії Кінде в піснях, фортепіано – Аліна Орбан; вхід 40 леїв. У Румунії: перетин кордону, потрібні ID-картка або паспорт. Час указано за угорським часом."
+   }
+  },
+  {
    "id": "rock-jotekonysagi",
    "date": "2026-12-19",
    "city": "Hajdúszoboszló",
@@ -677,6 +763,33 @@
     "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
     "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
     "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
+   }
+  },
+  {
+   "id": "nyh-oros-advent",
+   "date": "2026-12-19",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Nyíregyháza-Oros",
+   "ic": "naptar",
+   "url": "https://www.nyiregyhaza.hu/post/fenyek-dallamok-es-kozos-csodak-unnepi-varazslattal-var-az-orosi-advent-2026-11-27",
+   "t": {
+    "hu": "Orosi Advent – közös gyertyagyújtás",
+    "en": "Advent in Oros – candle lighting",
+    "de": "Advent in Oros – gemeinsames Kerzenanzünden",
+    "pl": "Adwent w Oros – wspólne zapalanie świec",
+    "sk": "Advent v Orosi – spoločné zapálenie sviečky",
+    "ro": "Advent la Oros – aprinderea lumânării",
+    "uk": "Адвент в Ороші – спільне запалювання свічки"
+   },
+   "d": {
+    "hu": "Gyertyagyújtás és ünnepi műsor a Móricz Zsigmond Kulturális Egyesülettel és a VOX Együttessel Nyíregyháza orosi városrészében.",
+    "en": "Candle lighting and a festive programme with the Móricz Zsigmond Cultural Society and the VOX ensemble in the Oros district of Nyíregyháza.",
+    "de": "Kerzenanzünden und festliches Programm mit dem Kulturverein Móricz Zsigmond und dem Ensemble VOX im Stadtteil Oros von Nyíregyháza.",
+    "pl": "Zapalenie świecy i świąteczny program ze Stowarzyszeniem Kulturalnym Móricza Zsigmonda i zespołem VOX w dzielnicy Oros w Nyíregyházie.",
+    "sk": "Zapálenie sviečky a slávnostný program s kultúrnym spolkom Móricza Zsigmonda a súborom VOX v mestskej časti Oros v Nyíregyháze.",
+    "ro": "Aprinderea lumânării și program festiv cu Asociația Culturală Móricz Zsigmond și ansamblul VOX, în cartierul Oros din Nyíregyháza.",
+    "uk": "Запалювання свічки та святкова програма з культурним товариством імені Жигмонда Моріца й ансамблем VOX у районі Орош міста Ньїредьгаза."
    }
   },
   {
