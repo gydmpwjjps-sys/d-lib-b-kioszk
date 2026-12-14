@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T04:39",
- "from": "2026-12-13",
- "to": "2026-12-23",
+ "updated": "2026-12-14T04:38",
+ "from": "2026-12-14",
+ "to": "2026-12-24",
  "events": [
   {
    "id": "deb-advent",
@@ -115,205 +115,6 @@
     "sk": "Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.",
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
-   }
-  },
-  {
-   "id": "jotekonysagi",
-   "date": "2026-12-13",
-   "time": "10:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Református templom",
-   "ic": "zene",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/adventi-jotekonysagi-koncert-a-reformatus-templomban/",
-   "t": {
-    "hu": "„Amíg van kire várnom…” – adventi jótékonysági koncert",
-    "en": "Advent charity concert by Attila László",
-    "de": "Advents-Benefizkonzert von Attila László",
-    "pl": "Adwentowy koncert charytatywny Attili Lászla",
-    "sk": "Adventný benefičný koncert Attilu Lászlóa",
-    "ro": "Concert caritabil de Advent – Attila László",
-    "uk": "Адвентський благодійний концерт Аттіли Ласло"
-   },
-   "d": {
-    "hu": "László Attila koncertje a református templomban.",
-    "en": "Concert by Attila László in the Reformed Church.",
-    "de": "Konzert von Attila László in der reformierten Kirche.",
-    "pl": "Koncert Attili Lászla w kościele reformowanym.",
-    "sk": "Koncert Attilu Lászlóa v reformovanom kostole.",
-    "ro": "Concertul lui Attila László în biserica reformată.",
-    "uk": "Концерт Аттіли Ласло в реформатській церкві."
-   }
-  },
-  {
-   "id": "deb-vojtina",
-   "date": "2026-12-13",
-   "time": "10:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Vojtina Bábszínház",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-laposi-terka-a-zsoltareneklo-madar-3",
-   "t": {
-    "hu": "Mesés bábszínházi előadások gyerekeknek",
-    "en": "Puppet shows for children",
-    "de": "Puppentheater für Kinder",
-    "pl": "Spektakle lalkowe dla dzieci",
-    "sk": "Bábkové predstavenia pre deti",
-    "ro": "Spectacole de păpuși pentru copii",
-    "uk": "Лялькові вистави для дітей"
-   },
-   "d": {
-    "hu": "Benedek Elek meséi a Vojtina Bábszínházban (3+ és 5+), magyar nyelven.",
-    "en": "Tales by Elek Benedek at the Vojtina Puppet Theatre (ages 3+ and 5+), in Hungarian.",
-    "de": "Märchen von Elek Benedek im Vojtina-Puppentheater (ab 3 und 5), auf Ungarisch.",
-    "pl": "Baśnie Eleka Benedeka w teatrze Vojtina (3+ i 5+), po węgiersku.",
-    "sk": "Rozprávky Eleka Benedeka v bábkovom divadle Vojtina (3+ a 5+), po maďarsky.",
-    "ro": "Povești de Elek Benedek la Teatrul de păpuși Vojtina (3+ și 5+), în maghiară.",
-    "uk": "Казки Елека Бенедека в ляльковому театрі Vojtina (3+ і 5+), угорською."
-   }
-  },
-  {
-   "id": "deb-legyen-ho",
-   "date": "2026-12-13",
-   "time": "10:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "VOKE Egyetértés Művelődési Központ",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/legyen-ho-koncert",
-   "t": {
-    "hu": "Legyen hó – Disney-mesedal koncert",
-    "en": "Let It Snow – Disney songs concert",
-    "de": "Lass es schneien – Disney-Liederkonzert",
-    "pl": "Niech pada śnieg – koncert piosenek Disneya",
-    "sk": "Nech sneží – koncert Disney piesní",
-    "ro": "Să ningă – concert cu cântece Disney",
-    "uk": "Хай падає сніг – концерт пісень Disney"
-   },
-   "d": {
-    "hu": "Dalok a Jégvarázsból, az Aranyhajból és más mesékből, 4 éves kortól.",
-    "en": "Songs from Frozen, Tangled and other films, recommended from age 4.",
-    "de": "Lieder aus Die Eiskönigin, Rapunzel und mehr, ab 4 Jahren.",
-    "pl": "Piosenki z Krainy lodu, Zaplątanych i innych bajek, od 4 lat.",
-    "sk": "Piesne z Ľadového kráľovstva, Na vlásku a ďalších, od 4 rokov.",
-    "ro": "Cântece din Regatul de gheață, O poveste încâlcită și altele, de la 4 ani.",
-    "uk": "Пісні з «Крижаного серця», «Рапунцель» та інших, від 4 років."
-   }
-  },
-  {
-   "id": "deb-kovacs",
-   "date": "2026-12-13",
-   "time": "11:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Régi Városháza udvara",
-   "ic": "naptar",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-talalkozas-kovacsmesterekkel",
-   "t": {
-    "hu": "Adventi találkozás kovácsmesterekkel",
-    "en": "Advent meeting with master blacksmiths",
-    "de": "Adventstreffen mit Schmiedemeistern",
-    "pl": "Adwentowe spotkanie z mistrzami kowalstwa",
-    "sk": "Adventné stretnutie s kováčskymi majstrami",
-    "ro": "Întâlnire de Advent cu meșteri fierari",
-    "uk": "Адвентова зустріч із майстрами-ковалями"
-   },
-   "d": {
-    "hu": "Kovácsbemutató 11 és 19 óra között, a mesterséget gyerekek is kipróbálhatják.",
-    "en": "Blacksmithing demonstration from 11:00 to 19:00; children can try the craft too.",
-    "de": "Schmiedevorführung von 11 bis 19 Uhr; auch Kinder können es selbst ausprobieren.",
-    "pl": "Pokaz kowalstwa od 11:00 do 19:00, dzieci też mogą spróbować.",
-    "sk": "Ukážka kováčstva od 11:00 do 19:00, vyskúšať si ho môžu aj deti.",
-    "ro": "Demonstrație de fierărie între 11:00 și 19:00; și copiii pot încerca meșteșugul.",
-    "uk": "Ковальські показові виступи з 11:00 до 19:00, діти також можуть спробувати."
-   }
-  },
-  {
-   "id": "gyertya3",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Halasi Fekete Péter tér",
-   "ic": "naptar",
-   "url": "https://hajduszoboszlo.hu/rendezveny/kozos-adventi-gyertyagyujtas/",
-   "t": {
-    "hu": "Harmadik adventi gyertyagyújtás",
-    "en": "Lighting of the third Advent candle",
-    "de": "Anzünden der dritten Adventskerze",
-    "pl": "Zapalenie trzeciej świecy adwentowej",
-    "sk": "Zapálenie tretej adventnej sviece",
-    "ro": "Aprinderea celei de-a treia lumânări de Advent",
-    "uk": "Запалення третьої адвентської свічки"
-   },
-   "d": {
-    "hu": "Ünnepi műsor kórussal és a művészeti iskola diákjaival.",
-    "en": "Festive programme with a choir and art school students.",
-    "de": "Festprogramm mit Chor und Kunstschülern.",
-    "pl": "Świąteczny program z chórem i uczniami szkoły artystycznej.",
-    "sk": "Sviatočný program so zborom a žiakmi umeleckej školy.",
-    "ro": "Program festiv cu cor și elevi de la școala de artă.",
-    "uk": "Святкова програма з хором та учнями мистецької школи."
-   }
-  },
-  {
-   "id": "deb-gyertya3",
-   "date": "2026-12-13",
-   "time": "16:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér",
-   "ic": "naptar",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/iii-adventi-gyertyagyujtas-1",
-   "t": {
-    "hu": "Harmadik adventi gyertyagyújtás Debrecenben",
-    "en": "Third Advent candle lighting in Debrecen",
-    "de": "Dritte Adventskerze in Debrecen",
-    "pl": "Trzecia świeca adwentowa w Debreczynie",
-    "sk": "Tretia adventná svieca v Debrecíne",
-    "ro": "A treia lumânare de Advent la Debrecen",
-    "uk": "Третя адвентська свічка в Дебрецені"
-   },
-   "d": {
-    "hu": "Közös ünnepi gyertyagyújtás és éneklés a főtéren.",
-    "en": "Festive candle lighting and singing together on the main square.",
-    "de": "Gemeinsames Kerzenanzünden und Singen auf dem Hauptplatz.",
-    "pl": "Wspólne zapalenie świecy i śpiewy na rynku.",
-    "sk": "Spoločné zapálenie sviece a spev na hlavnom námestí.",
-    "ro": "Aprinderea lumânării și cântece în piața centrală.",
-    "uk": "Спільне запалення свічки та співи на головній площі."
-   }
-  },
-  {
-   "id": "deb-hajdu-tanc",
-   "date": "2026-12-13",
-   "time": "18:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/fenybol-csodabola-debreceni-hajdu-tancegyuttes-unnepi-musora",
-   "t": {
-    "hu": "„Fényből, csodából…” – a Hajdú Táncegyüttes ünnepi műsora",
-    "en": "“Of light and wonder…” – Hajdú Dance Ensemble festive show",
-    "de": "„Aus Licht und Wunder…“ – Festprogramm des Hajdú-Tanzensembles",
-    "pl": "„Ze światła i cudu…” – świąteczny występ zespołu Hajdú",
-    "sk": "„Zo svetla a zázraku…“ – sviatočný program súboru Hajdú",
-    "ro": "„Din lumină și minune…” – spectacolul festiv al ansamblului Hajdú",
-    "uk": "«Зі світла і дива…» – святкова програма ансамблю Hajdú"
-   },
-   "d": {
-    "hu": "Néptánc és népzene ünnepi hangulatban a díjnyertes együttessel.",
-    "en": "Folk dance and music in a festive mood by the award-winning ensemble.",
-    "de": "Volkstanz und Volksmusik in festlicher Stimmung vom preisgekrönten Ensemble.",
-    "pl": "Taniec i muzyka ludowa w świątecznym nastroju, nagradzany zespół.",
-    "sk": "Ľudový tanec a hudba vo sviatočnej nálade s oceňovaným súborom.",
-    "ro": "Dans și muzică populară în atmosferă festivă, cu ansamblul premiat.",
-    "uk": "Народний танець і музика у святковому настрої від відзначеного ансамблю."
    }
   },
   {
@@ -572,6 +373,61 @@
    }
   },
   {
+   "id": "deb-harom-kivansag",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-hajdu-peter-a-harom-kivansag-5",
+   "t": {
+    "hu": "A három kívánság – bábszínház (5+)",
+    "en": "The Three Wishes – puppet theatre (5+)",
+    "de": "Die drei Wünsche – Puppentheater (5+)",
+    "pl": "Trzy życzenia – teatr lalek (5+)",
+    "sk": "Tri želania – bábkové divadlo (5+)",
+    "ro": "Cele trei dorințe – teatru de păpuși (5+)",
+    "uk": "Три бажання – ляльковий театр (5+)"
+   },
+   "d": {
+    "hu": "Családi bábelőadás Benedek Elek meséje nyomán, 5 éves kortól, magyar nyelven.",
+    "en": "Family puppet show based on a tale by Elek Benedek, ages 5+, in Hungarian.",
+    "de": "Familien-Puppenspiel nach einem Märchen von Elek Benedek, ab 5 Jahren, auf Ungarisch.",
+    "pl": "Rodzinny spektakl lalkowy według baśni Eleka Benedeka, od 5 lat, po węgiersku.",
+    "sk": "Rodinné bábkové predstavenie podľa rozprávky Eleka Benedeka, od 5 rokov, po maďarsky.",
+    "ro": "Spectacol de păpuși pentru familii după o poveste de Elek Benedek, de la 5 ani, în maghiară.",
+    "uk": "Сімейна лялькова вистава за казкою Елека Бенедека, від 5 років, угорською мовою."
+   }
+  },
+  {
+   "id": "nyh-csernak",
+   "date": "2026-12-17",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Szindbád Rendezvényterem",
+   "ic": "zene",
+   "url": "https://www.programturizmus.hu/ajanlat-szindbad-nyiregyhaza.html",
+   "t": {
+    "hu": "„Legyen ünnep” – Csernák Tibor és Mónika karácsonyi estje",
+    "en": "“Legyen ünnep” – Christmas evening with Tibor and Mónika Csernák",
+    "de": "„Legyen ünnep“ – Weihnachtsabend mit Tibor und Mónika Csernák",
+    "pl": "„Legyen ünnep” – świąteczny wieczór Tibora i Móniki Csernák",
+    "sk": "„Legyen ünnep” – vianočný večer Tibora a Móniky Csernákovcov",
+    "ro": "„Legyen ünnep” – seară de Crăciun cu Tibor și Mónika Csernák",
+    "uk": "«Legyen ünnep» – різдвяний вечір Тібора та Моніки Чернак"
+   },
+   "d": {
+    "hu": "Zenés karácsonyi est a nyíregyházi Szindbád Rendezvényteremben.",
+    "en": "Musical Christmas evening at the Szindbád event hall in Nyíregyháza.",
+    "de": "Musikalischer Weihnachtsabend im Veranstaltungssaal Szindbád in Nyíregyháza.",
+    "pl": "Muzyczny wieczór świąteczny w sali Szindbád w Nyíregyházie.",
+    "sk": "Hudobný vianočný večer v sále Szindbád v Nyíregyháze.",
+    "ro": "Seară muzicală de Crăciun în sala Szindbád din Nyíregyháza.",
+    "uk": "Музичний різдвяний вечір у залі Szindbád у Ньїредьгазі."
+   }
+  },
+  {
    "id": "deb-modem-pulcsi",
    "date": "2026-12-18",
    "time": "10:00",
@@ -821,6 +677,62 @@
     "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
     "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
     "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
+   }
+  },
+  {
+   "id": "deb-betlehemes",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kossuth utcai épület",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/menjunk-el-a-latasara-karacsonyi-betlehemes-babtancoltatas-1",
+   "t": {
+    "hu": "„Menjünk el a látására!” – betlehemes bábjáték",
+    "en": "“Let us go and see!” – Nativity puppet play",
+    "de": "„Gehen wir es ansehen!“ – Krippen-Puppenspiel",
+    "pl": "„Chodźmy zobaczyć!” – jasełka lalkowe",
+    "sk": "„Poďme sa pozrieť!” – betlehemská bábková hra",
+    "ro": "„Să mergem să vedem!” – teatru de păpuși cu Nașterea Domnului",
+    "uk": "«Ходімо подивитися!» – різдвяний вертеп з ляльками"
+   },
+   "d": {
+    "hu": "Karácsonyi betlehemes bábjáték szép énekekkel a Vojtina Játszószínházában.",
+    "en": "Christmas Nativity puppet play with traditional songs at the Vojtina playhouse.",
+    "de": "Weihnachtliches Krippen-Puppenspiel mit schönen Liedern im Vojtina-Spieltheater.",
+    "pl": "Świąteczne jasełka lalkowe z pięknymi pieśniami w teatrze Vojtina.",
+    "sk": "Vianočná betlehemská bábková hra s piesňami v divadle Vojtina.",
+    "ro": "Spectacol de Crăciun cu păpuși și colinde la teatrul Vojtina.",
+    "uk": "Різдвяна лялькова вистава-вертеп з гарними піснями в театрі Vojtina."
+   }
+  },
+  {
+   "id": "deb-zsoltar",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-laposi-terka-a-zsoltareneklo-madar-3",
+   "t": {
+    "hu": "A zsoltáréneklő madár – bábszínház (3+)",
+    "en": "The Psalm-singing Bird – puppet theatre (3+)",
+    "de": "Der psalmsingende Vogel – Puppentheater (3+)",
+    "pl": "Ptak śpiewający psalmy – teatr lalek (3+)",
+    "sk": "Vták spievajúci žalmy – bábkové divadlo (3+)",
+    "ro": "Pasărea care cântă psalmi – teatru de păpuși (3+)",
+    "uk": "Птах, що співає псалми – ляльковий театр (3+)"
+   },
+   "d": {
+    "hu": "Klasszikus bábelőadás Benedek Elek meséje nyomán, 3 éves kortól, magyar nyelven.",
+    "en": "Classic puppet show based on a tale by Elek Benedek, ages 3+, in Hungarian.",
+    "de": "Klassisches Puppenspiel nach einem Märchen von Elek Benedek, ab 3 Jahren, auf Ungarisch.",
+    "pl": "Klasyczny spektakl lalkowy według baśni Eleka Benedeka, od 3 lat, po węgiersku.",
+    "sk": "Klasické bábkové predstavenie podľa rozprávky Eleka Benedeka, od 3 rokov, po maďarsky.",
+    "ro": "Spectacol clasic de păpuși după o poveste de Elek Benedek, de la 3 ani, în maghiară.",
+    "uk": "Класична лялькова вистава за казкою Елека Бенедека, від 3 років, угорською мовою."
    }
   },
   {
