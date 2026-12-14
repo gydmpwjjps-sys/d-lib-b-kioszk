@@ -729,14 +729,15 @@
     "uk": "Vallomás és számvetés – сценічний вечір Міклоша Орбана"
    },
    "d": {
-    "hu": "Ady Endre, József Attila és Kinde Annamária versei dalokban, zongorán Alina Orbán; belépő 40 lej. Romániában van: határátlépés, személyi igazolvány vagy útlevél kell. Az időpont magyar idő szerint.",
-    "en": "Poems by Endre Ady, Attila József and Annamária Kinde set to song, piano: Alina Orbán; entry 40 lei. In Romania: border crossing, ID card or passport required. Time shown in Hungarian time.",
-    "de": "Gedichte von Endre Ady, Attila József und Annamária Kinde als Lieder, am Klavier Alina Orbán; Eintritt 40 Lei. In Rumänien: Grenzübertritt, Personalausweis oder Reisepass nötig. Zeitangabe in ungarischer Zeit.",
-    "pl": "Wiersze Endre Adyego, Attili Józsefa i Annamárii Kinde w formie piosenek, przy fortepianie Alina Orbán; wstęp 40 lei. W Rumunii: przekroczenie granicy, potrzebny dowód osobisty lub paszport. Godzina według czasu węgierskiego.",
-    "sk": "Básne Endreho Adyho, Attilu Józsefa a Annamárie Kinde v piesňach, na klavíri Alina Orbán; vstupné 40 lei. V Rumunsku: prechod hranice, potrebný občiansky preukaz alebo pas. Čas podľa maďarského času.",
-    "ro": "Poezii de Endre Ady, Attila József și Annamária Kinde puse pe muzică, la pian Alina Orbán; intrare 40 lei. În România: trecere a frontierei, necesită carte de identitate sau pașaport. Ora afișată este ora Ungariei.",
-    "uk": "Вірші Ендре Аді, Аттіли Йожефа та Аннамарії Кінде в піснях, фортепіано – Аліна Орбан; вхід 40 леїв. У Румунії: перетин кордону, потрібні ID-картка або паспорт. Час указано за угорським часом."
-   }
+    "hu": "Ady Endre, József Attila és Kinde Annamária versei dalokban, zongorán Alina Orbán. Belépő 40 lej.",
+    "en": "Poems by Endre Ady, Attila József and Annamária Kinde set to song, piano: Alina Orbán. Entry 40 lei.",
+    "de": "Gedichte von Endre Ady, Attila József und Annamária Kinde als Lieder, am Klavier Alina Orbán. Eintritt 40 Lei.",
+    "pl": "Wiersze Endre Adyego, Attili Józsefa i Annamárii Kinde w formie piosenek, przy fortepianie Alina Orbán. Wstęp 40 lei.",
+    "sk": "Básne Endreho Adyho, Attilu Józsefa a Annamárie Kinde v piesňach, na klavíri Alina Orbán. Vstupné 40 lei.",
+    "ro": "Poezii de Endre Ady, Attila József și Annamária Kinde puse pe muzică, la pian Alina Orbán. Intrare 40 lei.",
+    "uk": "Вірші Ендре Аді, Аттіли Йожефа та Аннамарії Кінде в піснях, фортепіано – Аліна Орбан. Вхід 40 леїв."
+   },
+   "abroad": true
   },
   {
    "id": "rock-jotekonysagi",
