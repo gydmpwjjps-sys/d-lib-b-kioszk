@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-14T12:07",
- "from": "2026-12-14",
- "to": "2026-12-24",
+ "generated": "2026-12-15T04:38",
+ "from": "2026-12-15",
+ "to": "2026-12-25",
  "events": [
   {
    "date": "2026-11-20",
@@ -123,38 +123,6 @@
    "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
    "source": "hajduszoboszlo.hu",
    "km": 0
-  },
-  {
-   "date": "2026-12-14",
-   "end": null,
-   "time": "19:00",
-   "until": null,
-   "title": "Bereczki Karácsony",
-   "place": "Kölcsey Központ",
-   "city": "Debrecen",
-   "cat": "művészet, zene, advent",
-   "free": false,
-   "price": null,
-   "details": "Bereczki Zoltán koncert",
-   "url": "https://debreceniprogramok.com/hu/programok/bereczki-karacsony",
-   "source": "debreceniprogramok.com",
-   "km": 20
-  },
-  {
-   "date": "2026-12-14",
-   "end": null,
-   "time": "19:00",
-   "until": null,
-   "title": "Lovasi Trió",
-   "place": "Református Nagytemplom",
-   "city": "Debrecen",
-   "cat": "zene, advent",
-   "free": false,
-   "price": null,
-   "details": "Ismerős dalok, egészen új köntösben. Egy különleges zenei utazás, ahol a rock, a költészet és a kamarazene találkozik. Lovasi András dalai generációk életének meghatározó részei. A Kispál és a Borz, a Kiscsillag és szólólemezeinek szerzeményei ezúttal egy egészen különleges, bensőséges hangulatú koncerten szólalnak meg. A LOVASI TRIÓ a barátságból és a közös zenélés öröméből született. A három kiváló muzsikus nem egyszerűen újrahangszereli az ismert dalokat, hanem új zenei világot teremt köréjük, ahol minden dallamnak, szónak és csendnek jelentősége van. Az „Olyan csöndes…” című előadásban a Lovasi-életmű legszebb és legemlékezetesebb dalai mellett Heidl György szerzeményei, Lackfi János verseire írt művek, középkori himnuszok és a közös zenélés során született új dalok is helyet kapnak. A rockzene szabadsága, a kamarazene finomsága és a költészet mélysége egyetlen különleges zenei élmén",
-   "url": "https://debreceniprogramok.com/hu/programok/lovasi-trio",
-   "source": "debreceniprogramok.com",
-   "km": 20
   },
   {
    "date": "2026-12-14",
@@ -693,6 +661,21 @@
    "end": null,
    "time": null,
    "until": null,
+   "title": "CSAK Design Vásár 2026 Debrecen",
+   "place": null,
+   "city": "Debrecen",
+   "cat": null,
+   "free": false,
+   "details": "",
+   "url": "https://www.programturizmus.hu/ajanlat-csak-design-vasar.html",
+   "source": "programturizmus.hu",
+   "km": 20
+  },
+  {
+   "date": "2026-12-19",
+   "end": null,
+   "time": null,
+   "until": null,
    "title": "Múlt karácsony- filmvetítés",
    "place": null,
    "city": "Nyíregyháza",
@@ -795,6 +778,21 @@
    "details": "Karácsonyi hangverseny a Református templomban\n2026. december 20-án 17:00 órától ünnepi hangversenyre várják az érdeklődőket a hajdúszoboszlói Református templomban.\nA Bárdos Lajos Városi és Pedagógus Énekkar karácsonyi koncertje a KÓTA – Magyar Kórusok (Hó)Napja 2026 rendezvénysorozat részeként valósul meg. Az esten közreműködnek a Zichy Géza Alapfokú Művészeti Iskola művésztanárai is.\nVezényel: Szentpáliné Páll Beáta\nZongorán kísér: Ficsor Erika\nFuvolán közreműködik: Griger Judit\nA műsort vezeti: Berényiné Szilaj Ilona\nIdőpont: 2026. december 20. (vasárnap), 17:00–18:00\nHelyszín: Református templom\nCím: 4200 Hajdúszoboszló, Kálvin tér 9.\nA belépés ingyenes!\nA koncert szervezői szeretettel várnak mindenkit, aki ünnepi kórusmuzsikával szeretne ráhangolódni a karácsonyra.",
    "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-hangverseny/",
    "source": "hajduszoboszlo.hu",
+   "km": 0
+  },
+  {
+   "date": "2026-12-20",
+   "end": null,
+   "time": null,
+   "until": null,
+   "title": "Karácsonyi hangverseny a Református templomban",
+   "place": null,
+   "city": "Hajdúszoboszló",
+   "cat": null,
+   "free": false,
+   "details": "",
+   "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-hangverseny/",
+   "source": "programturizmus.hu",
    "km": 0
   },
   {

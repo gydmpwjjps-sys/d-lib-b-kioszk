@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T04:38",
- "from": "2026-12-14",
- "to": "2026-12-24",
+ "updated": "2026-12-15T04:40",
+ "from": "2026-12-15",
+ "to": "2026-12-25",
  "events": [
   {
    "id": "deb-advent",
@@ -146,60 +146,32 @@
    }
   },
   {
-   "id": "lovasi",
-   "date": "2026-12-14",
+   "id": "nagytemplom-fenyek3",
+   "date": "2026-12-15",
    "city": "Debrecen",
    "km": 20,
    "place": "Református Nagytemplom",
    "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/lovasi-trio",
+   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
    "t": {
-    "hu": "Lovasi Trió koncert",
-    "en": "Lovasi Trio concert",
-    "de": "Konzert des Lovasi Trios",
-    "pl": "Koncert Lovasi Trió",
-    "sk": "Koncert Lovasi Trió",
-    "ro": "Concertul Lovasi Trió",
-    "uk": "Концерт Lovasi Trió"
+    "hu": "Adventi fények a Nagytemplomból",
+    "en": "Advent Lights from the Great Church",
+    "de": "Adventslichter aus der Großen Kirche",
+    "pl": "Adwentowe światła z Wielkiego Kościoła",
+    "sk": "Adventné svetlá z Veľkého kostola",
+    "ro": "Lumini de Advent din Marea Biserică",
+    "uk": "Адвентські вогні з Великої церкви"
    },
    "d": {
-    "hu": "Lovasi András trió koncertje a Nagytemplomban.",
-    "en": "András Lovasi's trio live in the Great Church.",
-    "de": "Das Trio von András Lovasi live in der Großen Kirche.",
-    "pl": "Trio Andrása Lovasiego na żywo w Wielkim Kościele.",
-    "sk": "Trio Andrása Lovasiho naživo vo Veľkom kostole.",
-    "ro": "Trio-ul lui András Lovasi, live în Marea Biserică.",
-    "uk": "Тріо Андраша Ловаші наживо у Великій церкві."
+    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
+    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
+    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
+    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
+    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
+    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
+    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
    },
-   "time": "19:00"
-  },
-  {
-   "id": "deb-bereczki",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/bereczki-karacsony",
-   "t": {
-    "hu": "Bereczki Karácsony – Bereczki Zoltán koncertje",
-    "en": "A Bereczki Christmas – Zoltán Bereczki concert",
-    "de": "Bereczki-Weihnacht – Konzert von Zoltán Bereczki",
-    "pl": "Święta z Bereczkim – koncert Zoltána Bereczkiego",
-    "sk": "Bereczkiho Vianoce – koncert Zoltána Bereczkiho",
-    "ro": "Crăciunul Bereczki – concertul lui Zoltán Bereczki",
-    "uk": "Різдво з Берецкі – концерт Золтана Берецкі"
-   },
-   "d": {
-    "hu": "Bereczki Zoltán karácsonyi koncertje.",
-    "en": "Zoltán Bereczki's Christmas concert.",
-    "de": "Weihnachtskonzert von Zoltán Bereczki.",
-    "pl": "Świąteczny koncert Zoltána Bereczkiego.",
-    "sk": "Vianočný koncert Zoltána Bereczkiho.",
-    "ro": "Concertul de Crăciun al lui Zoltán Bereczki.",
-    "uk": "Різдвяний концерт Золтана Берецкі."
-   }
+   "time": "17:00"
   },
   {
    "id": "zichy-tanarok",
@@ -228,34 +200,6 @@
     "ro": "Muzică de cameră și solo festivă, interpretată de profesorii școlii Zichy Géza.",
     "uk": "Святкова камерна та сольна музика у виконанні викладачів школи Zichy Géza."
    }
-  },
-  {
-   "id": "nagytemplom-fenyek3",
-   "date": "2026-12-15",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
-   "t": {
-    "hu": "Adventi fények a Nagytemplomból",
-    "en": "Advent Lights from the Great Church",
-    "de": "Adventslichter aus der Großen Kirche",
-    "pl": "Adwentowe światła z Wielkiego Kościoła",
-    "sk": "Adventné svetlá z Veľkého kostola",
-    "ro": "Lumini de Advent din Marea Biserică",
-    "uk": "Адвентські вогні з Великої церкви"
-   },
-   "d": {
-    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
-    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
-    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
-    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
-    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
-    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
-    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
-   },
-   "time": "17:00"
   },
   {
    "id": "deb-modem-tarlat",
@@ -513,31 +457,59 @@
    }
   },
   {
-   "id": "triasz",
+   "id": "nyh-fusson",
    "date": "2026-12-18",
-   "time": "19:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/triasz-koncert-2/",
+   "time": "16:30",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Móricz Zsigmond Megyei és Városi Könyvtár, kamaraterem",
+   "ic": "info",
+   "url": "https://www.nyiregyhaza.hu/post/fusson-akinek-nincs-bora-amikor-a-magyar-irodalom-gorbe-tukrot-tart-onmaganak-2026-12-12",
    "t": {
-    "hu": "Triász koncert",
-    "en": "Triász concert",
-    "de": "Triász-Konzert",
-    "pl": "Koncert zespołu Triász",
-    "sk": "Koncert skupiny Triász",
-    "ro": "Concert Triász",
-    "uk": "Концерт гурту Triász"
+    "hu": "„Fusson, akinek nincs bora” – irodalmi paródiaest",
+    "en": "“Fusson, akinek nincs bora” – literary parody evening",
+    "de": "„Fusson, akinek nincs bora“ – literarischer Parodieabend",
+    "pl": "„Fusson, akinek nincs bora” – wieczór parodii literackich",
+    "sk": "„Fusson, akinek nincs bora“ – večer literárnych paródií",
+    "ro": "„Fusson, akinek nincs bora” – seară de parodii literare",
+    "uk": "«Fusson, akinek nincs bora» – вечір літературних пародій"
    },
    "d": {
-    "hu": "Élőzenés rockest a Rock Cafe-ban, kapunyitás 19, koncert 20 órakor.",
-    "en": "Live rock night at Rock Cafe, doors at 19:00, concert at 20:00.",
-    "de": "Live-Rockabend im Rock Cafe, Einlass 19 Uhr, Konzertbeginn 20 Uhr.",
-    "pl": "Wieczór rockowy na żywo w Rock Cafe, wejście od 19:00, koncert o 20:00.",
-    "sk": "Rockový večer naživo v Rock Cafe, vstup od 19:00, koncert o 20:00.",
-    "ro": "Seară rock live la Rock Cafe, acces de la 19:00, concert la 20:00.",
-    "uk": "Рок-вечір наживо в Rock Cafe, вхід з 19:00, концерт о 20:00."
+    "hu": "Humoros versek és jelenetek nagy magyar költők stílusában, magyar nyelven.",
+    "en": "Humorous poems and sketches in the style of great Hungarian poets, in Hungarian.",
+    "de": "Humorvolle Gedichte und Szenen im Stil großer ungarischer Dichter, auf Ungarisch.",
+    "pl": "Humorystyczne wiersze i scenki w stylu wielkich poetów węgierskich, po węgiersku.",
+    "sk": "Humorné básne a scénky v štýle veľkých maďarských básnikov, v maďarčine.",
+    "ro": "Poezii și scenete umoristice în stilul marilor poeți maghiari, în limba maghiară.",
+    "uk": "Гумористичні вірші та сценки в стилі великих угорських поетів, угорською мовою."
+   }
+  },
+  {
+   "id": "nyh-lorinczi",
+   "date": "2026-12-18",
+   "time": "16:30",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Kossuth tér, adventi színpad",
+   "ic": "zene",
+   "url": "https://www.nyiregyhaza.hu/post/angyalhang-az-adventi-forgatagban-lorinczi-fanni-hazater-a-nyiregyhazi-kozonseghez-2026-12-13",
+   "t": {
+    "hu": "Lőrinczi Fanni karácsonyi dalai az adventi forgatagban",
+    "en": "Fanni Lőrinczi's Christmas songs at the Advent fair",
+    "de": "Weihnachtslieder mit Fanni Lőrinczi auf dem Adventsmarkt",
+    "pl": "Świąteczne piosenki Fanni Lőrinczi na jarmarku adwentowym",
+    "sk": "Vianočné piesne Fanni Lőrinczi na adventných trhoch",
+    "ro": "Cântece de Crăciun cu Fanni Lőrinczi la târgul de Advent",
+    "uk": "Різдвяні пісні Фанні Льорінці на адвентовому ярмарку"
+   },
+   "d": {
+    "hu": "Karácsonyi örökzöldek magyarul és angolul a Kossuth téri színpadon.",
+    "en": "Christmas classics in Hungarian and English on the Kossuth Square stage.",
+    "de": "Weihnachtsklassiker auf Ungarisch und Englisch auf der Bühne am Kossuth-Platz.",
+    "pl": "Świąteczne przeboje po węgiersku i angielsku na scenie na placu Kossutha.",
+    "sk": "Vianočné evergreeny v maďarčine a angličtine na pódiu na Kossuthovom námestí.",
+    "ro": "Cântece clasice de Crăciun în maghiară și engleză pe scena din Piața Kossuth.",
+    "uk": "Різдвяні хіти угорською та англійською на сцені площі Кошута."
    }
   },
   {
@@ -567,6 +539,34 @@
     "uk": "Денеш Пал наживо у Великій реформатській церкві Дебрецена."
    },
    "time": "19:00"
+  },
+  {
+   "id": "triasz",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/triasz-koncert-2/",
+   "t": {
+    "hu": "Triász koncert",
+    "en": "Triász concert",
+    "de": "Triász-Konzert",
+    "pl": "Koncert zespołu Triász",
+    "sk": "Koncert skupiny Triász",
+    "ro": "Concert Triász",
+    "uk": "Концерт гурту Triász"
+   },
+   "d": {
+    "hu": "Élőzenés rockest a Rock Cafe-ban, kapunyitás 19, koncert 20 órakor.",
+    "en": "Live rock night at Rock Cafe, doors at 19:00, concert at 20:00.",
+    "de": "Live-Rockabend im Rock Cafe, Einlass 19 Uhr, Konzertbeginn 20 Uhr.",
+    "pl": "Wieczór rockowy na żywo w Rock Cafe, wejście od 19:00, koncert o 20:00.",
+    "sk": "Rockový večer naživo v Rock Cafe, vstup od 19:00, koncert o 20:00.",
+    "ro": "Seară rock live la Rock Cafe, acces de la 19:00, concert la 20:00.",
+    "uk": "Рок-вечір наживо в Rock Cafe, вхід з 19:00, концерт о 20:00."
+   }
   },
   {
    "id": "white-christmas",
@@ -711,6 +711,34 @@
    }
   },
   {
+   "id": "deb-te-vagy-a-feny",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "url": "https://debreceniprogramok.com/hu/programok/te-vagy-a-feny-2026",
+   "t": {
+    "hu": "Te vagy a fény! – adventi jótékonysági koncert",
+    "en": "Te vagy a fény! – Advent charity concert",
+    "de": "Te vagy a fény! – Advents-Benefizkonzert",
+    "pl": "Te vagy a fény! – adwentowy koncert charytatywny",
+    "sk": "Te vagy a fény! – adventný benefičný koncert",
+    "ro": "Te vagy a fény! – concert caritabil de Advent",
+    "uk": "Te vagy a fény! – адвентовий благодійний концерт"
+   },
+   "d": {
+    "hu": "Adventi dicsőítő koncert a családok átmeneti otthonában élő gyerekek javára.",
+    "en": "Advent worship concert in support of children living in family shelters.",
+    "de": "Adventliches Lobpreiskonzert zugunsten von Kindern, die in Übergangsheimen für Familien leben.",
+    "pl": "Adwentowy koncert uwielbienia na rzecz dzieci mieszkających w domach dla rodzin w kryzysie.",
+    "sk": "Adventný chválový koncert v prospech detí žijúcich v prechodných domovoch pre rodiny.",
+    "ro": "Concert de laudă de Advent în sprijinul copiilor care locuiesc în adăposturi temporare pentru familii.",
+    "uk": "Адвентовий концерт прославлення на підтримку дітей, які живуть у тимчасових притулках для сімей."
+   }
+  },
+  {
    "id": "nv-orban",
    "date": "2026-12-19",
    "time": "18:00",
@@ -740,30 +768,29 @@
    "abroad": true
   },
   {
-   "id": "rock-jotekonysagi",
+   "id": "deb-csak-design",
    "date": "2026-12-19",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/jotekonysagi-koncert-a-rock-cafeban/",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "naptar",
+   "url": "https://www.programturizmus.hu/ajanlat-csak-design-vasar.html",
    "t": {
-    "hu": "Jótékonysági Rock Karácsony",
-    "en": "Charity Rock Christmas",
-    "de": "Benefiz-Rockweihnacht",
-    "pl": "Charytatywne Rockowe Święta",
-    "sk": "Charitatívne rockové Vianoce",
-    "ro": "Crăciun rock caritabil",
-    "uk": "Благодійне рок-Різдво"
+    "hu": "CSAK Design Vásár",
+    "en": "CSAK Design Market",
+    "de": "CSAK Designmarkt",
+    "pl": "Targi designu CSAK",
+    "sk": "Dizajnový trh CSAK",
+    "ro": "Târgul de design CSAK",
+    "uk": "Дизайн-ярмарок CSAK"
    },
    "d": {
-    "hu": "Helyi zenészek koncertje állatvédők javára. Belépő 4 000 Ft, csak a helyszínen.",
-    "en": "Local musicians play for an animal welfare charity. Tickets HUF 4,000, at the door only.",
-    "de": "Lokale Musiker spielen für den Tierschutz. Eintritt 4.000 Ft, nur an der Abendkasse.",
-    "pl": "Lokalni muzycy grają na rzecz ochrony zwierząt. Bilet 4000 Ft, tylko na miejscu.",
-    "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
-    "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
-    "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
+    "hu": "Karácsony előtti design vásár Debrecenben.",
+    "en": "Pre-Christmas design market in Debrecen.",
+    "de": "Designmarkt vor Weihnachten in Debrecen.",
+    "pl": "Przedświąteczne targi designu w Debreczynie.",
+    "sk": "Predvianočný dizajnový trh v Debrecíne.",
+    "ro": "Târg de design înainte de Crăciun, la Debrețin.",
+    "uk": "Передріздвяний дизайн-ярмарок у Дебрецені."
    }
   },
   {
@@ -791,6 +818,33 @@
     "sk": "Zapálenie sviečky a slávnostný program s kultúrnym spolkom Móricza Zsigmonda a súborom VOX v mestskej časti Oros v Nyíregyháze.",
     "ro": "Aprinderea lumânării și program festiv cu Asociația Culturală Móricz Zsigmond și ansamblul VOX, în cartierul Oros din Nyíregyháza.",
     "uk": "Запалювання свічки та святкова програма з культурним товариством імені Жигмонда Моріца й ансамблем VOX у районі Орош міста Ньїредьгаза."
+   }
+  },
+  {
+   "id": "rock-jotekonysagi",
+   "date": "2026-12-19",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/jotekonysagi-koncert-a-rock-cafeban/",
+   "t": {
+    "hu": "Jótékonysági Rock Karácsony",
+    "en": "Charity Rock Christmas",
+    "de": "Benefiz-Rockweihnacht",
+    "pl": "Charytatywne Rockowe Święta",
+    "sk": "Charitatívne rockové Vianoce",
+    "ro": "Crăciun rock caritabil",
+    "uk": "Благодійне рок-Різдво"
+   },
+   "d": {
+    "hu": "Helyi zenészek koncertje állatvédők javára. Belépő 4 000 Ft, csak a helyszínen.",
+    "en": "Local musicians play for an animal welfare charity. Tickets HUF 4,000, at the door only.",
+    "de": "Lokale Musiker spielen für den Tierschutz. Eintritt 4.000 Ft, nur an der Abendkasse.",
+    "pl": "Lokalni muzycy grają na rzecz ochrony zwierząt. Bilet 4000 Ft, tylko na miejscu.",
+    "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
+    "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
+    "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
    }
   },
   {
@@ -931,6 +985,35 @@
     "sk": "Spoločné zapálenie sviece na adventnom pódiu pred Starou radnicou.",
     "ro": "Aprindere comună a lumânării pe scena de Advent, în fața Vechii Primării.",
     "uk": "Спільне запалення свічки на адвентовій сцені перед Старою ратушею."
+   }
+  },
+  {
+   "id": "ref-hangverseny",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Református templom, Kálvin tér 9.",
+   "ic": "zene",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-hangverseny/",
+   "t": {
+    "hu": "Karácsonyi hangverseny a református templomban",
+    "en": "Christmas concert in the Reformed Church",
+    "de": "Weihnachtskonzert in der reformierten Kirche",
+    "pl": "Koncert bożonarodzeniowy w kościele reformowanym",
+    "sk": "Vianočný koncert v reformovanom kostole",
+    "ro": "Concert de Crăciun în biserica reformată",
+    "uk": "Різдвяний концерт у реформатській церкві"
+   },
+   "d": {
+    "hu": "A Bárdos Lajos Városi és Pedagógus Énekkar ünnepi kórushangversenye. A belépés ingyenes.",
+    "en": "Festive choral concert by the Bárdos Lajos town and teachers' choir. Free admission.",
+    "de": "Festliches Chorkonzert des Bárdos-Lajos-Stadt- und Lehrerchors. Eintritt frei.",
+    "pl": "Świąteczny koncert chóru miejskiego i nauczycielskiego im. Lajosa Bárdosa. Wstęp wolny.",
+    "sk": "Slávnostný zborový koncert mestského a pedagogického zboru Lajosa Bárdosa. Vstup voľný.",
+    "ro": "Concert coral festiv al corului orășenesc și al profesorilor Bárdos Lajos. Intrare liberă.",
+    "uk": "Святковий хоровий концерт міського та педагогічного хору імені Лайоша Бардоша. Вхід вільний."
    }
   },
   {
