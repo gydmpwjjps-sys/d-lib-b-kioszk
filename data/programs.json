@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T04:40",
- "from": "2026-12-15",
- "to": "2026-12-25",
+ "updated": "2026-12-16T04:39",
+ "from": "2026-12-16",
+ "to": "2026-12-26",
  "events": [
   {
    "id": "deb-advent",
@@ -143,90 +143,6 @@
     "sk": "Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.",
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
-   }
-  },
-  {
-   "id": "nagytemplom-fenyek3",
-   "date": "2026-12-15",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-fenyek-a-nagytemplombol-1",
-   "t": {
-    "hu": "Adventi fények a Nagytemplomból",
-    "en": "Advent Lights from the Great Church",
-    "de": "Adventslichter aus der Großen Kirche",
-    "pl": "Adwentowe światła z Wielkiego Kościoła",
-    "sk": "Adventné svetlá z Veľkého kostola",
-    "ro": "Lumini de Advent din Marea Biserică",
-    "uk": "Адвентські вогні з Великої церкви"
-   },
-   "d": {
-    "hu": "Esti kilátás a Nagytemplom 40 méter magas panorámajárdájáról, templomlátogatással, rövid orgonakoncerttel és forralt borral.",
-    "en": "Evening views from the Great Church's 40 m panorama walkway, with a church visit, short organ concert and mulled wine.",
-    "de": "Abendblick vom 40 m hohen Panoramagang der Großen Kirche, mit Kirchenbesuch, kurzem Orgelkonzert und Glühwein.",
-    "pl": "Wieczorny widok z 40-metrowej galerii Wielkiego Kościoła, ze zwiedzaniem, krótkim koncertem organowym i grzanym winem.",
-    "sk": "Večerný výhľad zo 40 m vysokej vyhliadkovej ochodze Veľkého kostola, s prehliadkou, krátkym organovým koncertom a vareným vínom.",
-    "ro": "Priveliște de seară de pe galeria de 40 m a Marii Biserici, cu vizită, scurt concert de orgă și vin fiert.",
-    "uk": "Вечірній краєвид із 40-метрової галереї Великої церкви, екскурсія, короткий органний концерт і глінтвейн."
-   },
-   "time": "17:00"
-  },
-  {
-   "id": "zichy-tanarok",
-   "date": "2026-12-15",
-   "time": "17:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Kovács Máté Városi Művelődési Központ",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/zichy-geza-alapfoku-muveszeti-iskola-muvesztanarainak-karacsonyi-koncertje/",
-   "t": {
-    "hu": "A zeneiskola tanárainak karácsonyi koncertje",
-    "en": "Christmas concert by the music school's teachers",
-    "de": "Weihnachtskonzert der Musikschullehrer",
-    "pl": "Świąteczny koncert nauczycieli szkoły muzycznej",
-    "sk": "Vianočný koncert učiteľov hudobnej školy",
-    "ro": "Concertul de Crăciun al profesorilor școlii de muzică",
-    "uk": "Різдвяний концерт викладачів музичної школи"
-   },
-   "d": {
-    "hu": "A Zichy Géza művészeti iskola tanárainak ünnepi kamarazenei és szólóprodukciói.",
-    "en": "Festive chamber music and solo pieces by the Zichy Géza art school's teachers.",
-    "de": "Festliche Kammermusik und Solostücke der Lehrer der Kunstschule Zichy Géza.",
-    "pl": "Świąteczna muzyka kameralna i solowa w wykonaniu nauczycieli szkoły Zichy Géza.",
-    "sk": "Sviatočná komorná a sólová hudba v podaní učiteľov umeleckej školy Zichy Géza.",
-    "ro": "Muzică de cameră și solo festivă, interpretată de profesorii școlii Zichy Géza.",
-    "uk": "Святкова камерна та сольна музика у виконанні викладачів школи Zichy Géza."
-   }
-  },
-  {
-   "id": "deb-modem-tarlat",
-   "date": "2026-12-15",
-   "time": "17:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "MODEM Modern és Kortárs Művészeti Központ",
-   "ic": "info",
-   "url": "https://debreceniprogramok.com/hu/programok/torok-krisztian-gabor-kuratori-tarlatvezetese-az-eletmuvelok-cimu-kiallitason",
-   "t": {
-    "hu": "Kurátori tárlatvezetés: Életművelők",
-    "en": "Curator's tour: Cultivators of Life",
-    "de": "Kuratorenführung: Lebenskultivierende",
-    "pl": "Oprowadzanie kuratorskie: Kultywatorzy życia",
-    "sk": "Kurátorská prehliadka: Pestovatelia života",
-    "ro": "Tur ghidat de curator: Cultivatorii vieții",
-    "uk": "Кураторська екскурсія: Плекачі життя"
-   },
-   "d": {
-    "hu": "Török Krisztián Gábor kurátor vezetésével a művészet és az ökológia kapcsolatáról.",
-    "en": "Guided by curator Krisztián Gábor Török, on the links between art and ecology.",
-    "de": "Mit Kurator Krisztián Gábor Török über Kunst und Ökologie.",
-    "pl": "Z kuratorem Krisztiánem Gáborem Törökiem o sztuce i ekologii.",
-    "sk": "S kurátorom Krisztiánom Gáborom Törökom o umení a ekológii.",
-    "ro": "Cu curatorul Krisztián Gábor Török, despre artă și ecologie.",
-    "uk": "З куратором Крістіаном Габором Тьорьоком про мистецтво та екологію."
    }
   },
   {
@@ -1070,6 +986,35 @@
     "sk": "Rockový koncert dvoch tribute kapiel v Rock Cafe.",
     "ro": "Concert rock cu două trupe tribut la Rock Cafe.",
     "uk": "Рок-концерт двох триб'ют-гуртів у Rock Cafe."
+   }
+  },
+  {
+   "id": "deb-neoton",
+   "date": "2026-12-26",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/neoton-familia-sztarjai",
+   "t": {
+    "hu": "NEOTON Família Sztárjai – koncert",
+    "en": "NEOTON Família Stars – concert",
+    "de": "NEOTON Família Stars – Konzert",
+    "pl": "Gwiazdy NEOTON Família – koncert",
+    "sk": "Hviezdy NEOTON Família – koncert",
+    "ro": "Vedetele NEOTON Família – concert",
+    "uk": "Зірки NEOTON Família – концерт"
+   },
+   "d": {
+    "hu": "Ünnep utáni koncert a Neoton Família legismertebb slágereivel, Csepregi Évával.",
+    "en": "A post-Christmas concert with Neoton Família's best-known hits, featuring Éva Csepregi.",
+    "de": "Konzert nach Weihnachten mit den bekanntesten Hits von Neoton Família, mit Éva Csepregi.",
+    "pl": "Poświąteczny koncert z największymi przebojami Neoton Família, z udziałem Évy Csepregi.",
+    "sk": "Koncert po sviatkoch s najznámejšími hitmi Neoton Família, s Évou Csepregi.",
+    "ro": "Concert după Crăciun cu cele mai cunoscute hituri Neoton Família, cu Éva Csepregi.",
+    "uk": "Концерт після Різдва з найвідомішими хітами Neoton Família за участі Еви Чепреґі."
    }
   }
  ]
