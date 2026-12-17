@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T04:39",
- "from": "2026-12-16",
- "to": "2026-12-26",
+ "updated": "2026-12-17T04:45",
+ "from": "2026-12-17",
+ "to": "2026-12-27",
  "events": [
   {
    "id": "deb-advent",
@@ -143,63 +143,6 @@
     "sk": "Otvorenie 4. decembra o 16:00, výstava potrvá do 10. januára.",
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
-   }
-  },
-  {
-   "id": "eroforrasok",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Kovács Máté Városi Művelődési Központ",
-   "ic": "info",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/rejtett-eroforrasaink-kapcsolatok/",
-   "t": {
-    "hu": "Rejtett erőforrásaink – Kapcsolatok – előadás",
-    "en": "Our Hidden Resources – Relationships – talk",
-    "de": "Unsere verborgenen Ressourcen – Beziehungen – Vortrag",
-    "pl": "Nasze ukryte zasoby – Relacje – wykład",
-    "sk": "Naše skryté zdroje – Vzťahy – prednáška",
-    "ro": "Resursele noastre ascunse – Relațiile – prelegere",
-    "uk": "Наші приховані ресурси – Стосунки – лекція"
-   },
-   "d": {
-    "hu": "Uzsalyné dr. Pécsi Rita előadása az emberi kapcsolatokról. Ingyenes, magyar nyelvű.",
-    "en": "Dr Rita Uzsalyné Pécsi's talk on human relationships. Free, in Hungarian.",
-    "de": "Vortrag von Dr. Rita Uzsalyné Pécsi über Beziehungen. Kostenlos, auf Ungarisch.",
-    "pl": "Wykład dr Rity Uzsalyné Pécsi o relacjach. Bezpłatnie, po węgiersku.",
-    "sk": "Prednáška Dr. Rity Uzsalyné Pécsi o vzťahoch. Zadarmo, v maďarčine.",
-    "ro": "Prelegerea dr. Rita Uzsalyné Pécsi despre relații. Gratuit, în limba maghiară.",
-    "uk": "Лекція д-ри Ріти Ужаляне Печі про стосунки. Безкоштовно, угорською."
-   }
-  },
-  {
-   "id": "deb-koruti",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "VOKE Egyetértés Művelődési Központ",
-   "ic": "info",
-   "url": "https://debreceniprogramok.com/hu/programok/oszi-szinhazi-estek-koruti-szinhaz-a-szerencsetlen-es-a-ket-hulye-occse-komedia",
-   "t": {
-    "hu": "A szerencsétlen és a két hülye öccse – vígjáték",
-    "en": "The Unlucky One and His Two Silly Brothers – comedy",
-    "de": "Der Pechvogel und seine zwei dummen Brüder – Komödie",
-    "pl": "Pechowiec i jego dwaj głupi bracia – komedia",
-    "sk": "Smoliar a jeho dvaja hlúpi bratia – komédia",
-    "ro": "Ghinionistul și cei doi frați proști – comedie",
-    "uk": "Невдаха та двоє його дурних братів – комедія"
-   },
-   "d": {
-    "hu": "A Körúti Színház vígjátéka egy örökbefogadás körüli bonyodalmakról, magyar nyelven.",
-    "en": "Körúti Theatre comedy about mix-ups around an adoption, in Hungarian.",
-    "de": "Komödie des Körúti-Theaters über Verwicklungen bei einer Adoption, auf Ungarisch.",
-    "pl": "Komedia Teatru Körúti o perypetiach wokół adopcji, po węgiersku.",
-    "sk": "Komédia divadla Körúti o zápletkách okolo adopcie, v maďarčine.",
-    "ro": "Comedia Teatrului Körúti despre încurcături legate de o adopție, în maghiară.",
-    "uk": "Комедія театру Körúti про плутанину довкола всиновлення, угорською."
    }
   },
   {
@@ -962,6 +905,35 @@
    }
   },
   {
+   "id": "laar-andras",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Stage Underground Music Club",
+   "ic": "zene",
+   "free": false,
+   "url": "https://hajduszoboszlo.hu/rendezveny/laar-andras-onallo-zenei-estje-a-zene-es-a-humor-talalkozasa/",
+   "t": {
+    "hu": "Laár András önálló zenei estje",
+    "en": "András Laár – solo music evening",
+    "de": "András Laár – Solo-Musikabend",
+    "pl": "András Laár – recital muzyczny",
+    "sk": "András Laár – sólový hudobný večer",
+    "ro": "András Laár – seară muzicală solo",
+    "uk": "Андраш Лаар – сольний музичний вечір"
+   },
+   "d": {
+    "hu": "Karácsonyváró zene és humor; elővételben 4000 Ft, a helyszínen 5000 Ft.",
+    "en": "Pre-Christmas music and humour, in Hungarian; advance ticket 4,000 HUF, at the door 5,000 HUF.",
+    "de": "Vorweihnachtliche Musik und Humor, auf Ungarisch; Vorverkauf 4.000 HUF, Abendkasse 5.000 HUF.",
+    "pl": "Przedświąteczna muzyka i humor, po węgiersku; w przedsprzedaży 4000 HUF, na miejscu 5000 HUF.",
+    "sk": "Predvianočná hudba a humor, v maďarčine; v predpredaji 4 000 HUF, na mieste 5 000 HUF.",
+    "ro": "Muzică și umor înainte de Crăciun, în maghiară; bilet în avans 4.000 HUF, la intrare 5.000 HUF.",
+    "uk": "Передріздвяна музика й гумор угорською; квиток заздалегідь 4000 HUF, на місці 5000 HUF."
+   }
+  },
+  {
    "id": "number-of-the-east",
    "date": "2026-12-23",
    "city": "Hajdúszoboszló",
@@ -1015,6 +987,176 @@
     "sk": "Koncert po sviatkoch s najznámejšími hitmi Neoton Família, s Évou Csepregi.",
     "ro": "Concert după Crăciun cu cele mai cunoscute hituri Neoton Família, cu Éva Csepregi.",
     "uk": "Концерт після Різдва з найвідомішими хітами Neoton Família за участі Еви Чепреґі."
+   }
+  },
+  {
+   "id": "deb-kalap-jakab",
+   "date": "2026-12-27",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Lovarda",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/kalap-jakab-karacsonya",
+   "t": {
+    "hu": "Kalap Jakab karácsonya",
+    "en": "Kalap Jakab's Christmas",
+    "de": "Kalap Jakabs Weihnachten",
+    "pl": "Święta Kalapa Jakaba",
+    "sk": "Vianoce Kalapa Jakaba",
+    "ro": "Crăciunul lui Kalap Jakab",
+    "uk": "Різдво Калапа Якаба"
+   },
+   "d": {
+    "hu": "Vidám, interaktív bábkoncert élő népzenével a legkisebbeknek.",
+    "en": "A cheerful, interactive puppet concert with live folk music for little ones.",
+    "de": "Fröhliches, interaktives Puppenkonzert mit Live-Volksmusik für die Kleinsten.",
+    "pl": "Wesoły, interaktywny koncert lalkowy z muzyką ludową na żywo dla najmłodszych.",
+    "sk": "Veselý interaktívny bábkový koncert so živou ľudovou hudbou pre najmenších.",
+    "ro": "Concert vesel și interactiv cu păpuși și muzică populară live, pentru cei mici.",
+    "uk": "Веселий інтерактивний ляльковий концерт із живою народною музикою для малечі."
+   }
+  },
+  {
+   "id": "deb-cicikrisztus",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "MODEM",
+   "ic": "info",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/cicikrisztus-i-12-27-i-modem",
+   "t": {
+    "hu": "CiciKrisztus – múzeumi színházi előadás",
+    "en": "CiciKrisztus – museum theatre performance",
+    "de": "CiciKrisztus – Museumstheater",
+    "pl": "CiciKrisztus – spektakl teatralny w muzeum",
+    "sk": "CiciKrisztus – múzejné divadelné predstavenie",
+    "ro": "CiciKrisztus – spectacol de teatru în muzeu",
+    "uk": "CiciKrisztus – музейна театральна вистава"
+   },
+   "d": {
+    "hu": "Nick Hornby novellájából készült komédia a MODEM-ben, magyar nyelven.",
+    "en": "A comedy based on a Nick Hornby story at MODEM, in Hungarian.",
+    "de": "Komödie nach einer Erzählung von Nick Hornby im MODEM, auf Ungarisch.",
+    "pl": "Komedia według opowiadania Nicka Hornby’ego w MODEM, po węgiersku.",
+    "sk": "Komédia podľa poviedky Nicka Hornbyho v MODEM-e, v maďarčine.",
+    "ro": "Comedie după o povestire de Nick Hornby, la MODEM, în limba maghiară.",
+    "uk": "Комедія за оповіданням Ніка Горнбі в MODEM, угорською мовою."
+   }
+  },
+  {
+   "id": "deb-kokeny-rakonczai",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/kokeny-attila-rakonczai-viktor-karacsonyi-nagykoncert",
+   "t": {
+    "hu": "Kökény Attila & Rakonczai Viktor – karácsonyi nagykoncert",
+    "en": "Attila Kökény & Viktor Rakonczai – Christmas concert",
+    "de": "Attila Kökény & Viktor Rakonczai – Weihnachtskonzert",
+    "pl": "Attila Kökény i Viktor Rakonczai – koncert świąteczny",
+    "sk": "Attila Kökény a Viktor Rakonczai – vianočný koncert",
+    "ro": "Attila Kökény și Viktor Rakonczai – concert de Crăciun",
+    "uk": "Аттіла Кекень і Віктор Раконцаї – різдвяний концерт"
+   },
+   "d": {
+    "hu": "Ünnepi koncert a két művész legismertebb slágereivel.",
+    "en": "A festive concert with the duo's best-known hits.",
+    "de": "Festliches Konzert mit den bekanntesten Hits des Duos.",
+    "pl": "Świąteczny koncert z największymi przebojami duetu.",
+    "sk": "Sviatočný koncert s najznámejšími hitmi dua.",
+    "ro": "Concert festiv cu cele mai cunoscute hituri ale duetului.",
+    "uk": "Святковий концерт із найвідомішими хітами дуету."
+   }
+  },
+  {
+   "id": "deb-bodocs",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Főnix Aréna",
+   "ic": "info",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/innen-mar-csak-gurulunk-bodocs-tibor-onallo-estje",
+   "t": {
+    "hu": "Bödőcs Tibor: Innen már csak gurulunk",
+    "en": "Tibor Bödőcs: Innen már csak gurulunk",
+    "de": "Tibor Bödőcs: Innen már csak gurulunk",
+    "pl": "Tibor Bödőcs: Innen már csak gurulunk",
+    "sk": "Tibor Bödőcs: Innen már csak gurulunk",
+    "ro": "Tibor Bödőcs: Innen már csak gurulunk",
+    "uk": "Тібор Бедеч: Innen már csak gurulunk"
+   },
+   "d": {
+    "hu": "Bödőcs Tibor önálló stand-up estje.",
+    "en": "Stand-up comedy show by Tibor Bödőcs, in Hungarian.",
+    "de": "Stand-up-Abend von Tibor Bödőcs, auf Ungarisch.",
+    "pl": "Stand-up Tibora Bödőcsa, po węgiersku.",
+    "sk": "Stand-up večer Tibora Bödőcsa, v maďarčine.",
+    "ro": "Spectacol de stand-up al lui Tibor Bödőcs, în maghiară.",
+    "uk": "Стендап-вечір Тібора Бедеча угорською мовою."
+   }
+  },
+  {
+   "id": "deb-allatok-karacsonya",
+   "date": "2026-12-27",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Debreceni Állatkert",
+   "ic": "gyerek",
+   "url": "https://www.programturizmus.hu/ajanlat-allatok-karacsonya-debrecen.html",
+   "t": {
+    "hu": "Állatok karácsonya az állatkertben",
+    "en": "Animals' Christmas at the zoo",
+    "de": "Weihnachten der Tiere im Zoo",
+    "pl": "Święta zwierząt w zoo",
+    "sk": "Vianoce zvierat v zoo",
+    "ro": "Crăciunul animalelor la grădina zoologică",
+    "uk": "Різдво тварин у зоопарку"
+   },
+   "d": {
+    "hu": "Ünnepi családi program a Debreceni Állatkertben.",
+    "en": "A festive family programme at Debrecen Zoo.",
+    "de": "Festliches Familienprogramm im Zoo Debrecen.",
+    "pl": "Świąteczny program rodzinny w zoo w Debreczynie.",
+    "sk": "Sviatočný rodinný program v zoo v Debrecíne.",
+    "ro": "Program festiv pentru familii la Grădina Zoologică din Debrețin.",
+    "uk": "Святкова сімейна програма в Дебреценському зоопарку."
+   }
+  },
+  {
+   "id": "lmen-prala",
+   "date": "2026-12-27",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
+   "t": {
+    "hu": "Lmen Prala – élő koncert",
+    "en": "Lmen Prala – live concert",
+    "de": "Lmen Prala – Live-Konzert",
+    "pl": "Lmen Prala – koncert na żywo",
+    "sk": "Lmen Prala – živý koncert",
+    "ro": "Lmen Prala – concert live",
+    "uk": "Lmen Prala – живий концерт"
+   },
+   "d": {
+    "hu": "Ünnepek közti élő koncert a Rock Cafe-ban.",
+    "en": "A live concert between the holidays at the Rock Cafe.",
+    "de": "Live-Konzert zwischen den Feiertagen im Rock Cafe.",
+    "pl": "Koncert na żywo między świętami w Rock Cafe.",
+    "sk": "Živý koncert medzi sviatkami v Rock Cafe.",
+    "ro": "Concert live între sărbători, la Rock Cafe.",
+    "uk": "Живий концерт між святами в Rock Cafe."
    }
   }
  ]
