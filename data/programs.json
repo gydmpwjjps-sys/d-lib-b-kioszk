@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T04:45",
- "from": "2026-12-17",
- "to": "2026-12-27",
+ "updated": "2026-12-18T04:40",
+ "from": "2026-12-18",
+ "to": "2026-12-28",
  "events": [
   {
    "id": "deb-advent",
@@ -144,148 +144,6 @@
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
    }
-  },
-  {
-   "id": "deb-lampas",
-   "date": "2026-12-17",
-   "time": "16:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "gyerek",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/lampaskeszito-workshop",
-   "t": {
-    "hu": "Lámpáskészítő workshop",
-    "en": "Lantern-making workshop",
-    "de": "Laternen-Bastelworkshop",
-    "pl": "Warsztaty robienia lampionów",
-    "sk": "Workshop výroby lampášov",
-    "ro": "Atelier de confecționat felinare",
-    "uk": "Майстер-клас із виготовлення ліхтариків"
-   },
-   "d": {
-    "hu": "Adventi lámpáskészítés családoknak 16 és 19 óra között.",
-    "en": "Advent lantern-making for families from 16:00 to 19:00.",
-    "de": "Adventliches Laternenbasteln für Familien von 16 bis 19 Uhr.",
-    "pl": "Adwentowe robienie lampionów dla rodzin od 16:00 do 19:00.",
-    "sk": "Adventná výroba lampášov pre rodiny od 16:00 do 19:00.",
-    "ro": "Confecționare de felinare de Advent pentru familii, între 16:00 și 19:00.",
-    "uk": "Адвентове виготовлення ліхтариків для родин з 16:00 до 19:00."
-   }
-  },
-  {
-   "id": "deb-campus-jeg4",
-   "date": "2026-12-17",
-   "time": "17:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér, jégpálya",
-   "ic": "zene",
-   "free": false,
-   "url": "https://debreceniprogramok.com/hu/programok/campus-a-jegen-vol4-kolibri",
-   "t": {
-    "hu": "Campus a jégen – Kolibri",
-    "en": "Campus on Ice – Kolibri",
-    "de": "Campus auf dem Eis – Kolibri",
-    "pl": "Campus na lodzie – Kolibri",
-    "sk": "Campus na ľade – Kolibri",
-    "ro": "Campus pe gheață – Kolibri",
-    "uk": "Campus на льоду – Kolibri"
-   },
-   "d": {
-    "hu": "Koncert a korcsolyapályán az adventi vásárban, jégpálya-belépővel, 2500 Ft/fő.",
-    "en": "Concert at the ice rink in the Advent market, with rink admission, 2,500 HUF per person.",
-    "de": "Konzert auf der Eisbahn im Adventsmarkt, mit Eisbahn-Eintritt, 2.500 HUF pro Person.",
-    "pl": "Koncert na lodowisku na jarmarku adwentowym, z biletem na lodowisko, 2500 HUF/os.",
-    "sk": "Koncert na klzisku na adventných trhoch, so vstupenkou na klzisko, 2 500 HUF/os.",
-    "ro": "Concert la patinoarul din târgul de Advent, cu bilet la patinoar, 2.500 HUF/pers.",
-    "uk": "Концерт на ковзанці адвент-ярмарку, із вхідним квитком на ковзанку, 2500 HUF з особи."
-   }
-  },
-  {
-   "id": "nyh-bartok",
-   "date": "2026-12-17",
-   "time": "17:00",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Vikár Sándor Zeneiskola",
-   "ic": "zene",
-   "url": "https://www.nyiregyhaza.hu/post/bartok-maraton-nyiregyhazan-hat-vonosnegyes-egyetlen-esten-2026-12-14",
-   "t": {
-    "hu": "Bartók-maraton – mind a hat vonósnégyes egy estén",
-    "en": "Bartók marathon – all six string quartets in one evening",
-    "de": "Bartók-Marathon – alle sechs Streichquartette an einem Abend",
-    "pl": "Maraton Bartóka – wszystkie sześć kwartetów smyczkowych jednego wieczoru",
-    "sk": "Bartókov maratón – všetkých šesť sláčikových kvartet za jeden večer",
-    "ro": "Maraton Bartók – toate cele șase cvartete de coarde într-o seară",
-    "uk": "Марафон Бартока – усі шість струнних квартетів за один вечір"
-   },
-   "d": {
-    "hu": "A Kelemen Kvartett egyetlen estén játssza el Bartók Béla hat vonósnégyesét, a szünetekben Bartók leveleiből olvasnak fel. Kb. 3,5–4 óra, belépő 2900 Ft.",
-    "en": "The Kelemen Quartet plays all six of Béla Bartók's string quartets in a single evening, with readings from Bartók's letters in the intervals. About 3.5–4 hours, ticket HUF 2,900.",
-    "de": "Das Kelemen-Quartett spielt an einem Abend alle sechs Streichquartette von Béla Bartók, in den Pausen werden Briefe Bartóks gelesen. Ca. 3,5–4 Stunden, Eintritt 2.900 HUF.",
-    "pl": "Kwartet Kelemen gra jednego wieczoru wszystkie sześć kwartetów smyczkowych Béli Bartóka, w przerwach czytane są listy kompozytora. Ok. 3,5–4 godz., bilet 2900 HUF.",
-    "sk": "Kelemen Kvartet zahrá za jeden večer všetkých šesť sláčikových kvartet Bélu Bartóka, cez prestávky zaznejú úryvky z jeho listov. Cca 3,5–4 hodiny, vstupné 2 900 HUF.",
-    "ro": "Cvartetul Kelemen interpretează într-o singură seară toate cele șase cvartete de coarde ale lui Béla Bartók, cu lecturi din scrisorile compozitorului în pauze. Cca 3,5–4 ore, bilet 2.900 HUF.",
-    "uk": "Квартет Kelemen за один вечір виконає всі шість струнних квартетів Бели Бартока, у перервах – читання листів композитора. Близько 3,5–4 год, квиток 2900 форинтів."
-   }
-  },
-  {
-   "id": "deb-harom-kivansag",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Vojtina Bábszínház, Kálvin téri épület",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-hajdu-peter-a-harom-kivansag-5",
-   "t": {
-    "hu": "A három kívánság – bábszínház (5+)",
-    "en": "The Three Wishes – puppet theatre (5+)",
-    "de": "Die drei Wünsche – Puppentheater (5+)",
-    "pl": "Trzy życzenia – teatr lalek (5+)",
-    "sk": "Tri želania – bábkové divadlo (5+)",
-    "ro": "Cele trei dorințe – teatru de păpuși (5+)",
-    "uk": "Три бажання – ляльковий театр (5+)"
-   },
-   "d": {
-    "hu": "Családi bábelőadás Benedek Elek meséje nyomán, 5 éves kortól, magyar nyelven.",
-    "en": "Family puppet show based on a tale by Elek Benedek, ages 5+, in Hungarian.",
-    "de": "Familien-Puppenspiel nach einem Märchen von Elek Benedek, ab 5 Jahren, auf Ungarisch.",
-    "pl": "Rodzinny spektakl lalkowy według baśni Eleka Benedeka, od 5 lat, po węgiersku.",
-    "sk": "Rodinné bábkové predstavenie podľa rozprávky Eleka Benedeka, od 5 rokov, po maďarsky.",
-    "ro": "Spectacol de păpuși pentru familii după o poveste de Elek Benedek, de la 5 ani, în maghiară.",
-    "uk": "Сімейна лялькова вистава за казкою Елека Бенедека, від 5 років, угорською мовою."
-   }
-  },
-  {
-   "id": "nyh-csernak",
-   "date": "2026-12-17",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Szindbád Rendezvényterem",
-   "ic": "zene",
-   "url": "https://www.nyiregyhaza.hu/post/legyen-unnep-csernak-tibor-es-monika-karacsonyi-koncerttel-varja-a-nyiregyhaziakat-2026-11-14",
-   "t": {
-    "hu": "„Legyen ünnep” – Csernák Tibor és Mónika karácsonyi estje",
-    "en": "“Legyen ünnep” – Christmas evening with Tibor and Mónika Csernák",
-    "de": "„Legyen ünnep“ – Weihnachtsabend mit Tibor und Mónika Csernák",
-    "pl": "„Legyen ünnep” – świąteczny wieczór Tibora i Móniki Csernák",
-    "sk": "„Legyen ünnep” – vianočný večer Tibora a Móniky Csernákovcov",
-    "ro": "„Legyen ünnep” – seară de Crăciun cu Tibor și Mónika Csernák",
-    "uk": "«Legyen ünnep» – різдвяний вечір Тібора та Моніки Чернак"
-   },
-   "d": {
-    "hu": "Zenés karácsonyi est a nyíregyházi Szindbád Rendezvényteremben.",
-    "en": "Musical Christmas evening at the Szindbád event hall in Nyíregyháza.",
-    "de": "Musikalischer Weihnachtsabend im Veranstaltungssaal Szindbád in Nyíregyháza.",
-    "pl": "Muzyczny wieczór świąteczny w sali Szindbád w Nyíregyházie.",
-    "sk": "Hudobný vianočný večer v sále Szindbád v Nyíregyháze.",
-    "ro": "Seară muzicală de Crăciun în sala Szindbád din Nyíregyháza.",
-    "uk": "Музичний різдвяний вечір у залі Szindbád у Ньїредьгазі."
-   },
-   "time": "18:30"
   },
   {
    "id": "deb-modem-pulcsi",
@@ -735,6 +593,34 @@
    }
   },
   {
+   "id": "deb-harom-kivansag",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-hajdu-peter-a-harom-kivansag-5",
+   "t": {
+    "hu": "A három kívánság – bábszínház (5+)",
+    "en": "The Three Wishes – puppet theatre (5+)",
+    "de": "Die drei Wünsche – Puppentheater (5+)",
+    "pl": "Trzy życzenia – teatr lalek (5+)",
+    "sk": "Tri želania – bábkové divadlo (5+)",
+    "ro": "Cele trei dorințe – teatru de păpuși (5+)",
+    "uk": "Три бажання – ляльковий театр (5+)"
+   },
+   "d": {
+    "hu": "Családi bábelőadás Benedek Elek meséje nyomán, 5 éves kortól, magyar nyelven.",
+    "en": "Family puppet show based on a tale by Elek Benedek, ages 5+, in Hungarian.",
+    "de": "Familien-Puppenspiel nach einem Märchen von Elek Benedek, ab 5 Jahren, auf Ungarisch.",
+    "pl": "Rodzinny spektakl lalkowy według baśni Eleka Benedeka, od 5 lat, po węgiersku.",
+    "sk": "Rodinné bábkové predstavenie podľa rozprávky Eleka Benedeka, od 5 rokov, po maďarsky.",
+    "ro": "Spectacol de păpuși pentru familii după o poveste de Elek Benedek, de la 5 ani, în maghiară.",
+    "uk": "Сімейна лялькова вистава за казкою Елека Бенедека, від 5 років, угорською мовою."
+   }
+  },
+  {
    "id": "deb-zsoltar",
    "date": "2026-12-20",
    "time": "10:00",
@@ -1157,6 +1043,174 @@
     "sk": "Živý koncert medzi sviatkami v Rock Cafe.",
     "ro": "Concert live între sărbători, la Rock Cafe.",
     "uk": "Живий концерт між святами в Rock Cafe."
+   }
+  },
+  {
+   "id": "nyh-tompeti",
+   "date": "2026-12-28",
+   "time": "11:00",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Váci Mihály Kulturális Központ, Szabadság tér 9.",
+   "ic": "gyerek",
+   "url": "https://www.nyiregyhaza.hu/post/karacsony-utan-is-folytatodik-a-moka-tompeti-es-baratai-nyiregyhazara-erkeznek-2026-11-28",
+   "t": {
+    "hu": "Tompeti és Barátai – zenés gyerekműsor",
+    "en": "Tompeti and Friends – musical show for children",
+    "de": "Tompeti und Freunde – musikalische Kindershow",
+    "pl": "Tompeti i Przyjaciele – muzyczny program dla dzieci",
+    "sk": "Tompeti a priatelia – hudobný program pre deti",
+    "ro": "Tompeti și prietenii – spectacol muzical pentru copii",
+    "uk": "Tompeti та друзі – музична вистава для дітей"
+   },
+   "d": {
+    "hu": "Vidám, zenés délelőtt kicsiknek és nagyoknak a téli szünetben, magyar nyelven.",
+    "en": "A cheerful musical morning for young and old during the winter break, in Hungarian.",
+    "de": "Ein fröhlicher musikalischer Vormittag für Groß und Klein in den Winterferien, auf Ungarisch.",
+    "pl": "Wesoły, muzyczny poranek dla małych i dużych w ferie zimowe, po węgiersku.",
+    "sk": "Veselé hudobné dopoludnie pre malých aj veľkých počas zimných prázdnin, po maďarsky.",
+    "ro": "O dimineață veselă și muzicală pentru mici și mari în vacanța de iarnă, în limba maghiară.",
+    "uk": "Весела музична ранкова програма для малих і дорослих на зимових канікулах, угорською мовою."
+   }
+  },
+  {
+   "id": "nyh-randevu",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Váci Mihály Kulturális Központ, Színházterem",
+   "ic": "zene",
+   "url": "https://www.nyiregyhaza.hu/post/ajandekozz-elmenyt-karacsonyra-kiraly-linda-kiraly-viktor-lackfi-janos-es-kulonleges-koncertek-nyiregyhazan-2026-11-25",
+   "t": {
+    "hu": "Nyíregyházi Randevú – Vágó Bernadett és Miller Zoltán",
+    "en": "Nyíregyháza Rendezvous – Bernadett Vágó and Zoltán Miller",
+    "de": "Nyíregyházi Randevú – Bernadett Vágó und Zoltán Miller",
+    "pl": "Nyíregyházi Randevú – Bernadett Vágó i Zoltán Miller",
+    "sk": "Nyíregyházi Randevú – Bernadett Vágó a Zoltán Miller",
+    "ro": "Nyíregyházi Randevú – Bernadett Vágó și Zoltán Miller",
+    "uk": "Nyíregyházi Randevú – Бернадетт Ваго і Золтан Міллер"
+   },
+   "d": {
+    "hu": "Két ismert musicalszínész közös zenés estje a két ünnep között.",
+    "en": "A musical evening with two well-known musical theatre performers between the holidays.",
+    "de": "Ein gemeinsamer Musikabend zweier bekannter Musicaldarsteller zwischen den Feiertagen.",
+    "pl": "Wspólny wieczór muzyczny dwojga znanych aktorów musicalowych między świętami.",
+    "sk": "Spoločný hudobný večer dvoch známych muzikálových hercov medzi sviatkami.",
+    "ro": "O seară muzicală cu doi cunoscuți actori de musical, între sărbători.",
+    "uk": "Спільний музичний вечір двох відомих акторів мюзиклу між святами."
+   }
+  },
+  {
+   "id": "deb-cigany100",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/100-tagu-ciganyzenekar-unnepi-koncertje",
+   "t": {
+    "hu": "A 100 Tagú Cigányzenekar ünnepi gálakoncertje",
+    "en": "100-Member Gypsy Orchestra – holiday gala concert",
+    "de": "100-köpfiges Zigeunerorchester – festliches Galakonzert",
+    "pl": "100-osobowa Orkiestra Cygańska – świąteczny koncert galowy",
+    "sk": "100-členný cigánsky orchester – sviatočný galakoncert",
+    "ro": "Orchestra țigănească de 100 de membri – concert festiv de gală",
+    "uk": "Циганський оркестр зі 100 музикантів – святковий гала-концерт"
+   },
+   "d": {
+    "hu": "Ünnepi gálakoncert a Sükösdi Tambura Zenekarral, vendég Tóth Vera és Takács Nikolas.",
+    "en": "Festive gala with the Sükösd Tambura Band, guests Vera Tóth and Nikolas Takács.",
+    "de": "Festliche Gala mit der Sükösder Tambura-Band, Gäste Vera Tóth und Nikolas Takács.",
+    "pl": "Świąteczna gala z zespołem Sükösdi Tambura, goście Vera Tóth i Nikolas Takács.",
+    "sk": "Sviatočná gala so skupinou Sükösdi Tambura, hostia Vera Tóth a Nikolas Takács.",
+    "ro": "Gală festivă cu formația Sükösdi Tambura, invitați Vera Tóth și Nikolas Takács.",
+    "uk": "Святковий гала-вечір з гуртом Sükösdi Tambura, гості Віра Тот і Нікола Такач."
+   }
+  },
+  {
+   "id": "jingle-bells-hangtal",
+   "date": "2026-12-28",
+   "time": "20:30",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Aqua Palace Élményfürdő",
+   "ic": "wellness",
+   "free": false,
+   "url": "https://hajduszoboszlo.hu/rendezveny/jingle-bells-lebego-hangtalfurdo-koncert/",
+   "t": {
+    "hu": "Jingle Bells – lebegő hangtálfürdő koncert",
+    "en": "Jingle Bells – floating sound bath concert",
+    "de": "Jingle Bells – schwebendes Klangschalenbad-Konzert",
+    "pl": "Jingle Bells – koncert kąpieli w dźwiękach na wodzie",
+    "sk": "Jingle Bells – plávajúci koncert so spievajúcimi misami",
+    "ro": "Jingle Bells – concert de baie sonoră plutitoare",
+    "uk": "Jingle Bells – концерт звукової ванни на воді"
+   },
+   "d": {
+    "hu": "Pihenés vízen lebegő matracokon hangtálak és gongok hangjával, 20:30-tól 21:30-ig.",
+    "en": "Relax on floating mats on the water to singing bowls and gongs, 20:30–21:30.",
+    "de": "Entspannung auf schwimmenden Matten zu Klangschalen und Gongs, 20:30–21:30 Uhr.",
+    "pl": "Relaks na unoszących się na wodzie materacach przy dźwiękach mis i gongów, 20:30–21:30.",
+    "sk": "Oddych na plávajúcich podložkách pri zvukoch spievajúcich mís a gongov, 20:30–21:30.",
+    "ro": "Relaxare pe saltele plutitoare, în sunetul bolurilor tibetane și al gongurilor, 20:30–21:30.",
+    "uk": "Відпочинок на плавучих матрацах під звуки співочих чаш і гонгів, 20:30–21:30."
+   }
+  },
+  {
+   "id": "kiraly-halott-desired",
+   "date": "2026-12-28",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
+   "t": {
+    "hu": "A Király Halott + Desired koncert",
+    "en": "A Király Halott + Desired – concert",
+    "de": "A Király Halott + Desired – Konzert",
+    "pl": "A Király Halott + Desired – koncert",
+    "sk": "A Király Halott + Desired – koncert",
+    "ro": "A Király Halott + Desired – concert",
+    "uk": "A Király Halott + Desired – концерт"
+   },
+   "d": {
+    "hu": "Két zenekar koncertje a Rock Cafe-ban.",
+    "en": "Concert by two bands at the Rock Cafe.",
+    "de": "Konzert zweier Bands im Rock Cafe.",
+    "pl": "Koncert dwóch zespołów w Rock Cafe.",
+    "sk": "Koncert dvoch kapiel v Rock Cafe.",
+    "ro": "Concertul a două trupe la Rock Cafe.",
+    "uk": "Концерт двох гуртів у Rock Cafe."
+   }
+  },
+  {
+   "id": "nyh-szecsi",
+   "date": "2026-12-28",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Art Színtér, Continental Aréna",
+   "ic": "zene",
+   "url": "https://www.programturizmus.hu/ajanlat-nyiregyhazi-programok.html",
+   "t": {
+    "hu": "Csak egy tánc volt – Szécsi Pál legszebb dalai",
+    "en": "Csak egy tánc volt – the best songs of Pál Szécsi",
+    "de": "Csak egy tánc volt – die schönsten Lieder von Pál Szécsi",
+    "pl": "Csak egy tánc volt – najpiękniejsze piosenki Pála Szécsiego",
+    "sk": "Csak egy tánc volt – najkrajšie piesne Pála Szécsiho",
+    "ro": "Csak egy tánc volt – cele mai frumoase cântece ale lui Pál Szécsi",
+    "uk": "Csak egy tánc volt – найкращі пісні Пала Сечі"
+   },
+   "d": {
+    "hu": "Zenés est Szécsi Pál legismertebb dalaival.",
+    "en": "A musical evening with the best-known songs of Pál Szécsi.",
+    "de": "Ein Musikabend mit den bekanntesten Liedern von Pál Szécsi.",
+    "pl": "Wieczór muzyczny z najbardziej znanymi piosenkami Pála Szécsiego.",
+    "sk": "Hudobný večer s najznámejšími piesňami Pála Szécsiho.",
+    "ro": "O seară muzicală cu cele mai cunoscute cântece ale lui Pál Szécsi.",
+    "uk": "Музичний вечір з найвідомішими піснями Пала Сечі."
    }
   }
  ]
