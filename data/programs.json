@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T04:40",
- "from": "2026-12-18",
- "to": "2026-12-28",
+ "updated": "2026-12-19T05:40",
+ "from": "2026-12-19",
+ "to": "2026-12-29",
  "events": [
   {
    "id": "deb-advent",
@@ -144,174 +144,6 @@
     "ro": "Vernisaj pe 4 decembrie la ora 16; deschisă până pe 10 ianuarie.",
     "uk": "Відкриття 4 грудня о 16:00, виставка триває до 10 січня."
    }
-  },
-  {
-   "id": "deb-modem-pulcsi",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "MODEM Modern és Kortárs Művészeti Központ",
-   "ic": "info",
-   "url": "https://debreceniprogramok.com/hu/programok/ez-a-nap-azoke-akik-ingyenes-kiallitaslatogatas-a-modem-ben-2",
-   "t": {
-    "hu": "Ingyenes MODEM-látogatás karácsonyi pulóverben",
-    "en": "Free MODEM visit in a Christmas jumper",
-    "de": "Freier MODEM-Besuch im Weihnachtspullover",
-    "pl": "Bezpłatne zwiedzanie MODEM w świątecznym swetrze",
-    "sk": "Bezplatná návšteva MODEM vo vianočnom svetri",
-    "ro": "Vizită gratuită la MODEM în pulover de Crăciun",
-    "uk": "Безкоштовне відвідування MODEM у різдвяному светрі"
-   },
-   "d": {
-    "hu": "Karácsonyi pulóverben érkezve ingyenesen látogathatók a MODEM kiállításai.",
-    "en": "Wear a Christmas jumper and visit MODEM's exhibitions free of charge.",
-    "de": "Mit Weihnachtspullover sind die MODEM-Ausstellungen kostenlos.",
-    "pl": "W świątecznym swetrze wystawy MODEM można zwiedzać bezpłatnie.",
-    "sk": "Vo vianočnom svetri sú výstavy MODEM zadarmo.",
-    "ro": "Cu un pulover de Crăciun, expozițiile MODEM pot fi vizitate gratuit.",
-    "uk": "У різдвяному светрі виставки MODEM можна відвідати безкоштовно."
-   }
-  },
-  {
-   "id": "nyh-fusson",
-   "date": "2026-12-18",
-   "time": "16:30",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Móricz Zsigmond Megyei és Városi Könyvtár, kamaraterem",
-   "ic": "info",
-   "url": "https://www.nyiregyhaza.hu/post/fusson-akinek-nincs-bora-amikor-a-magyar-irodalom-gorbe-tukrot-tart-onmaganak-2026-12-12",
-   "t": {
-    "hu": "„Fusson, akinek nincs bora” – irodalmi paródiaest",
-    "en": "“Fusson, akinek nincs bora” – literary parody evening",
-    "de": "„Fusson, akinek nincs bora“ – literarischer Parodieabend",
-    "pl": "„Fusson, akinek nincs bora” – wieczór parodii literackich",
-    "sk": "„Fusson, akinek nincs bora“ – večer literárnych paródií",
-    "ro": "„Fusson, akinek nincs bora” – seară de parodii literare",
-    "uk": "«Fusson, akinek nincs bora» – вечір літературних пародій"
-   },
-   "d": {
-    "hu": "Humoros versek és jelenetek nagy magyar költők stílusában, magyar nyelven.",
-    "en": "Humorous poems and sketches in the style of great Hungarian poets, in Hungarian.",
-    "de": "Humorvolle Gedichte und Szenen im Stil großer ungarischer Dichter, auf Ungarisch.",
-    "pl": "Humorystyczne wiersze i scenki w stylu wielkich poetów węgierskich, po węgiersku.",
-    "sk": "Humorné básne a scénky v štýle veľkých maďarských básnikov, v maďarčine.",
-    "ro": "Poezii și scenete umoristice în stilul marilor poeți maghiari, în limba maghiară.",
-    "uk": "Гумористичні вірші та сценки в стилі великих угорських поетів, угорською мовою."
-   }
-  },
-  {
-   "id": "nyh-lorinczi",
-   "date": "2026-12-18",
-   "time": "16:30",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Kossuth tér, adventi színpad",
-   "ic": "zene",
-   "url": "https://www.nyiregyhaza.hu/post/angyalhang-az-adventi-forgatagban-lorinczi-fanni-hazater-a-nyiregyhazi-kozonseghez-2026-12-13",
-   "t": {
-    "hu": "Lőrinczi Fanni karácsonyi dalai az adventi forgatagban",
-    "en": "Fanni Lőrinczi's Christmas songs at the Advent fair",
-    "de": "Weihnachtslieder mit Fanni Lőrinczi auf dem Adventsmarkt",
-    "pl": "Świąteczne piosenki Fanni Lőrinczi na jarmarku adwentowym",
-    "sk": "Vianočné piesne Fanni Lőrinczi na adventných trhoch",
-    "ro": "Cântece de Crăciun cu Fanni Lőrinczi la târgul de Advent",
-    "uk": "Різдвяні пісні Фанні Льорінці на адвентовому ярмарку"
-   },
-   "d": {
-    "hu": "Karácsonyi örökzöldek magyarul és angolul a Kossuth téri színpadon.",
-    "en": "Christmas classics in Hungarian and English on the Kossuth Square stage.",
-    "de": "Weihnachtsklassiker auf Ungarisch und Englisch auf der Bühne am Kossuth-Platz.",
-    "pl": "Świąteczne przeboje po węgiersku i angielsku na scenie na placu Kossutha.",
-    "sk": "Vianočné evergreeny v maďarčine a angličtine na pódiu na Kossuthovom námestí.",
-    "ro": "Cântece clasice de Crăciun în maghiară și engleză pe scena din Piața Kossuth.",
-    "uk": "Різдвяні хіти угорською та англійською на сцені площі Кошута."
-   }
-  },
-  {
-   "id": "pal-denes",
-   "date": "2026-12-18",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/pal-denes-karacsony-hangjai",
-   "t": {
-    "hu": "Pál Dénes – Karácsony hangjai",
-    "en": "Dénes Pál – Sounds of Christmas",
-    "de": "Dénes Pál – Klänge der Weihnacht",
-    "pl": "Dénes Pál – Dźwięki Bożego Narodzenia",
-    "sk": "Dénes Pál – Zvuky Vianoc",
-    "ro": "Dénes Pál – Sunetele Crăciunului",
-    "uk": "Денеш Пал – Звуки Різдва"
-   },
-   "d": {
-    "hu": "Pál Dénes koncertje a debreceni Református Nagytemplomban.",
-    "en": "Dénes Pál live in Debrecen's Reformed Great Church.",
-    "de": "Dénes Pál live in der Reformierten Großen Kirche von Debrecen.",
-    "pl": "Dénes Pál na żywo w Wielkim Kościele Reformowanym w Debreczynie.",
-    "sk": "Dénes Pál naživo vo Veľkom reformovanom kostole v Debrecíne.",
-    "ro": "Dénes Pál live în Marea Biserică Reformată din Debrecen.",
-    "uk": "Денеш Пал наживо у Великій реформатській церкві Дебрецена."
-   },
-   "time": "19:00"
-  },
-  {
-   "id": "triasz",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/triasz-koncert-2/",
-   "t": {
-    "hu": "Triász koncert",
-    "en": "Triász concert",
-    "de": "Triász-Konzert",
-    "pl": "Koncert zespołu Triász",
-    "sk": "Koncert skupiny Triász",
-    "ro": "Concert Triász",
-    "uk": "Концерт гурту Triász"
-   },
-   "d": {
-    "hu": "Élőzenés rockest a Rock Cafe-ban, kapunyitás 19, koncert 20 órakor.",
-    "en": "Live rock night at Rock Cafe, doors at 19:00, concert at 20:00.",
-    "de": "Live-Rockabend im Rock Cafe, Einlass 19 Uhr, Konzertbeginn 20 Uhr.",
-    "pl": "Wieczór rockowy na żywo w Rock Cafe, wejście od 19:00, koncert o 20:00.",
-    "sk": "Rockový večer naživo v Rock Cafe, vstup od 19:00, koncert o 20:00.",
-    "ro": "Seară rock live la Rock Cafe, acces de la 19:00, concert la 20:00.",
-    "uk": "Рок-вечір наживо в Rock Cafe, вхід з 19:00, концерт о 20:00."
-   }
-  },
-  {
-   "id": "white-christmas",
-   "date": "2026-12-18",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Váci Mihály Kulturális Központ, Színházterem",
-   "ic": "zene",
-   "url": "https://www.nyiregyhaza.hu/post/ajandekozz-elmenyt-karacsonyra-kiraly-linda-kiraly-viktor-lackfi-janos-es-kulonleges-koncertek-nyiregyhazan-2026-11-25",
-   "t": {
-    "hu": "White Christmas – adventi koncert",
-    "en": "White Christmas – Advent concert",
-    "de": "White Christmas – Adventskonzert",
-    "pl": "White Christmas – koncert adwentowy",
-    "sk": "White Christmas – adventný koncert",
-    "ro": "White Christmas – concert de Advent",
-    "uk": "White Christmas – адвентський концерт"
-   },
-   "d": {
-    "hu": "Adventi koncert a nyíregyházi Váci Mihály Kulturális Központ színháztermében.",
-    "en": "Advent concert in the theatre hall of the Váci Mihály Cultural Centre, Nyíregyháza.",
-    "de": "Adventskonzert im Theatersaal des Kulturzentrums Váci Mihály in Nyíregyháza.",
-    "pl": "Koncert adwentowy w sali teatralnej Centrum Kultury Váci Mihály w Nyíregyházie.",
-    "sk": "Adventný koncert v divadelnej sále Kultúrneho centra Váci Mihálya v Níređháze.",
-    "ro": "Concert de Advent în sala de teatru a Centrului Cultural Váci Mihály din Nyíregyháza.",
-    "uk": "Адвентський концерт у театральній залі Культурного центру Ваці Міхая в Ніредьгазі."
-   },
-   "time": "19:00"
   },
   {
    "id": "deb-kisauto",
@@ -1211,6 +1043,64 @@
     "sk": "Hudobný večer s najznámejšími piesňami Pála Szécsiho.",
     "ro": "O seară muzicală cu cele mai cunoscute cântece ale lui Pál Szécsi.",
     "uk": "Музичний вечір з найвідомішими піснями Пала Сечі."
+   }
+  },
+  {
+   "id": "deb-tankcsapda",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Főnix Aréna",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/tankcsapda-i-a-legjobb-mereg-full-album-best-of-i-fonix-arena",
+   "t": {
+    "hu": "Tankcsapda – A legjobb méreg: teljes album és best of",
+    "en": "Tankcsapda – A legjobb méreg: full album and best of",
+    "de": "Tankcsapda – A legjobb méreg: komplettes Album und Best of",
+    "pl": "Tankcsapda – A legjobb méreg: cały album i best of",
+    "sk": "Tankcsapda – A legjobb méreg: celý album a best of",
+    "ro": "Tankcsapda – A legjobb méreg: album integral și best of",
+    "uk": "Tankcsapda – A legjobb méreg: повний альбом і best of"
+   },
+   "d": {
+    "hu": "Rockkoncert Lowlanders és RockMilady előzenekarral, kapunyitás 18 órakor, jegy a helyszínen 13 999 Ft-tól.",
+    "en": "Rock concert with support acts Lowlanders and RockMilady, doors at 18:00, tickets on the day from HUF 13,999.",
+    "de": "Rockkonzert mit Lowlanders und RockMilady als Vorband, Einlass 18 Uhr, Tageskasse ab 13.999 Ft.",
+    "pl": "Koncert rockowy z supportem Lowlanders i RockMilady, wejście od 18:00, bilety w dniu koncertu od 13 999 Ft.",
+    "sk": "Rockový koncert s predkapelami Lowlanders a RockMilady, vstup od 18:00, vstupenky v deň koncertu od 13 999 Ft.",
+    "ro": "Concert rock cu Lowlanders și RockMilady în deschidere, accesul de la ora 18, bilete în ziua concertului de la 13.999 Ft.",
+    "uk": "Рок-концерт із розігрівом Lowlanders і RockMilady, вхід з 18:00, квитки в день концерту від 13 999 Ft."
+   }
+  },
+  {
+   "id": "deb-a-dontes",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "info",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/a-dontes-1",
+   "t": {
+    "hu": "A döntés – színházi előadás",
+    "en": "The Choice – theatre performance",
+    "de": "Die Entscheidung – Theateraufführung",
+    "pl": "Wybór – spektakl teatralny",
+    "sk": "Rozhodnutie – divadelné predstavenie",
+    "ro": "Alegerea – spectacol de teatru",
+    "uk": "Вибір – театральна вистава"
+   },
+   "d": {
+    "hu": "Színházi előadás Edith Eva Eger A döntés című önéletrajzi könyve alapján, magyar nyelven.",
+    "en": "A theatre performance based on Edith Eva Eger's memoir The Choice, in Hungarian.",
+    "de": "Theateraufführung nach Edith Eva Egers autobiografischem Buch „Ich bin hier, und alles ist jetzt“, auf Ungarisch.",
+    "pl": "Spektakl na podstawie wspomnień Edith Evy Eger „Wybór”, w języku węgierskim.",
+    "sk": "Divadelné predstavenie podľa memoárov Edith Evy Eger Rozhodnutie, v maďarčine.",
+    "ro": "Spectacol de teatru după memoriile lui Edith Eva Eger, Alegerea, în limba maghiară.",
+    "uk": "Вистава за мемуарами Едіт Еви Еґер «Вибір», угорською мовою."
    }
   }
  ]
