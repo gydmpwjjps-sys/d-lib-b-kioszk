@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T05:40",
- "from": "2026-12-19",
- "to": "2026-12-29",
+ "updated": "2026-12-20T05:39",
+ "from": "2026-12-20",
+ "to": "2026-12-30",
  "events": [
   {
    "id": "deb-advent",
@@ -146,254 +146,31 @@
    }
   },
   {
-   "id": "deb-kisauto",
-   "date": "2026-12-19",
-   "time": "09:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "VOKE Egyetértés Művelődési Központ",
-   "ic": "gyerek",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/kisautoborze-4",
-   "t": {
-    "hu": "Kisautóbörze",
-    "en": "Toy car fair",
-    "de": "Modellautobörse",
-    "pl": "Giełda samochodzików",
-    "sk": "Burza autíčok",
-    "ro": "Târg de mașinuțe",
-    "uk": "Ярмарок іграшкових автомобілів"
-   },
-   "d": {
-    "hu": "Játék- és modellautók vására gyűjtőknek és családoknak. A belépés díjtalan.",
-    "en": "Toy and model car fair for collectors and families. Free entry.",
-    "de": "Spielzeug- und Modellautobörse für Sammler und Familien. Eintritt frei.",
-    "pl": "Giełda zabawkowych i modelarskich aut dla kolekcjonerów i rodzin. Wstęp wolny.",
-    "sk": "Burza hračkových a modelových áut pre zberateľov a rodiny. Vstup voľný.",
-    "ro": "Târg de mașinuțe și machete pentru colecționari și familii. Intrare liberă.",
-    "uk": "Ярмарок іграшкових і моделей авто для колекціонерів і родин. Вхід вільний."
-   }
-  },
-  {
-   "id": "deb-agora2",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Agóra Tudományos Élményközpont",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/hetvegi-tudomany-a-jeg-birodalma-1",
-   "t": {
-    "hu": "Hétvégi tudomány: A jég birodalma",
-    "en": "Weekend Science: The Realm of Ice",
-    "de": "Wochenend-Wissenschaft: Das Reich des Eises",
-    "pl": "Weekendowa nauka: Królestwo lodu",
-    "sk": "Víkendová veda: Ríša ľadu",
-    "ro": "Știința de weekend: Tărâmul gheții",
-    "uk": "Наука вихідного дня: Царство льоду"
-   },
-   "d": {
-    "hu": "Interaktív foglalkozás a sarkvidékekről 8 éves kortól, Agóra-belépővel.",
-    "en": "Interactive session on the polar regions for ages 8+, with Agóra admission.",
-    "de": "Interaktive Stunde über die Polarregionen ab 8 Jahren, mit Agóra-Eintritt.",
-    "pl": "Interaktywne zajęcia o regionach polarnych od 8 lat, z biletem do Agóry.",
-    "sk": "Interaktívny program o polárnych oblastiach od 8 rokov, so vstupenkou do Agóry.",
-    "ro": "Atelier interactiv despre regiunile polare, de la 8 ani, cu bilet Agóra.",
-    "uk": "Інтерактивне заняття про полярні регіони з 8 років, за квитком до Агори."
-   }
-  },
-  {
-   "id": "baptista",
-   "date": "2026-12-19",
-   "time": "17:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Kovács Máté Városi Művelődési Központ",
-   "ic": "zene",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-koncert-hajduszoboszloi-baptista-gyulekezet/",
-   "t": {
-    "hu": "Karácsonyi koncert – Baptista Gyülekezet",
-    "en": "Christmas concert – Baptist Congregation",
-    "de": "Weihnachtskonzert – Baptistengemeinde",
-    "pl": "Koncert bożonarodzeniowy – Zbór Baptystów",
-    "sk": "Vianočný koncert – Baptistický zbor",
-    "ro": "Concert de Crăciun – Comunitatea Baptistă",
-    "uk": "Різдвяний концерт – Баптистська громада"
-   },
-   "d": {
-    "hu": "Ünnepi dallamok a Hajdúszoboszlói Baptista Gyülekezet zenei csapatával. Ingyenes.",
-    "en": "Festive music by the Hajdúszoboszló Baptist Congregation's band. Free.",
-    "de": "Festliche Melodien mit der Musikgruppe der Baptistengemeinde. Kostenlos.",
-    "pl": "Świąteczne melodie w wykonaniu zespołu zboru baptystów. Bezpłatnie.",
-    "sk": "Sviatočné melódie v podaní hudobnej skupiny baptistického zboru. Zadarmo.",
-    "ro": "Melodii de sărbătoare cu formația Comunității Baptiste. Gratuit.",
-    "uk": "Святкові мелодії у виконанні гурту баптистської громади. Безкоштовно."
-   }
-  },
-  {
-   "id": "deb-retro",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Főnix Aréna",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/retro-sensation-the-no1",
-   "t": {
-    "hu": "Retro Sensation – retró zenei fesztivál",
-    "en": "Retro Sensation – retro music festival",
-    "de": "Retro Sensation – Retro-Musikfestival",
-    "pl": "Retro Sensation – festiwal muzyki retro",
-    "sk": "Retro Sensation – retro hudobný festival",
-    "ro": "Retro Sensation – festival de muzică retro",
-    "uk": "Retro Sensation – фестиваль ретро-музики"
-   },
-   "d": {
-    "hu": "Koncertek és látványshow a 90-es és 2000-es évek slágereivel, kapunyitás 18 órakor.",
-    "en": "Concerts and a light show with 90s and 2000s hits; doors open at 18:00.",
-    "de": "Konzerte und Lichtshow mit Hits der 90er und 2000er, Einlass 18 Uhr.",
-    "pl": "Koncerty i show z przebojami lat 90. i 2000., wejście od 18:00.",
-    "sk": "Koncerty a svetelná šou s hitmi 90. a 2000. rokov, vstup od 18:00.",
-    "ro": "Concerte și show cu hituri din anii '90 și 2000, acces de la 18:00.",
-    "uk": "Концерти та шоу з хітами 90-х і 2000-х, вхід з 18:00."
-   }
-  },
-  {
-   "id": "deb-te-vagy-a-feny",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "url": "https://debreceniprogramok.com/hu/programok/te-vagy-a-feny-2026",
-   "t": {
-    "hu": "Te vagy a fény! – adventi jótékonysági koncert",
-    "en": "Te vagy a fény! – Advent charity concert",
-    "de": "Te vagy a fény! – Advents-Benefizkonzert",
-    "pl": "Te vagy a fény! – adwentowy koncert charytatywny",
-    "sk": "Te vagy a fény! – adventný benefičný koncert",
-    "ro": "Te vagy a fény! – concert caritabil de Advent",
-    "uk": "Te vagy a fény! – адвентовий благодійний концерт"
-   },
-   "d": {
-    "hu": "Adventi dicsőítő koncert a családok átmeneti otthonában élő gyerekek javára.",
-    "en": "Advent worship concert in support of children living in family shelters.",
-    "de": "Adventliches Lobpreiskonzert zugunsten von Kindern, die in Übergangsheimen für Familien leben.",
-    "pl": "Adwentowy koncert uwielbienia na rzecz dzieci mieszkających w domach dla rodzin w kryzysie.",
-    "sk": "Adventný chválový koncert v prospech detí žijúcich v prechodných domovoch pre rodiny.",
-    "ro": "Concert de laudă de Advent în sprijinul copiilor care locuiesc în adăposturi temporare pentru familii.",
-    "uk": "Адвентовий концерт прославлення на підтримку дітей, які живуть у тимчасових притулках для сімей."
-   }
-  },
-  {
-   "id": "nv-orban",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "city": "Nagyvárad",
-   "km": 70,
-   "place": "Teiului u. 26., Oradea",
-   "ic": "zene",
-   "url": "https://facebook.com/events/s/vallomas-es-szamvetes-orban-mi/1128369619791066/",
-   "t": {
-    "hu": "Vallomás és számvetés – Orbán Miklós pódiumestje",
-    "en": "Vallomás és számvetés – stage evening by Miklós Orbán",
-    "de": "Vallomás és számvetés – Bühnenabend von Miklós Orbán",
-    "pl": "Vallomás és számvetés – wieczór sceniczny Miklósa Orbána",
-    "sk": "Vallomás és számvetés – pódiový večer Miklósa Orbána",
-    "ro": "Vallomás és számvetés – seară scenică cu Miklós Orbán",
-    "uk": "Vallomás és számvetés – сценічний вечір Міклоша Орбана"
-   },
-   "d": {
-    "hu": "Ady Endre, József Attila és Kinde Annamária versei dalokban, zongorán Alina Orbán. Belépő 40 lej.",
-    "en": "Poems by Endre Ady, Attila József and Annamária Kinde set to song, piano: Alina Orbán. Entry 40 lei.",
-    "de": "Gedichte von Endre Ady, Attila József und Annamária Kinde als Lieder, am Klavier Alina Orbán. Eintritt 40 Lei.",
-    "pl": "Wiersze Endre Adyego, Attili Józsefa i Annamárii Kinde w formie piosenek, przy fortepianie Alina Orbán. Wstęp 40 lei.",
-    "sk": "Básne Endreho Adyho, Attilu Józsefa a Annamárie Kinde v piesňach, na klavíri Alina Orbán. Vstupné 40 lei.",
-    "ro": "Poezii de Endre Ady, Attila József și Annamária Kinde puse pe muzică, la pian Alina Orbán. Intrare 40 lei.",
-    "uk": "Вірші Ендре Аді, Аттіли Йожефа та Аннамарії Кінде в піснях, фортепіано – Аліна Орбан. Вхід 40 леїв."
-   },
-   "abroad": true
-  },
-  {
-   "id": "deb-csak-design",
-   "date": "2026-12-19",
-   "city": "Debrecen",
-   "km": 20,
-   "ic": "naptar",
-   "url": "https://www.programturizmus.hu/ajanlat-csak-design-vasar.html",
-   "t": {
-    "hu": "CSAK Design Vásár",
-    "en": "CSAK Design Market",
-    "de": "CSAK Designmarkt",
-    "pl": "Targi designu CSAK",
-    "sk": "Dizajnový trh CSAK",
-    "ro": "Târgul de design CSAK",
-    "uk": "Дизайн-ярмарок CSAK"
-   },
-   "d": {
-    "hu": "Karácsony előtti design vásár Debrecenben.",
-    "en": "Pre-Christmas design market in Debrecen.",
-    "de": "Designmarkt vor Weihnachten in Debrecen.",
-    "pl": "Przedświąteczne targi designu w Debreczynie.",
-    "sk": "Predvianočný dizajnový trh v Debrecíne.",
-    "ro": "Târg de design înainte de Crăciun, la Debrețin.",
-    "uk": "Передріздвяний дизайн-ярмарок у Дебрецені."
-   }
-  },
-  {
-   "id": "nyh-oros-advent",
-   "date": "2026-12-19",
+   "id": "nyh-nagykaracsony",
+   "date": "2026-12-17",
+   "end": "2027-01-06",
    "city": "Nyíregyháza",
    "km": 70,
-   "place": "Nyíregyháza-Oros",
-   "ic": "naptar",
-   "url": "https://www.nyiregyhaza.hu/post/fenyek-dallamok-es-kozos-csodak-unnepi-varazslattal-var-az-orosi-advent-2026-11-27",
+   "place": "Sóstói Múzeumfalu",
+   "ic": "info",
+   "url": "https://www.programturizmus.hu/ajanlat-sostoi-muzeumfalu-programok.html",
    "t": {
-    "hu": "Orosi Advent – közös gyertyagyújtás",
-    "en": "Advent in Oros – candle lighting",
-    "de": "Advent in Oros – gemeinsames Kerzenanzünden",
-    "pl": "Adwent w Oros – wspólne zapalanie świec",
-    "sk": "Advent v Orosi – spoločné zapálenie sviečky",
-    "ro": "Advent la Oros – aprinderea lumânării",
-    "uk": "Адвент в Ороші – спільне запалювання свічки"
+    "hu": "„Nagykarácsony immár eljő…” – karácsonyi kiállítás a Sóstói Múzeumfaluban",
+    "en": "“Nagykarácsony immár eljő…” – Christmas exhibition at the Sóstó Museum Village",
+    "de": "„Nagykarácsony immár eljő…“ – Weihnachtsausstellung im Freilichtmuseum Sóstó",
+    "pl": "„Nagykarácsony immár eljő…” – świąteczna wystawa w skansenie w Sóstó",
+    "sk": "„Nagykarácsony immár eljő…“ – vianočná výstava v skanzene Sóstó",
+    "ro": "„Nagykarácsony immár eljő…” – expoziție de Crăciun în Satul-muzeu Sóstó",
+    "uk": "«Nagykarácsony immár eljő…» – різдвяна виставка в музеї-селі Шошто"
    },
    "d": {
-    "hu": "Gyertyagyújtás és ünnepi műsor a Móricz Zsigmond Kulturális Egyesülettel és a VOX Együttessel Nyíregyháza orosi városrészében.",
-    "en": "Candle lighting and a festive programme with the Móricz Zsigmond Cultural Society and the VOX ensemble in the Oros district of Nyíregyháza.",
-    "de": "Kerzenanzünden und festliches Programm mit dem Kulturverein Móricz Zsigmond und dem Ensemble VOX im Stadtteil Oros von Nyíregyháza.",
-    "pl": "Zapalenie świecy i świąteczny program ze Stowarzyszeniem Kulturalnym Móricza Zsigmonda i zespołem VOX w dzielnicy Oros w Nyíregyházie.",
-    "sk": "Zapálenie sviečky a slávnostný program s kultúrnym spolkom Móricza Zsigmonda a súborom VOX v mestskej časti Oros v Nyíregyháze.",
-    "ro": "Aprinderea lumânării și program festiv cu Asociația Culturală Móricz Zsigmond și ansamblul VOX, în cartierul Oros din Nyíregyháza.",
-    "uk": "Запалювання свічки та святкова програма з культурним товариством імені Жигмонда Моріца й ансамблем VOX у районі Орош міста Ньїредьгаза."
-   }
-  },
-  {
-   "id": "rock-jotekonysagi",
-   "date": "2026-12-19",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/jotekonysagi-koncert-a-rock-cafeban/",
-   "t": {
-    "hu": "Jótékonysági Rock Karácsony",
-    "en": "Charity Rock Christmas",
-    "de": "Benefiz-Rockweihnacht",
-    "pl": "Charytatywne Rockowe Święta",
-    "sk": "Charitatívne rockové Vianoce",
-    "ro": "Crăciun rock caritabil",
-    "uk": "Благодійне рок-Різдво"
-   },
-   "d": {
-    "hu": "Helyi zenészek koncertje állatvédők javára. Belépő 4 000 Ft, csak a helyszínen.",
-    "en": "Local musicians play for an animal welfare charity. Tickets HUF 4,000, at the door only.",
-    "de": "Lokale Musiker spielen für den Tierschutz. Eintritt 4.000 Ft, nur an der Abendkasse.",
-    "pl": "Lokalni muzycy grają na rzecz ochrony zwierząt. Bilet 4000 Ft, tylko na miejscu.",
-    "sk": "Miestni hudobníci hrajú v prospech ochrany zvierat. Vstupné 4 000 Ft, len na mieste.",
-    "ro": "Muzicieni locali cântă pentru protecția animalelor. Bilet 4 000 Ft, doar la intrare.",
-    "uk": "Місцеві музиканти грають на користь захисту тварин. Квиток 4000 Ft, лише на місці."
+    "hu": "Időszaki tárlat a múlt század falusi karácsonyáról, régi díszekkel és ajándékokkal, január 6-ig.",
+    "en": "Temporary exhibition on village Christmas in the last century, with old decorations and gifts, until 6 January.",
+    "de": "Sonderausstellung über das dörfliche Weihnachten im letzten Jahrhundert, mit altem Schmuck und Geschenken, bis 6. Januar.",
+    "pl": "Wystawa czasowa o wiejskich świętach w ubiegłym wieku, ze starymi ozdobami i prezentami, do 6 stycznia.",
+    "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
+    "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
+    "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
    }
   },
   {
@@ -1101,6 +878,62 @@
     "sk": "Divadelné predstavenie podľa memoárov Edith Evy Eger Rozhodnutie, v maďarčine.",
     "ro": "Spectacol de teatru după memoriile lui Edith Eva Eger, Alegerea, în limba maghiară.",
     "uk": "Вистава за мемуарами Едіт Еви Еґер «Вибір», угорською мовою."
+   }
+  },
+  {
+   "id": "deb-csepelyi-tarlatvezetes",
+   "date": "2026-12-30",
+   "time": "16:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "MODEM Modern és Kortárs Művészeti Központ",
+   "ic": "info",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/csepelyi-adrienn-iro-ujsagiro-rendhagyo-tarlatvezetese-az-idovarras-cimu-kiallitason",
+   "t": {
+    "hu": "Csepelyi Adrienn tárlatvezetése az Idővarrás című kiállításon",
+    "en": "Guided tour by Adrienn Csepelyi of the exhibition Idővarrás",
+    "de": "Führung von Adrienn Csepelyi durch die Ausstellung Idővarrás",
+    "pl": "Oprowadzanie Adrienn Csepelyi po wystawie Idővarrás",
+    "sk": "Komentovaná prehliadka výstavy Idővarrás s Adrienn Csepelyi",
+    "ro": "Tur ghidat cu Adrienn Csepelyi în expoziția Idővarrás",
+    "uk": "Екскурсія виставкою Idővarrás з Адрієнн Чепеї"
+   },
+   "d": {
+    "hu": "Az író rendhagyó tárlatvezetése jelnyelvi tolmácsolással, a MODEM második emeletén.",
+    "en": "An unusual guided tour by the writer, in Hungarian with sign-language interpreting, on the MODEM's second floor.",
+    "de": "Besondere Führung der Schriftstellerin, auf Ungarisch mit Gebärdensprachdolmetschung, im 2. Stock des MODEM.",
+    "pl": "Nietypowe oprowadzanie pisarki, po węgiersku z tłumaczeniem na język migowy, na drugim piętrze MODEM.",
+    "sk": "Netradičná prehliadka so spisovateľkou, v maďarčine s tlmočením do posunkového jazyka, na 2. poschodí MODEM.",
+    "ro": "Tur neobișnuit cu scriitoarea, în maghiară cu interpretare în limbajul semnelor, la etajul doi al MODEM.",
+    "uk": "Незвичайна екскурсія письменниці угорською мовою з перекладом жестовою мовою, на другому поверсі MODEM."
+   }
+  },
+  {
+   "id": "nyh-vilag-esze",
+   "date": "2026-12-30",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Dumaszínház, Continental Aréna",
+   "ic": "info",
+   "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-nyiregyhaza.html",
+   "t": {
+    "hu": "A világ esze – Hadházi László önálló estje",
+    "en": "A világ esze – solo show by László Hadházi",
+    "de": "A világ esze – Soloabend von László Hadházi",
+    "pl": "A világ esze – występ solowy László Hadháziego",
+    "sk": "A világ esze – samostatný večer Lászlóa Hadháziho",
+    "ro": "A világ esze – spectacolul solo al lui László Hadházi",
+    "uk": "A világ esze – сольний вечір Ласло Гадгазі"
+   },
+   "d": {
+    "hu": "Hadházi László humoros estje a Dumaszínházban, műsorvezető Lovász László.",
+    "en": "Comedy evening by László Hadházi in Hungarian, hosted by László Lovász.",
+    "de": "Humorabend von László Hadházi auf Ungarisch, Moderation: László Lovász.",
+    "pl": "Wieczór komediowy László Hadháziego po węgiersku, prowadzi László Lovász.",
+    "sk": "Humoristický večer Lászlóa Hadháziho v maďarčine, moderuje László Lovász.",
+    "ro": "Seară de umor cu László Hadházi, în maghiară, prezentator László Lovász.",
+    "uk": "Гумористичний вечір Ласло Гадгазі угорською мовою, ведучий Ласло Ловас."
    }
   }
  ]
