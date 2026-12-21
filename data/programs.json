@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T05:39",
- "from": "2026-12-20",
- "to": "2026-12-30",
+ "updated": "2026-12-21T05:39",
+ "from": "2026-12-21",
+ "to": "2026-12-31",
  "events": [
   {
    "id": "deb-advent",
@@ -89,34 +89,6 @@
    }
   },
   {
-   "id": "hnp-dec",
-   "date": "2026-12-01",
-   "end": "2026-12-20",
-   "city": "Hortobágy",
-   "km": 40,
-   "place": "HNP Látogatóközpont, Pásztormúzeum, Vadaspark",
-   "ic": "info",
-   "url": "https://www.hnp.hu/hu/szervezeti-egyseg/turizmus/2350/decemberi-programok",
-   "t": {
-    "hu": "Hortobágy: Látogatóközpont, Pásztormúzeum és Vadaspark – nyitva dec. 20-ig",
-    "en": "Hortobágy: Visitor Centre, Herdsmen's Museum and Wildlife Park – open until 20 Dec",
-    "de": "Hortobágy: Besucherzentrum, Hirtenmuseum und Wildpark – geöffnet bis 20. Dez.",
-    "pl": "Hortobágy: Centrum dla Zwiedzających, Muzeum Pasterskie i Park Dzikich Zwierząt – otwarte do 20 grudnia",
-    "sk": "Hortobágy: návštevnícke centrum, pastierske múzeum a zverník – otvorené do 20. 12.",
-    "ro": "Hortobágy: Centrul de vizitare, Muzeul Păstorilor și Parcul faunei – deschise până la 20 dec.",
-    "uk": "Гортобадь: візит-центр, Музей пастухів і парк диких тварин – відкрито до 20 грудня"
-   },
-   "d": {
-    "hu": "Kedd–vasárnap 10–16 óra, hétfőn zárva. A Vadasparkba óránként indul a nemzeti park járműve, az utolsó 14 órakor. December 21. és január 4. között zárva.",
-    "en": "Tuesday–Sunday 10:00–16:00, closed on Mondays. The national park's vehicle leaves hourly for the Wildlife Park, the last one at 14:00. Closed from 21 December to 4 January.",
-    "de": "Dienstag–Sonntag 10–16 Uhr, montags geschlossen. Zum Wildpark fährt stündlich das Fahrzeug des Nationalparks, das letzte um 14 Uhr. Vom 21. Dezember bis 4. Januar geschlossen.",
-    "pl": "Wtorek–niedziela 10:00–16:00, w poniedziałki nieczynne. Pojazd parku narodowego kursuje do Parku Dzikich Zwierząt co godzinę, ostatni o 14:00. Nieczynne od 21 grudnia do 4 stycznia.",
-    "sk": "Utorok–nedeľa 10:00–16:00, v pondelok zatvorené. Do zverníka premáva každú hodinu vozidlo národného parku, posledné o 14:00. Od 21. decembra do 4. januára zatvorené.",
-    "ro": "Marți–duminică 10:00–16:00, luni închis. Vehiculul parcului național pleacă spre Parcul faunei din oră în oră, ultimul la 14:00. Închis între 21 decembrie și 4 ianuarie.",
-    "uk": "Вівторок–неділя 10:00–16:00, у понеділок вихідний. До парку диких тварин щогодини курсує транспорт нацпарку, останній о 14:00. З 21 грудня до 4 січня зачинено."
-   }
-  },
-  {
    "id": "szemlelet",
    "date": "2026-12-04",
    "end": "2027-01-10",
@@ -171,203 +143,6 @@
     "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
-   }
-  },
-  {
-   "id": "deb-betlehemes",
-   "date": "2026-12-20",
-   "time": "10:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Vojtina Bábszínház, Kossuth utcai épület",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/menjunk-el-a-latasara-karacsonyi-betlehemes-babtancoltatas-1",
-   "t": {
-    "hu": "„Menjünk el a látására!” – betlehemes bábjáték",
-    "en": "“Let us go and see!” – Nativity puppet play",
-    "de": "„Gehen wir es ansehen!“ – Krippen-Puppenspiel",
-    "pl": "„Chodźmy zobaczyć!” – jasełka lalkowe",
-    "sk": "„Poďme sa pozrieť!” – betlehemská bábková hra",
-    "ro": "„Să mergem să vedem!” – teatru de păpuși cu Nașterea Domnului",
-    "uk": "«Ходімо подивитися!» – різдвяний вертеп з ляльками"
-   },
-   "d": {
-    "hu": "Karácsonyi betlehemes bábjáték szép énekekkel a Vojtina Játszószínházában.",
-    "en": "Christmas Nativity puppet play with traditional songs at the Vojtina playhouse.",
-    "de": "Weihnachtliches Krippen-Puppenspiel mit schönen Liedern im Vojtina-Spieltheater.",
-    "pl": "Świąteczne jasełka lalkowe z pięknymi pieśniami w teatrze Vojtina.",
-    "sk": "Vianočná betlehemská bábková hra s piesňami v divadle Vojtina.",
-    "ro": "Spectacol de Crăciun cu păpuși și colinde la teatrul Vojtina.",
-    "uk": "Різдвяна лялькова вистава-вертеп з гарними піснями в театрі Vojtina."
-   }
-  },
-  {
-   "id": "deb-harom-kivansag",
-   "date": "2026-12-20",
-   "time": "10:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Vojtina Bábszínház, Kálvin téri épület",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-hajdu-peter-a-harom-kivansag-5",
-   "t": {
-    "hu": "A három kívánság – bábszínház (5+)",
-    "en": "The Three Wishes – puppet theatre (5+)",
-    "de": "Die drei Wünsche – Puppentheater (5+)",
-    "pl": "Trzy życzenia – teatr lalek (5+)",
-    "sk": "Tri želania – bábkové divadlo (5+)",
-    "ro": "Cele trei dorințe – teatru de păpuși (5+)",
-    "uk": "Три бажання – ляльковий театр (5+)"
-   },
-   "d": {
-    "hu": "Családi bábelőadás Benedek Elek meséje nyomán, 5 éves kortól, magyar nyelven.",
-    "en": "Family puppet show based on a tale by Elek Benedek, ages 5+, in Hungarian.",
-    "de": "Familien-Puppenspiel nach einem Märchen von Elek Benedek, ab 5 Jahren, auf Ungarisch.",
-    "pl": "Rodzinny spektakl lalkowy według baśni Eleka Benedeka, od 5 lat, po węgiersku.",
-    "sk": "Rodinné bábkové predstavenie podľa rozprávky Eleka Benedeka, od 5 rokov, po maďarsky.",
-    "ro": "Spectacol de păpuși pentru familii după o poveste de Elek Benedek, de la 5 ani, în maghiară.",
-    "uk": "Сімейна лялькова вистава за казкою Елека Бенедека, від 5 років, угорською мовою."
-   }
-  },
-  {
-   "id": "deb-zsoltar",
-   "date": "2026-12-20",
-   "time": "10:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Vojtina Bábszínház, Kálvin téri épület",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-laposi-terka-a-zsoltareneklo-madar-3",
-   "t": {
-    "hu": "A zsoltáréneklő madár – bábszínház (3+)",
-    "en": "The Psalm-singing Bird – puppet theatre (3+)",
-    "de": "Der psalmsingende Vogel – Puppentheater (3+)",
-    "pl": "Ptak śpiewający psalmy – teatr lalek (3+)",
-    "sk": "Vták spievajúci žalmy – bábkové divadlo (3+)",
-    "ro": "Pasărea care cântă psalmi – teatru de păpuși (3+)",
-    "uk": "Птах, що співає псалми – ляльковий театр (3+)"
-   },
-   "d": {
-    "hu": "Klasszikus bábelőadás Benedek Elek meséje nyomán, 3 éves kortól, magyar nyelven.",
-    "en": "Classic puppet show based on a tale by Elek Benedek, ages 3+, in Hungarian.",
-    "de": "Klassisches Puppenspiel nach einem Märchen von Elek Benedek, ab 3 Jahren, auf Ungarisch.",
-    "pl": "Klasyczny spektakl lalkowy według baśni Eleka Benedeka, od 3 lat, po węgiersku.",
-    "sk": "Klasické bábkové predstavenie podľa rozprávky Eleka Benedeka, od 3 rokov, po maďarsky.",
-    "ro": "Spectacol clasic de păpuși după o poveste de Elek Benedek, de la 3 ani, în maghiară.",
-    "uk": "Класична лялькова вистава за казкою Елека Бенедека, від 3 років, угорською мовою."
-   }
-  },
-  {
-   "id": "deb-grincs",
-   "date": "2026-12-20",
-   "time": "10:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "VOKE Egyetértés Művelődési Központ",
-   "ic": "gyerek",
-   "url": "https://debreceniprogramok.com/hu/programok/grincs-aki-elrabolta-a-karacsonyt",
-   "t": {
-    "hu": "Grincs, aki elrabolta a karácsonyt",
-    "en": "The Grinch Who Stole Christmas",
-    "de": "Der Grinch, der Weihnachten stahl",
-    "pl": "Grinch, który ukradł święta",
-    "sk": "Grinch, ktorý ukradol Vianoce",
-    "ro": "Grinch, cel care a furat Crăciunul",
-    "uk": "Ґрінч, який викрав Різдво"
-   },
-   "d": {
-    "hu": "Vidám, szívmelengető gyerekszínházi előadás, magyar nyelven.",
-    "en": "A cheerful, heart-warming children's theatre show, in Hungarian.",
-    "de": "Fröhliches, herzerwärmendes Kindertheater, auf Ungarisch.",
-    "pl": "Wesoły, wzruszający spektakl dla dzieci, po węgiersku.",
-    "sk": "Veselé a srdečné detské divadelné predstavenie, v maďarčine.",
-    "ro": "Spectacol de teatru pentru copii, vesel și emoționant, în limba maghiară.",
-    "uk": "Весела, зворушлива дитяча вистава угорською мовою."
-   }
-  },
-  {
-   "id": "gyertya4",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Halasi Fekete Péter tér",
-   "ic": "naptar",
-   "url": "https://hajduszoboszlo.hu/rendezveny/kozos-adventi-gyertyagyujtas/",
-   "t": {
-    "hu": "Negyedik adventi gyertyagyújtás",
-    "en": "Lighting of the fourth Advent candle",
-    "de": "Entzünden der vierten Adventskerze",
-    "pl": "Zapalenie czwartej świecy adwentowej",
-    "sk": "Zapálenie štvrtej adventnej sviece",
-    "ro": "Aprinderea celei de-a patra lumânări de Advent",
-    "uk": "Запалення четвертої адвентової свічки"
-   },
-   "d": {
-    "hu": "Közös ünnepi gyertyagyújtás a város főterén.",
-    "en": "Shared festive candle lighting on the town's main square.",
-    "de": "Gemeinsames festliches Kerzenanzünden auf dem Hauptplatz.",
-    "pl": "Wspólne świąteczne zapalenie świecy na głównym placu miasta.",
-    "sk": "Spoločné slávnostné zapálenie sviece na hlavnom námestí.",
-    "ro": "Aprindere festivă a lumânării în piața centrală a orașului.",
-    "uk": "Спільне святкове запалення свічки на головній площі міста."
-   }
-  },
-  {
-   "id": "deb-gyertya4",
-   "date": "2026-12-20",
-   "time": "16:30",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér",
-   "ic": "naptar",
-   "url": "https://debreceniprogramok.com/hu/programok/iv-adventi-gyertyagyutjas",
-   "t": {
-    "hu": "Negyedik adventi gyertyagyújtás Debrecenben",
-    "en": "Fourth Advent candle lighting in Debrecen",
-    "de": "Vierte Adventskerze in Debrecen",
-    "pl": "Czwarta świeca adwentowa w Debreczynie",
-    "sk": "Štvrtá adventná svieca v Debrecíne",
-    "ro": "A patra lumânare de Advent la Debrecen",
-    "uk": "Четверта адвентова свічка в Дебрецені"
-   },
-   "d": {
-    "hu": "Közös gyertyagyújtás az adventi színpadon, a Régi Városháza előtt.",
-    "en": "Shared candle lighting on the Advent stage in front of the Old Town Hall.",
-    "de": "Gemeinsames Kerzenanzünden auf der Adventsbühne vor dem Alten Rathaus.",
-    "pl": "Wspólne zapalenie świecy na scenie adwentowej przed Starym Ratuszem.",
-    "sk": "Spoločné zapálenie sviece na adventnom pódiu pred Starou radnicou.",
-    "ro": "Aprindere comună a lumânării pe scena de Advent, în fața Vechii Primării.",
-    "uk": "Спільне запалення свічки на адвентовій сцені перед Старою ратушею."
-   }
-  },
-  {
-   "id": "ref-hangverseny",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Református templom, Kálvin tér 9.",
-   "ic": "zene",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/karacsonyi-hangverseny/",
-   "t": {
-    "hu": "Karácsonyi hangverseny a református templomban",
-    "en": "Christmas concert in the Reformed Church",
-    "de": "Weihnachtskonzert in der reformierten Kirche",
-    "pl": "Koncert bożonarodzeniowy w kościele reformowanym",
-    "sk": "Vianočný koncert v reformovanom kostole",
-    "ro": "Concert de Crăciun în biserica reformată",
-    "uk": "Різдвяний концерт у реформатській церкві"
-   },
-   "d": {
-    "hu": "A Bárdos Lajos Városi és Pedagógus Énekkar ünnepi kórushangversenye. A belépés ingyenes.",
-    "en": "Festive choral concert by the Bárdos Lajos town and teachers' choir. Free admission.",
-    "de": "Festliches Chorkonzert des Bárdos-Lajos-Stadt- und Lehrerchors. Eintritt frei.",
-    "pl": "Świąteczny koncert chóru miejskiego i nauczycielskiego im. Lajosa Bárdosa. Wstęp wolny.",
-    "sk": "Slávnostný zborový koncert mestského a pedagogického zboru Lajosa Bárdosa. Vstup voľný.",
-    "ro": "Concert coral festiv al corului orășenesc și al profesorilor Bárdos Lajos. Intrare liberă.",
-    "uk": "Святковий хоровий концерт міського та педагогічного хору імені Лайоша Бардоша. Вхід вільний."
    }
   },
   {
@@ -934,6 +709,177 @@
     "sk": "Humoristický večer Lászlóa Hadháziho v maďarčine, moderuje László Lovász.",
     "ro": "Seară de umor cu László Hadházi, în maghiară, prezentator László Lovász.",
     "uk": "Гумористичний вечір Ласло Гадгазі угорською мовою, ведучий Ласло Ловас."
+   }
+  },
+  {
+   "id": "csergetes",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Hősök tere",
+   "ic": "naptar",
+   "free": true,
+   "url": "https://hajduszoboszlo.hu/rendezveny/oevbucsuztato-szilveszteri-csergetes/",
+   "t": {
+    "hu": "Óévbúcsúztató szilveszteri csergetés",
+    "en": "New Year's Eve 'csergetés' – farewell to the old year",
+    "de": "Silvester-„Csergetés“ – Abschied vom alten Jahr",
+    "pl": "Sylwestrowy „csergetés” – pożegnanie starego roku",
+    "sk": "Silvestrovský „csergetés“ – rozlúčka so starým rokom",
+    "ro": "„Csergetés” de Revelion – rămas-bun de la anul vechi",
+    "uk": "Новорічний «черґетеш» – проводи старого року"
+   },
+   "d": {
+    "hu": "Hagyományos kolompolás 17 órakor, tűzijáték 17:45-kor, utána retró koncertek a főtéren.",
+    "en": "Traditional cowbell ringing at 17:00, fireworks at 17:45, followed by retro concerts on the main square.",
+    "de": "Traditionelles Glockenläuten um 17 Uhr, Feuerwerk um 17:45, danach Retro-Konzerte auf dem Hauptplatz.",
+    "pl": "Tradycyjne dzwonienie dzwonkami o 17:00, pokaz sztucznych ogni o 17:45, potem koncerty retro na rynku.",
+    "sk": "Tradičné zvonenie kravskými zvoncami o 17:00, ohňostroj o 17:45, potom retro koncerty na hlavnom námestí.",
+    "ro": "Tradiționalul sunat din tălăngi la ora 17:00, artificii la 17:45, apoi concerte retro în piața centrală.",
+    "uk": "Традиційне калатання дзвіночками о 17:00, феєрверк о 17:45, потім ретро-концерти на головній площі."
+   }
+  },
+  {
+   "id": "deb-lovarda-szilveszter",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Lovarda",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/lovarda-szilveszter-az-1980-as-evek-szilvesztere",
+   "t": {
+    "hu": "Lovarda Szilveszter – az 1980-as évek szilvesztere",
+    "en": "Lovarda New Year's Eve – back to the 1980s",
+    "de": "Silvester in der Lovarda – zurück in die 80er",
+    "pl": "Sylwester w Lovardzie – powrót do lat 80.",
+    "sk": "Silvester v Lovarde – návrat do 80. rokov",
+    "ro": "Revelion la Lovarda – înapoi în anii '80",
+    "uk": "Новий рік у Lovarda – назад у 1980-ті"
+   },
+   "d": {
+    "hu": "Retró szilveszteri est ABBA és Boney M. show-val, svédasztalos vacsorával.",
+    "en": "Retro New Year's Eve with an ABBA and Boney M. show and a buffet dinner.",
+    "de": "Retro-Silvesterabend mit ABBA- und Boney-M.-Show und Buffet.",
+    "pl": "Retro sylwester z pokazem ABBA i Boney M. oraz kolacją w formie bufetu.",
+    "sk": "Retro silvestrovský večer so show ABBA a Boney M. a švédskymi stolmi.",
+    "ro": "Seară retro de Revelion cu show ABBA și Boney M. și cină tip bufet.",
+    "uk": "Ретро-новорічний вечір із шоу ABBA та Boney M. і вечерею-фуршетом."
+   }
+  },
+  {
+   "id": "aqua-szilveszter",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Hungarospa Aqua-Palace Élményfürdő",
+   "ic": "wellness",
+   "free": false,
+   "url": "https://hajduszoboszlo.hu/rendezveny/szilveszter-az-aqua-palace-elmenyfurdoben/",
+   "t": {
+    "hu": "Szilveszteri medenceparty az Aqua-Palace-ban",
+    "en": "New Year's Eve pool party at Aqua-Palace",
+    "de": "Silvester-Poolparty im Aqua-Palace",
+    "pl": "Sylwestrowa impreza basenowa w Aqua-Palace",
+    "sk": "Silvestrovská bazénová párty v Aqua-Palace",
+    "ro": "Petrecere de Revelion la piscină în Aqua-Palace",
+    "uk": "Новорічна вечірка в басейні Aqua-Palace"
+   },
+   "d": {
+    "hu": "Fürdőzés, táncshow, habparty és lézershow 20 órától hajnali 4-ig; felnőtt jegy 29 900 Ft-tól.",
+    "en": "Bathing, dance show, foam party and laser show from 20:00 to 04:00; adult tickets from 29,900 HUF.",
+    "de": "Baden, Tanzshow, Schaumparty und Lasershow von 20 bis 4 Uhr; Erwachsene ab 29 900 HUF.",
+    "pl": "Kąpiel, pokaz taneczny, piana i pokaz laserowy od 20:00 do 4:00; bilet dla dorosłych od 29 900 HUF.",
+    "sk": "Kúpanie, tanečná show, penová párty a laserová show od 20:00 do 4:00; dospelí od 29 900 HUF.",
+    "ro": "Baie, spectacol de dans, petrecere cu spumă și show laser între 20:00 și 04:00; adulți de la 29 900 HUF.",
+    "uk": "Купання, танцювальне шоу, пінна вечірка та лазерне шоу з 20:00 до 04:00; дорослий квиток від 29 900 HUF."
+   }
+  },
+  {
+   "id": "deb-buek",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kossuth tér",
+   "ic": "zene",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/buek-debrecen",
+   "t": {
+    "hu": "BÚÉK Debrecen – szilveszteri utcabál",
+    "en": "BÚÉK Debrecen – New Year's Eve street party",
+    "de": "BÚÉK Debrecen – Silvester-Straßenfest",
+    "pl": "BÚÉK Debrecen – sylwestrowa zabawa uliczna",
+    "sk": "BÚÉK Debrecen – silvestrovská pouličná zábava",
+    "ro": "BÚÉK Debrecen – bal stradal de Revelion",
+    "uk": "BÚÉK Debrecen – новорічне вуличне свято"
+   },
+   "d": {
+    "hu": "Ingyenes szabadtéri utcabál az Abrakazabrával és DJ-kkel, éjféli koccintással.",
+    "en": "Free open-air street party with the band Abrakazabra and DJs, with a midnight toast.",
+    "de": "Kostenloses Straßenfest unter freiem Himmel mit Abrakazabra und DJs, Anstoßen um Mitternacht.",
+    "pl": "Bezpłatna zabawa pod gołym niebem z zespołem Abrakazabra i DJ-ami, toast o północy.",
+    "sk": "Bezplatná pouličná zábava pod holým nebom so skupinou Abrakazabra a DJ-mi, prípitok o polnoci.",
+    "ro": "Bal stradal gratuit în aer liber cu trupa Abrakazabra și DJ, toast la miezul nopții.",
+    "uk": "Безкоштовне вуличне свято просто неба з гуртом Abrakazabra та діджеями, тост опівночі."
+   }
+  },
+  {
+   "id": "nyh-utcabal",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Kossuth tér",
+   "ic": "zene",
+   "url": "https://www.nyiregyhaza.hu/post/szilveszteri-utcabal-kozosen-bucsuztatja-az-oevet-nyiregyhaza-2026-12-14",
+   "t": {
+    "hu": "Szilveszteri utcabál Nyíregyházán",
+    "en": "New Year's Eve street party in Nyíregyháza",
+    "de": "Silvester-Straßenfest in Nyíregyháza",
+    "pl": "Sylwestrowa zabawa uliczna w Nyíregyházie",
+    "sk": "Silvestrovská pouličná zábava v Nyíregyháze",
+    "ro": "Bal stradal de Revelion la Nyíregyháza",
+    "uk": "Новорічне вуличне свято в Ньїредьгазі"
+   },
+   "d": {
+    "hu": "Szabadtéri zenés-táncos óévbúcsúztató a főtéren a Mentha Projecttel és Pető Sanyival.",
+    "en": "Open-air music and dancing on the main square with Mentha Project and Pető Sanyi.",
+    "de": "Musik und Tanz unter freiem Himmel auf dem Hauptplatz mit Mentha Project und Pető Sanyi.",
+    "pl": "Muzyka i taniec pod gołym niebem na rynku z Mentha Project i Pető Sanyim.",
+    "sk": "Hudba a tanec pod holým nebom na hlavnom námestí s Mentha Project a Pető Sanyim.",
+    "ro": "Muzică și dans în aer liber în piața centrală cu Mentha Project și Pető Sanyi.",
+    "uk": "Музика й танці просто неба на головній площі з Mentha Project і Pető Sanyi."
+   }
+  },
+  {
+   "id": "nyh-legenybucsu",
+   "date": "2026-12-31",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Móricz Zsigmond Színház, Nagyszínpad",
+   "ic": "info",
+   "url": "https://www.programturizmus.hu/ajanlat-moricz-zsigmond-szinhaz-szilveszter.html",
+   "t": {
+    "hu": "Legénybúcsú – szilveszteri előadás",
+    "en": "Legénybúcsú (Stag Night) – New Year's Eve performance",
+    "de": "Legénybúcsú (Junggesellenabschied) – Silvestervorstellung",
+    "pl": "Legénybúcsú (Wieczór kawalerski) – spektakl sylwestrowy",
+    "sk": "Legénybúcsú (Rozlúčka so slobodou) – silvestrovské predstavenie",
+    "ro": "Legénybúcsú (Burlăcia) – spectacol de Revelion",
+    "uk": "Legénybúcsú (Парубоцька вечірка) – новорічна вистава"
+   },
+   "d": {
+    "hu": "Szilveszteri színházi előadás a Móricz Zsigmond Színház nagyszínpadán, magyar nyelven.",
+    "en": "New Year's Eve theatre performance on the main stage of the Móricz Zsigmond Theatre, in Hungarian.",
+    "de": "Silvester-Theatervorstellung auf der Hauptbühne des Móricz-Zsigmond-Theaters, auf Ungarisch.",
+    "pl": "Sylwestrowy spektakl na dużej scenie Teatru im. Zsigmonda Móricza, w języku węgierskim.",
+    "sk": "Silvestrovské divadelné predstavenie na veľkej scéne Divadla Zsigmonda Móricza, v maďarčine.",
+    "ro": "Spectacol de teatru de Revelion pe scena mare a Teatrului Móricz Zsigmond, în limba maghiară.",
+    "uk": "Новорічна вистава на великій сцені Театру імені Жиґмонда Моріца, угорською мовою."
    }
   }
  ]
