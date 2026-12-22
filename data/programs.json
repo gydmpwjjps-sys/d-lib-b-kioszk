@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T05:39",
- "from": "2026-12-21",
- "to": "2026-12-31",
+ "updated": "2026-12-22T05:39",
+ "from": "2026-12-22",
+ "to": "2027-01-01",
  "events": [
   {
    "id": "deb-advent",
@@ -143,35 +143,6 @@
     "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
-   }
-  },
-  {
-   "id": "deb-demjen80",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "free": false,
-   "url": "https://debreceniprogramok.com/hu/programok/demjen-80-a-szuletesnap",
-   "t": {
-    "hu": "Demjén 80 – A születésnap",
-    "en": "Demjén 80 – The Birthday Concert",
-    "de": "Demjén 80 – Das Geburtstagskonzert",
-    "pl": "Demjén 80 – Koncert urodzinowy",
-    "sk": "Demjén 80 – Narodeninový koncert",
-    "ro": "Demjén 80 – Concertul aniversar",
-    "uk": "Demjén 80 – Концерт до дня народження"
-   },
-   "d": {
-    "hu": "Demjén Ferenc születésnapi koncertje 80. születésnapja napján, ismert dalaival.",
-    "en": "Ferenc Demjén's concert on his 80th birthday, featuring his well-known songs.",
-    "de": "Konzert von Ferenc Demjén an seinem 80. Geburtstag mit seinen bekannten Liedern.",
-    "pl": "Koncert Ferenca Demjéna w dniu jego 80. urodzin, z jego znanymi przebojami.",
-    "sk": "Koncert Ferenca Demjéna v deň jeho 80. narodenín s jeho známymi piesňami.",
-    "ro": "Concertul lui Ferenc Demjén chiar de ziua sa de 80 de ani, cu piesele sale cunoscute.",
-    "uk": "Концерт Ференца Дем'єна в день його 80-річчя з відомими піснями."
    }
   },
   {
@@ -427,6 +398,64 @@
     "sk": "Živý koncert medzi sviatkami v Rock Cafe.",
     "ro": "Concert live între sărbători, la Rock Cafe.",
     "uk": "Живий концерт між святами в Rock Cafe."
+   }
+  },
+  {
+   "id": "deb-harom-kivansag",
+   "date": "2026-12-28",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-hajdu-peter-a-harom-kivansag-5",
+   "t": {
+    "hu": "A három kívánság – bábelőadás (5+)",
+    "en": "The Three Wishes – puppet show (5+)",
+    "de": "Die drei Wünsche – Puppentheater (5+)",
+    "pl": "Trzy życzenia – przedstawienie lalkowe (5+)",
+    "sk": "Tri želania – bábkové predstavenie (5+)",
+    "ro": "Cele trei dorințe – spectacol de păpuși (5+)",
+    "uk": "Три бажання – ляльковий виступ (5+)"
+   },
+   "d": {
+    "hu": "Benedek Elek meséjén alapuló családi bábelőadás 5 éves kortól, magyar nyelven.",
+    "en": "Family puppet show based on a tale by Elek Benedek, ages 5+, in Hungarian.",
+    "de": "Familien-Puppentheater nach einem Märchen von Elek Benedek, ab 5 Jahren, auf Ungarisch.",
+    "pl": "Rodzinne przedstawienie lalkowe według baśni Eleka Benedeka, od 5 lat, po węgiersku.",
+    "sk": "Rodinné bábkové predstavenie podľa rozprávky Eleka Benedeka, od 5 rokov, po maďarsky.",
+    "ro": "Spectacol de păpuși pentru familie după un basm de Elek Benedek, de la 5 ani, în maghiară.",
+    "uk": "Сімейна лялькова вистава за казкою Елека Бенедека, від 5 років, угорською мовою."
+   }
+  },
+  {
+   "id": "deb-zsoltarenekelo-madar",
+   "date": "2026-12-28",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/benedek-elek-laposi-terka-a-zsoltareneklo-madar-3",
+   "t": {
+    "hu": "A zsoltáréneklő madár – bábelőadás (3+)",
+    "en": "The Psalm-Singing Bird – puppet show (3+)",
+    "de": "Der psalmensingende Vogel – Puppentheater (3+)",
+    "pl": "Ptak śpiewający psalmy – przedstawienie lalkowe (3+)",
+    "sk": "Vták spievajúci žalmy – bábkové predstavenie (3+)",
+    "ro": "Pasărea care cântă psalmi – spectacol de păpuși (3+)",
+    "uk": "Птах, що співає псалми – ляльковий виступ (3+)"
+   },
+   "d": {
+    "hu": "Klasszikus bábszínházi mese Benedek Elek nyomán, 3 éves kortól, magyar nyelven.",
+    "en": "A classic puppet theatre tale after Elek Benedek, ages 3+, in Hungarian.",
+    "de": "Klassisches Puppentheater-Märchen nach Elek Benedek, ab 3 Jahren, auf Ungarisch.",
+    "pl": "Klasyczna baśń lalkowa według Eleka Benedeka, od 3 lat, po węgiersku.",
+    "sk": "Klasická bábková rozprávka podľa Eleka Benedeka, od 3 rokov, po maďarsky.",
+    "ro": "Poveste clasică de teatru de păpuși după Elek Benedek, de la 3 ani, în maghiară.",
+    "uk": "Класична лялькова казка за Елеком Бенедеком, від 3 років, угорською мовою."
    }
   },
   {
@@ -880,6 +909,64 @@
     "sk": "Silvestrovské divadelné predstavenie na veľkej scéne Divadla Zsigmonda Móricza, v maďarčine.",
     "ro": "Spectacol de teatru de Revelion pe scena mare a Teatrului Móricz Zsigmond, în limba maghiară.",
     "uk": "Новорічна вистава на великій сцені Театру імені Жиґмонда Моріца, угорською мовою."
+   }
+  },
+  {
+   "id": "deb-kodaly-ujevi",
+   "date": "2027-01-01",
+   "time": "16:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "free": true,
+   "url": "https://debreceniprogramok.com/hu/programok/a-kodaly-filharmonia-ujevi-koncertje",
+   "t": {
+    "hu": "A Kodály Filharmónia újévi koncertje",
+    "en": "Kodály Philharmonic New Year's Concert",
+    "de": "Neujahrskonzert der Kodály Philharmonie",
+    "pl": "Noworoczny koncert Filharmonii Kodálya",
+    "sk": "Novoročný koncert Kodályovej filharmónie",
+    "ro": "Concertul de Anul Nou al Filarmonicii Kodály",
+    "uk": "Новорічний концерт Філармонії Кодая"
+   },
+   "d": {
+    "hu": "Ünnepi orgona-, kórus- és rézfúvós hangverseny a Nagytemplomban, a belépés díjtalan.",
+    "en": "Festive organ, choir and brass concert in the Great Church; admission is free.",
+    "de": "Festliches Orgel-, Chor- und Blechbläserkonzert in der Großen Kirche, Eintritt frei.",
+    "pl": "Uroczysty koncert organowy, chóralny i dęty w Wielkim Kościele, wstęp wolny.",
+    "sk": "Slávnostný organový, zborový a dychový koncert vo Veľkom kostole, vstup voľný.",
+    "ro": "Concert festiv de orgă, cor și alămuri în Marea Biserică; intrarea este gratuită.",
+    "uk": "Святковий концерт органа, хору й духових у Великій церкві, вхід вільний."
+   }
+  },
+  {
+   "id": "nyh-ujevi-koncert",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Continental Aréna",
+   "ic": "zene",
+   "free": false,
+   "url": "https://www.nyiregyhaza.hu/post/evkezdes-muzsikaval-harminckilencedik-alkalommal-csendul-fel-az-ujevi-koncert-2026-12-02",
+   "t": {
+    "hu": "39. újévi koncert – Szabolcsi Koncert Fúvószenekar",
+    "en": "39th New Year's Concert – Szabolcs Concert Wind Band",
+    "de": "39. Neujahrskonzert – Szabolcsi Koncert Fúvószenekar",
+    "pl": "39. Koncert Noworoczny – Szabolcsi Koncert Fúvószenekar",
+    "sk": "39. novoročný koncert – Szabolcsi Koncert Fúvószenekar",
+    "ro": "Al 39-lea concert de Anul Nou – Szabolcsi Koncert Fúvószenekar",
+    "uk": "39-й новорічний концерт – Szabolcsi Koncert Fúvószenekar"
+   },
+   "d": {
+    "hu": "Fúvószenei hangverseny majorette csoportokkal; jegy 2000 Ft, 14 éves kor alatt ingyenes.",
+    "en": "Wind band concert with majorette groups; tickets 2,000 HUF, free under 14.",
+    "de": "Blasmusikkonzert mit Majorettengruppen; Eintritt 2000 Ft, unter 14 Jahren frei.",
+    "pl": "Koncert orkiestry dętej z mażoretkami; bilet 2000 Ft, do 14 lat bezpłatnie.",
+    "sk": "Koncert dychovej hudby s mažoretkami; vstupné 2000 Ft, do 14 rokov zdarma.",
+    "ro": "Concert de fanfară cu majorete; bilet 2000 Ft, gratuit sub 14 ani.",
+    "uk": "Концерт духового оркестру з мажоретками; квиток 2000 Ft, до 14 років безкоштовно."
    }
   }
  ]

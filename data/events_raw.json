@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T04:37",
- "from": "2026-12-21",
- "to": "2026-12-31",
+ "generated": "2026-12-22T04:38",
+ "from": "2026-12-22",
+ "to": "2027-01-01",
  "events": [
   {
    "date": "2026-11-20",
@@ -108,37 +108,6 @@
    "url": "https://www.programturizmus.hu/ajanlat-sostoi-muzeumfalu-programok.html",
    "source": "programturizmus.hu",
    "km": 70
-  },
-  {
-   "date": "2026-12-21",
-   "end": null,
-   "time": "08:00",
-   "until": "12:00",
-   "title": "Városmajori Művelődési Ház Nyíregyháza 2026 - Programok, események",
-   "place": null,
-   "city": "Nyíregyháza",
-   "cat": null,
-   "free": false,
-   "details": "",
-   "url": "https://www.programturizmus.hu/ajanlat-varosmajori-muvelodesi-haz-nyiregyhaza.html",
-   "source": "programturizmus.hu",
-   "km": 70
-  },
-  {
-   "date": "2026-12-21",
-   "end": null,
-   "time": "19:00",
-   "until": null,
-   "title": "Demjén 80 - A születésnap!",
-   "place": "Kölcsey Központ",
-   "city": "Debrecen",
-   "cat": "művészet, zene, buli",
-   "free": false,
-   "price": null,
-   "details": "Kedves Barátaim és mindazok, akik szeretitek a dalaimat! Nem titok, hogy ez évben ünneplem a 80. születésnapomat, amelyet nem csak szűk körben, hanem Veletek közösen is szeretnék megünnepelni. Szeretném, ha ez a kerek évfordulós koncert azonban több lenne, mint egy koncert a sok közül! Legyen ez egy laza, oldott hangulatú születésnapi buli, ahol akár fel lehet állni a székekről, lehet táncolni, szerelemvonatozni\" – ha van rá hely - nosztalgiázni, egyszóval önfeledten élvezni mindent ebből a 80 évből - annak terméséből – mindazt, amit valamilyen formában együtt megéltünk! Külön öröm és megtiszteltetés számomra, hogy Debrecenben épp a születésnapomon, december 21-én léphetek fel és találkozhatok Veletek a Kölcsey Központban. \"És fújjuk a dalt...\" Demjén Ferenc",
-   "url": "https://debreceniprogramok.com/hu/programok/demjen-80-a-szuletesnap",
-   "source": "debreceniprogramok.com",
-   "km": 20
   },
   {
    "date": "2026-12-23",
@@ -713,6 +682,22 @@
    "url": "https://www.programturizmus.hu/ajanlat-moricz-zsigmond-szinhaz-szilveszter.html",
    "source": "programturizmus.hu",
    "km": 70
+  },
+  {
+   "date": "2027-01-01",
+   "end": null,
+   "time": "16:00",
+   "until": null,
+   "title": "A Kodály Filharmónia Újévi koncertje",
+   "place": "Református Nagytemplom",
+   "city": "Debrecen",
+   "cat": "művészet, zene, ingyenes",
+   "free": true,
+   "price": null,
+   "details": "Közreműködik: • Somogyi-Tóth Dániel – orgona • Bicskey Gábor – oboa • Szőnyi Levente Donát – trombita • Kodály Filharmonikusok rézfúvós együttese • Kodály Kórus (karigazgató: Kocsis-Holper Zoltán) Műsor: Kodály: Újesztendőt köszöntő Mendelssohn: 43. zsoltár (Richte mich, Gott) Mendelssohn: Am Neujahrstage, MWV B 44 (op. 79, no. 2) Schütz: Die Himmel erzählen die Ehre Gottes, SWV 386 Bach: g-moll fantázia és fúga BWV 542 Marcello: d-moll oboaverseny – adagio Byrd: Sing joyfully Orbán: 126. Zsoltár Tóth: O salutaris hostia Vulc: O Sapientia G.F. Telemann: Trois marches héroïques TWV 50 Bach: Jesus bleibet meine Freude – BWV 147 Vezényel: Benczédi Hunor és Tóth-Bartók Dániel A BELÉPÉS DÍJTALAN!",
+   "url": "https://debreceniprogramok.com/hu/programok/a-kodaly-filharmonia-ujevi-koncertje",
+   "source": "debreceniprogramok.com",
+   "km": 20
   }
  ]
 }
