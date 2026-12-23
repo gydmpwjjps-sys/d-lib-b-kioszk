@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T04:38",
- "from": "2026-12-22",
- "to": "2027-01-01",
+ "generated": "2026-12-23T04:37",
+ "from": "2026-12-23",
+ "to": "2027-01-02",
  "events": [
   {
    "date": "2026-11-20",
@@ -202,6 +202,21 @@
    "url": "https://debreceniprogramok.com/hu/programok/kokeny-attila-rakonczai-viktor-karacsonyi-nagykoncert",
    "source": "debreceniprogramok.com",
    "km": 20
+  },
+  {
+   "date": "2026-12-27",
+   "end": null,
+   "time": "20:00",
+   "until": null,
+   "title": "LMEN PRALA Live - a Rock Caféban",
+   "place": "Rock Cafe",
+   "city": "Hajdúszoboszló",
+   "cat": "Belépődíjas, Helyi",
+   "free": false,
+   "details": "Lmen Prala-koncert a hajdúszoboszlói Rock Caféban\nAz ünnepi időszakban lendületes zenei program várja a rockzene kedvelőit Hajdúszoboszlón. Az előadó különleges koncerttel készül a Rock Caféban, ahol az élő zene és a fergeteges hangulat garantálja a kikapcsolódást.\nA koncert remek alkalmat kínál arra, hogy az ünnepi pihenést egy mozgalmas, zenés estével egészítsék ki a látogatók.\nA szervezők javasolják a belépőjegyek előzetes megvásárlását.\nHelyszín: Rock Cafe, Hajdúszoboszló\nJegyvásárlás:\nhttps://cooltix.hu/event/6ae2507c74609613f845ef15\nÉlvezze az élő zene varázsát és a koncertélményt Hajdúszoboszlón!",
+   "url": "https://hajduszoboszlo.hu/rendezveny/lmen-prala-live-a-rock-cafeban/",
+   "source": "hajduszoboszlo.hu",
+   "km": 0
   },
   {
    "date": "2026-12-27",
