@@ -26,6 +26,7 @@ const HELYEK = [
  {id:"fodraszat",ala:1,kicsi:1,ut:[...UT_CLASSIC,[63.4,32.8],[63.4,37]],t:[[[62.75,35.2],[64.3,35.2],[64.3,45.6],[59.8,45.6],[59.8,42.3],[62.1,42.3],[62.1,41],[60.9,41],[60.9,38.7],[62.75,38.7]]]},
  {id:"kozmetika",ala:1,kicsi:1,ut:[...UT_SUPERIOR,[27.9,36.7],[27.9,47.6]],t:[rect(26.4,46.5,29.4,50.1)]},
  {id:"pedikur",ala:1,kicsi:1,ut:[...UT_SUPERIOR,[37.7,36.7],[37.7,39.6]],t:[rect(37.3,38.7,40.5,41.4)]},
+ {id:"furdo",ut:[ITT,[78.6,31.6],[78.6,18.6],[87,18.6],[87,11.6],[113,11.6],[113,7],[140,7],[140,4.9]],t:[rect(138.4,3.5,141.6,4.9)]},
  {id:"konferencia",ut:[...UT_ETTEREM,[111,22.8],[127.5,22.8],[127.5,20.4]],t:[rect(119.6,10.3,155.4,21.9)]}
 ];
 const LOBBY = [[77.2,23.4],[83.2,23.4],[83.2,29.6],[88,29.6],[88,34],[65.4,34],[65.4,31.4],[77.2,31.4]];
@@ -48,6 +49,9 @@ const UZEMI = [
  rect(101.9,16.9,109.3,21.3), rect(101.9,32.3,109.4,36), rect(122.8,24,160.5,35.3), rect(122.8,37.6,160.5,43.7),
  rect(155.8,10.2,160.5,23.8), rect(115.5,40,119.5,42.4)
 ];
+/* ---- a hátsó udvar és a telekhatár (a Retro Bár falának vonalában), benne a kapu a HungaroSpa felé ---- */
+const UDVAR = [[85.1,10.6],[110.6,10.6],[110.6,4.2],[160.7,4.2],[160.7,10],[119,10],[119,12.6],[109.4,12.6],[109.4,16.7],[88,16.7],[88,29.5],[83.5,29.5],[83.5,14.5],[85.1,14.5]];
+const KERITES = [[110.6,138.4],[141.6,160.7]], HATAR = 4.2;
 /* ---- liftaknák: a fülkék területe és a szárny tetejénél kicsit magasabb felső szint ---- */
 const LIFTEK = [
  {t:rect(21.5,36.1,23.2,37.8),m:20.9}, {t:rect(21.5,38,23.2,39.6),m:20.9},      // Superior
@@ -78,6 +82,10 @@ const padlo = anyag(0x4a383a,1);
 TOMBOK.forEach(p => M.add(test(alak(p),.5,-.52,padlo)));
 const korv = []; TOMBOK.forEach(p => kontur(p,0,3.5,korv)); M.add(vonal(korv,KREM,.2));
 const uz = []; UZEMI.forEach(p => kontur(p,.04,2.6,uz)); M.add(vonal(uz,KREM,.34));
+
+M.add(test(alak(UDVAR),.1,-.3,anyag(0x5d6b4a,.45)));
+const ker = []; KERITES.forEach(k => { const a=k[0]-OX,b=k[1]-OX,z=HATAR-OY; ker.push(a,0,z,b,0,z,a,1.6,z,b,1.6,z); for(let i=0,n=Math.round((b-a)/2.4);i<=n;i++){ const x=a+(b-a)*i/n; ker.push(x,0,z,x,1.6,z); } }); M.add(vonal(ker,KREM,.5));
+{ const kapu = anyag(KREM,1); [[138.2,138.6,0,3],[141.4,141.8,0,3],[138.2,141.8,3,.4]].forEach(k => M.add(test(alak(rect(k[0],HATAR-.2,k[1],HATAR+.2)),k[3],k[2],kapu))); }
 
 const falak = WALLS.map(w => { const pt = a => { const r=[]; for(let i=0;i<a.length;i+=2) r.push([a[i],a[i+1]]); return r; };
   const s = alak(pt(w[0])); s.holes = w.slice(1).map(h => alak(pt(h))); return s; });
