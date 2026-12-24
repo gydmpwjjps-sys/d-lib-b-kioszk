@@ -1,65 +1,8 @@
 {
- "updated": "2026-12-23T05:39",
- "from": "2026-12-23",
- "to": "2027-01-02",
+ "updated": "2026-12-24T05:39",
+ "from": "2026-12-24",
+ "to": "2027-01-03",
  "events": [
-  {
-   "id": "deb-advent",
-   "date": "2026-11-20",
-   "end": "2026-12-23",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér",
-   "ic": "naptar",
-   "url": "https://www.programturizmus.hu/ajanlat-debreceni-adventi-vasar.html",
-   "t": {
-    "hu": "Debreceni Advent – adventi vásár",
-    "en": "Debrecen Advent – Christmas market",
-    "de": "Advent in Debrecen – Weihnachtsmarkt",
-    "pl": "Adwent w Debreczynie – jarmark świąteczny",
-    "sk": "Advent v Debrecíne – vianočné trhy",
-    "ro": "Advent la Debrecen – târg de Crăciun",
-    "uk": "Адвент у Дебрецені – різдвяний ярмарок"
-   },
-   "d": {
-    "hu": "Ünnepi vásár, forralt bor és koncertek a belvárosban.",
-    "en": "Festive market, mulled wine and concerts in the city centre.",
-    "de": "Festlicher Markt, Glühwein und Konzerte in der Innenstadt.",
-    "pl": "Świąteczny jarmark, grzane wino i koncerty w centrum.",
-    "sk": "Sviatočné trhy, varené víno a koncerty v centre.",
-    "ro": "Târg festiv, vin fiert și concerte în centru.",
-    "uk": "Святковий ярмарок, глінтвейн і концерти в центрі міста."
-   }
-  },
-  {
-   "id": "deb-meseosveny",
-   "date": "2026-11-20",
-   "end": "2026-12-23",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér",
-   "ic": "gyerek",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-meseosveny",
-   "t": {
-    "hu": "Adventi Meseösvény",
-    "en": "Advent Fairy-tale Trail",
-    "de": "Advent-Märchenpfad",
-    "pl": "Adwentowa ścieżka bajek",
-    "sk": "Adventný rozprávkový chodník",
-    "ro": "Poteca de povești de Advent",
-    "uk": "Адвентська казкова стежка"
-   },
-   "d": {
-    "hu": "Ingyenes mesés sétaút a belvárosban Fahéj és Gyömbér manókkal.",
-    "en": "Free fairy-tale walk in the city centre with the elves Cinnamon and Ginger.",
-    "de": "Kostenloser Märchenspaziergang in der Innenstadt mit den Wichteln Zimt und Ingwer.",
-    "pl": "Bezpłatny bajkowy spacer po centrum z elfami Cynamonem i Imbirem.",
-    "sk": "Bezplatná rozprávková prechádzka centrom so škriatkami Škoricou a Zázvorom.",
-    "ro": "Plimbare gratuită de poveste prin centru, cu spiridușii Scorțișoară și Ghimbir.",
-    "uk": "Безкоштовна казкова прогулянка центром з ельфами Корицею та Імбирем."
-   }
-  },
   {
    "id": "nyh-forgatag",
    "date": "2026-11-29",
@@ -143,62 +86,6 @@
     "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
-   }
-  },
-  {
-   "id": "laar-andras",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Stage Underground Music Club",
-   "ic": "zene",
-   "free": false,
-   "url": "https://hajduszoboszlo.hu/rendezveny/laar-andras-onallo-zenei-estje-a-zene-es-a-humor-talalkozasa/",
-   "t": {
-    "hu": "Laár András önálló zenei estje",
-    "en": "András Laár – solo music evening",
-    "de": "András Laár – Solo-Musikabend",
-    "pl": "András Laár – recital muzyczny",
-    "sk": "András Laár – sólový hudobný večer",
-    "ro": "András Laár – seară muzicală solo",
-    "uk": "Андраш Лаар – сольний музичний вечір"
-   },
-   "d": {
-    "hu": "Karácsonyváró zene és humor; elővételben 4000 Ft, a helyszínen 5000 Ft.",
-    "en": "Pre-Christmas music and humour, in Hungarian; advance ticket 4,000 HUF, at the door 5,000 HUF.",
-    "de": "Vorweihnachtliche Musik und Humor, auf Ungarisch; Vorverkauf 4.000 HUF, Abendkasse 5.000 HUF.",
-    "pl": "Przedświąteczna muzyka i humor, po węgiersku; w przedsprzedaży 4000 HUF, na miejscu 5000 HUF.",
-    "sk": "Predvianočná hudba a humor, v maďarčine; v predpredaji 4 000 HUF, na mieste 5 000 HUF.",
-    "ro": "Muzică și umor înainte de Crăciun, în maghiară; bilet în avans 4.000 HUF, la intrare 5.000 HUF.",
-    "uk": "Передріздвяна музика й гумор угорською; квиток заздалегідь 4000 HUF, на місці 5000 HUF."
-   }
-  },
-  {
-   "id": "number-of-the-east",
-   "date": "2026-12-23",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
-   "t": {
-    "hu": "Number Of The East – Iron Maiden és Black Sabbath tribute",
-    "en": "Number Of The East – Iron Maiden and Black Sabbath tribute",
-    "de": "Number Of The East – Iron-Maiden- und Black-Sabbath-Tribute",
-    "pl": "Number Of The East – tribute Iron Maiden i Black Sabbath",
-    "sk": "Number Of The East – tribute Iron Maiden a Black Sabbath",
-    "ro": "Number Of The East – tribut Iron Maiden și Black Sabbath",
-    "uk": "Number Of The East – триб'ют Iron Maiden і Black Sabbath"
-   },
-   "d": {
-    "hu": "Két tribute zenekar rockkoncertje a Rock Cafe-ban.",
-    "en": "Rock concert by two tribute bands at the Rock Cafe.",
-    "de": "Rockkonzert zweier Tribute-Bands im Rock Cafe.",
-    "pl": "Koncert rockowy dwóch zespołów tribute w Rock Cafe.",
-    "sk": "Rockový koncert dvoch tribute kapiel v Rock Cafe.",
-    "ro": "Concert rock cu două trupe tribut la Rock Cafe.",
-    "uk": "Рок-концерт двох триб'ют-гуртів у Rock Cafe."
    }
   },
   {
@@ -347,6 +234,35 @@
    }
   },
   {
+   "id": "lmen-prala",
+   "date": "2026-12-27",
+   "city": "Hajdúszoboszló",
+   "km": 0,
+   "place": "Rock Cafe",
+   "ic": "zene",
+   "url": "https://hajduszoboszlo.hu/rendezveny/lmen-prala-live-a-rock-cafeban/",
+   "t": {
+    "hu": "Lmen Prala – élő koncert",
+    "en": "Lmen Prala – live concert",
+    "de": "Lmen Prala – Live-Konzert",
+    "pl": "Lmen Prala – koncert na żywo",
+    "sk": "Lmen Prala – živý koncert",
+    "ro": "Lmen Prala – concert live",
+    "uk": "Lmen Prala – живий концерт"
+   },
+   "d": {
+    "hu": "Ünnepek közti élő rockkoncert a Rock Cafe-ban, jegy elővételben javasolt.",
+    "en": "A live rock concert between the holidays at the Rock Cafe; advance tickets recommended.",
+    "de": "Live-Rockkonzert zwischen den Feiertagen im Rock Cafe, Vorverkauf empfohlen.",
+    "pl": "Koncert rockowy na żywo między świętami w Rock Cafe, zalecany zakup biletów w przedsprzedaży.",
+    "sk": "Živý rockový koncert medzi sviatkami v Rock Cafe, odporúča sa predpredaj vstupeniek.",
+    "ro": "Concert rock live între sărbători, la Rock Cafe; se recomandă bilete în avans.",
+    "uk": "Живий рок-концерт між святами в Rock Cafe, радимо придбати квитки заздалегідь."
+   },
+   "time": "20:00",
+   "free": false
+  },
+  {
    "id": "deb-allatok-karacsonya",
    "date": "2026-12-27",
    "city": "Debrecen",
@@ -371,33 +287,6 @@
     "sk": "Sviatočný rodinný program v zoo v Debrecíne.",
     "ro": "Program festiv pentru familii la Grădina Zoologică din Debrețin.",
     "uk": "Святкова сімейна програма в Дебреценському зоопарку."
-   }
-  },
-  {
-   "id": "lmen-prala",
-   "date": "2026-12-27",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Rock Cafe",
-   "ic": "zene",
-   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
-   "t": {
-    "hu": "Lmen Prala – élő koncert",
-    "en": "Lmen Prala – live concert",
-    "de": "Lmen Prala – Live-Konzert",
-    "pl": "Lmen Prala – koncert na żywo",
-    "sk": "Lmen Prala – živý koncert",
-    "ro": "Lmen Prala – concert live",
-    "uk": "Lmen Prala – живий концерт"
-   },
-   "d": {
-    "hu": "Ünnepek közti élő koncert a Rock Cafe-ban.",
-    "en": "A live concert between the holidays at the Rock Cafe.",
-    "de": "Live-Konzert zwischen den Feiertagen im Rock Cafe.",
-    "pl": "Koncert na żywo między świętami w Rock Cafe.",
-    "sk": "Živý koncert medzi sviatkami v Rock Cafe.",
-    "ro": "Concert live între sărbători, la Rock Cafe.",
-    "uk": "Живий концерт між святами в Rock Cafe."
    }
   },
   {
@@ -967,6 +856,35 @@
     "sk": "Koncert dychovej hudby s mažoretkami; vstupné 2000 Ft, do 14 rokov zdarma.",
     "ro": "Concert de fanfară cu majorete; bilet 2000 Ft, gratuit sub 14 ani.",
     "uk": "Концерт духового оркестру з мажоретками; квиток 2000 Ft, до 14 років безкоштовно."
+   }
+  },
+  {
+   "id": "deb-iciri-piciri",
+   "date": "2027-01-03",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kossuth utcai épület",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/moricz-zsigmond-upor-laszlo-iciri-piciri-mesek-3",
+   "t": {
+    "hu": "Iciri-piciri mesék – bábelőadás (3+)",
+    "en": "Iciri-piciri mesék (Tiny Tales) – puppet show (3+)",
+    "de": "Iciri-piciri mesék (Winzige Märchen) – Puppenspiel (3+)",
+    "pl": "Iciri-piciri mesék (Malutkie bajki) – spektakl lalkowy (3+)",
+    "sk": "Iciri-piciri mesék (Maličké rozprávky) – bábkové predstavenie (3+)",
+    "ro": "Iciri-piciri mesék (Povești mititele) – spectacol de păpuși (3+)",
+    "uk": "Iciri-piciri mesék (Крихітні казки) – ляльковий виступ (3+)"
+   },
+   "d": {
+    "hu": "Zenés-mesés bábelőadás óvodásoknak Móricz Zsigmond verses meséiből.",
+    "en": "A musical puppet show for preschoolers based on Zsigmond Móricz's rhyming tales.",
+    "de": "Musikalisches Puppenspiel für Kindergartenkinder nach Versmärchen von Zsigmond Móricz.",
+    "pl": "Muzyczny spektakl lalkowy dla przedszkolaków według rymowanych bajek Zsigmonda Móricza.",
+    "sk": "Hudobné bábkové predstavenie pre škôlkarov podľa veršovaných rozprávok Zsigmonda Móricza.",
+    "ro": "Spectacol muzical de păpuși pentru preșcolari, după poveștile în versuri ale lui Zsigmond Móricz.",
+    "uk": "Музична лялькова вистава для дошкільнят за віршованими казками Жиґмонда Моріца."
    }
   }
  ]

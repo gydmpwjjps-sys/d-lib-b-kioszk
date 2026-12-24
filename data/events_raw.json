@@ -1,39 +1,8 @@
 {
- "generated": "2026-12-23T04:37",
- "from": "2026-12-23",
- "to": "2027-01-02",
+ "generated": "2026-12-24T04:37",
+ "from": "2026-12-24",
+ "to": "2027-01-03",
  "events": [
-  {
-   "date": "2026-11-20",
-   "end": "2026-12-23",
-   "time": null,
-   "until": null,
-   "title": "Adventi Meseösvény",
-   "place": "Kossuth tér",
-   "city": "Debrecen",
-   "cat": "fesztivál, ingyenes, szabadtéri",
-   "free": true,
-   "price": null,
-   "details": "🎄✨ Kalandozzatok Fahéjjal és Gyömbérrel a Debreceni Adventi Meseösvényen november 20. és december 23. között! ✨🎄 Egyszer volt, hol nem volt, élt két jó manóbarát, Fahéj és Gyömbér, akik minden évben alig várták a karácsonyt. 🎅 Évről évre izgatottan figyelték, ahogy Debrecen utcáit ünnepi fények ragyogják be, a levegőt finom fahéjas süteményillat tölti meg, és mosolygós emberek járják a fényárban úszó utcákat. Egy decemberi napon különös levelet találtak a postaládájukban… 💌 „Kedves Fahéj és Gyömbér! Debrecen adventi vásárában öt titkos állomás vár rátok. Ha mindegyiket megtaláljátok, megfejtitek a rejtvényeket, és összegyűjtitek a pecséteket, egy kis meglepetésben lesz részetek. Induljatok, és fedezzétek fel a karácsony varázslatát!” 📖 Vajon sikerül Fahéjnak és Gyömbérnek megtalálnia mind az öt állomást? Tartsatok velük, és derítsétek ki! 🗺️ Vegyétek át a mesefüzetet és a térképet a Fest",
-   "url": "https://debreceniprogramok.com/hu/programok/adventi-meseosveny",
-   "source": "debreceniprogramok.com",
-   "km": 20
-  },
-  {
-   "date": "2026-11-20",
-   "end": "2026-12-23",
-   "time": null,
-   "until": null,
-   "title": "Debreceni Advent",
-   "place": null,
-   "city": "Debrecen",
-   "cat": null,
-   "free": false,
-   "details": "",
-   "url": "https://www.programturizmus.hu/ajanlat-debreceni-adventi-vasar.html",
-   "source": "programturizmus.hu",
-   "km": 20
-  },
   {
    "date": "2026-11-29",
    "end": "2027-01-01",
@@ -108,36 +77,6 @@
    "url": "https://www.programturizmus.hu/ajanlat-sostoi-muzeumfalu-programok.html",
    "source": "programturizmus.hu",
    "km": 70
-  },
-  {
-   "date": "2026-12-23",
-   "end": null,
-   "time": "19:00",
-   "until": null,
-   "title": "Laár András önálló zenei estje – A zene és a humor találkozása",
-   "place": "Stage Underground Music Club",
-   "city": "Hajdúszoboszló",
-   "cat": "Belépődíjas, Térségi",
-   "free": false,
-   "details": "Különleges kulturális élmény várja az érdeklődőket Laár András önálló, exkluzív karácsonyváró zenei estjén 2026. december 23-án.\nA Karinthy-gyűrűs humorista, zenész, költő és zeneszerző, a L’art pour l’art Társulat és a KFT zenekar alapító tagja, valamint a legendás Besenyő Pista bácsi megformálója ezúttal a zene és a humor világát ötvözi.\nAz est során a zenei előadás mellett beszélgetésre, dedikálásra és közös fotózkodásra is lehetőség nyílik. A helyszínen könyvvásárlásra is lesz lehetőség, amely akár karácsonyi ajándékötletként is szolgálhat.\nA program különleges kikapcsolódást kínál az élő zene és a humor kedvelőinek az ünnepek előtti időszakban.\nA belépőjegyek korlátozott számban érhetők el, ezért elővételes jegyvásárlás ajánlott. Helyszíni jegyértékesítésre kizárólag a fennmaradó jegyek függvényében kerül sor. A zenei klub jellegéből adódóan az ülőhelyek száma korlátozott, állóhelyek is rendelkezésre állnak.\nA kedvezményes karácsonyi belépőjegy ára 3 500 Ft, korlátozott darabszámban. Az elővételes jegyek 4 000 Ft-ért, a helyszínen pedig 5 000 Ft-ért, készpénzes fizetéssel vásárolhatók meg.\nJegyvásárlás: https://www.tixa.hu/laar-andras-onallo-zenei-estje-20261223",
-   "url": "https://hajduszoboszlo.hu/rendezveny/laar-andras-onallo-zenei-estje-a-zene-es-a-humor-talalkozasa/",
-   "source": "hajduszoboszlo.hu",
-   "km": 0
-  },
-  {
-   "date": "2026-12-23",
-   "end": null,
-   "time": null,
-   "until": null,
-   "title": "Number Of The East – Iron Maiden Tribute + Black Sabbath Tribute koncert",
-   "place": null,
-   "city": "Hajdúszoboszló",
-   "cat": null,
-   "free": false,
-   "details": "",
-   "url": "https://hajduszoboszlo.hu/rendezveny/rock-cafe-december/",
-   "source": "programturizmus.hu",
-   "km": 0
   },
   {
    "date": "2026-12-26",
@@ -711,6 +650,22 @@
    "price": null,
    "details": "Közreműködik: • Somogyi-Tóth Dániel – orgona • Bicskey Gábor – oboa • Szőnyi Levente Donát – trombita • Kodály Filharmonikusok rézfúvós együttese • Kodály Kórus (karigazgató: Kocsis-Holper Zoltán) Műsor: Kodály: Újesztendőt köszöntő Mendelssohn: 43. zsoltár (Richte mich, Gott) Mendelssohn: Am Neujahrstage, MWV B 44 (op. 79, no. 2) Schütz: Die Himmel erzählen die Ehre Gottes, SWV 386 Bach: g-moll fantázia és fúga BWV 542 Marcello: d-moll oboaverseny – adagio Byrd: Sing joyfully Orbán: 126. Zsoltár Tóth: O salutaris hostia Vulc: O Sapientia G.F. Telemann: Trois marches héroïques TWV 50 Bach: Jesus bleibet meine Freude – BWV 147 Vezényel: Benczédi Hunor és Tóth-Bartók Dániel A BELÉPÉS DÍJTALAN!",
    "url": "https://debreceniprogramok.com/hu/programok/a-kodaly-filharmonia-ujevi-koncertje",
+   "source": "debreceniprogramok.com",
+   "km": 20
+  },
+  {
+   "date": "2027-01-03",
+   "end": null,
+   "time": "10:00",
+   "until": null,
+   "title": "Móricz Zsigmond – Upor László: Iciri-piciri mesék (3+)",
+   "place": "Vojtina Bábszínház, Kossuth utcai épület",
+   "city": "Debrecen",
+   "cat": "művészet, színház, irodalom",
+   "free": false,
+   "price": null,
+   "details": "„Hol volt, hol nem volt… Volt egyszer egy iciri-piciri házacska; ott lakott egy iciri-piciri kis macska…” Ugye ismerősek ezek a sorok? Móricz Zsigmond verses meséiből kerekítünk zenés-mesés előadást az óvodások számára. A szereplők természetesen emberi tulajdonságokat mutatnak, így találkozhatunk a bumfordi farkassal és a butuska gidákkal. Kisgatyákat felkötni! Következik egy igazán szerethető kisegér kalandja, és ki tudja… még az is lehet, hogy az út végén a macska odaadja a fityelótya farkincát.",
+   "url": "https://debreceniprogramok.com/hu/programok/moricz-zsigmond-upor-laszlo-iciri-piciri-mesek-3",
    "source": "debreceniprogramok.com",
    "km": 20
   }
