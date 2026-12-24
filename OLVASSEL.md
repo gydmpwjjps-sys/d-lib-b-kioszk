@@ -50,6 +50,6 @@ A program bármilyen felbontásra arányosan méreteződik, de 1920×1080-ra ké
 ## Concierge (3D makettes kezdőképernyő) – próbaváltozat
 - Cím: `…/concierge/` (a mappában: `index.html`, `makett.js`, `walls.js`, `three.min.js`). Az éles kioszk a gyökérben lévő `index.html`, ezt a próbaváltozat nem módosítja.
 - A képek, a `data/` (programok, látnivalók), a `config.js`, a `setup.html`-ben megadott TeamUp adatok és a `version.json` **közösek** a kioszkkal. Ezért a napi programfrissítés itt is megjelenik, és ha a készüléken be van állítva a TeamUp, a foglalás itt is éles.
-- Helyszínek helye a maketten: `makett.js`, `HELYEK` (méterben, az alaprajz szerint). Nevük, helyleírásuk és nyitvatartásuk: `concierge/index.html`, `CT` és `HELY`.
+- Helyszínek helye és a lobbytól oda vezető piros útvonal: `makett.js`, `HELYEK` (`t`: terület, `ut`: az út töréspontjai, méterben, az alaprajz szerint). A liftaknák: `LIFTEK`. Nevük, helyleírásuk és nyitvatartásuk: `concierge/index.html`, `CT` és `HELY`.
 - Ha a kioszk szövegein, árain vagy a foglaláson változtat, a `concierge/index.html`-ben is át kell vezetni.
 - WebGL nélküli készüléken a makett helyén fotó látszik, minden más működik.

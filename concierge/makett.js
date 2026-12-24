@@ -5,29 +5,34 @@ const OX = 80, OY = 29;                       // a modell közepe
 const KREM = 0xf4f1ec, NAP = 0xf0bf42, ARANY = 0xc8a15a;
 const rect = (x0,y0,x1,y1) => [[x0,y0],[x1,y0],[x1,y1],[x0,y1]];
 
-/* ---- szolgáltatások: id, terület(ek); kicsi: a felirata csak kiválasztva látszik ---- */
+/* ---- útvonalak a lobbytól: a folyosók töréspontjai és az ajtók, az alaprajzról ---- */
+const ITT = [80.2,31.6];
+const UT_CLASSIC = [ITT,[78,32.8]], UT_SUPERIOR = [...UT_CLASSIC,[56.9,32.8],[56.9,36.7]], UT_WELLNESS = [...UT_SUPERIOR,[27.9,36.7],[27.9,30.2]];
+const UT_STANDARD = [ITT,[82,31.4]], UT_ETTEREM = [...UT_STANDARD,[111,31.4]];
+
+/* ---- szolgáltatások: id, út a lobbytól, terület(ek); kicsi: a felirata csak kiválasztva látszik; ala: kiválasztva a felirat a hely alá kerül, hogy ne takarja a nyilat ---- */
 const HELYEK = [
- {id:"recepcio",t:[rect(74.4,23,77,29.8)]},
- {id:"mirage",t:[rect(89.8,35.2,99.8,46.6)]},
- {id:"kavezo",t:[rect(89.8,24.8,101.4,32.1)]},
- {id:"etterem",t:[rect(109.7,23.8,122.4,35.2),rect(109.7,12.9,118.9,21.4)]},
- {id:"wellness",t:[rect(23.8,12.9,38.8,31),rect(39.2,9.9,52.3,31)]},
- {id:"masszazs",t:[rect(33.2,31.4,38.2,33.9)]},
- {id:"medi",t:[rect(52.8,9.9,64.8,31)]},
- {id:"jatszohaz",t:[rect(96.5,4.5,110.4,10.3)]},
- {id:"retro",t:[rect(68.4,4.5,94.3,10.3)]},
- {id:"kamilla",t:[rect(29.7,41.7,40.4,47.8)]},
- {id:"konditerem",kicsi:1,t:[rect(53.4,38.3,57.8,45.7)]},
- {id:"kozmetika",kicsi:1,t:[rect(59.9,42.4,64.4,45.7)]},
- {id:"pedikur",kicsi:1,t:[rect(37.3,38.7,40.5,41.4)]},
- {id:"konferencia",t:[rect(119.6,10.3,155.4,21.9)]}
+ {id:"recepcio",ut:[ITT,[77.3,27]],t:[rect(74.4,23,77,29.8)]},
+ {id:"mirage",ala:1,ut:[...UT_STANDARD,[97.1,31.4],[97.1,33.9],[94,33.9],[94,38]],t:[rect(89.8,35.2,99.8,46.6)]},
+ {id:"kavezo",ut:[...UT_STANDARD,[92,31.4],[92,29.6]],t:[rect(89.8,24.8,101.4,32.1)]},
+ {id:"etterem",ut:[...UT_ETTEREM,[113,31.4]],t:[rect(109.7,23.8,122.4,35.2),rect(109.7,12.9,118.9,21.4)]},
+ {id:"wellness",ut:[...UT_WELLNESS,[27.9,29]],t:[rect(23.8,12.9,38.8,31),rect(39.2,9.9,52.3,31)]},
+ {id:"masszazs",ut:[...UT_WELLNESS,[34.6,30.2],[34.6,32.6]],t:[rect(33.2,31.4,38.2,33.9)]},
+ {id:"medi",ut:[...UT_CLASSIC,[60.7,32.8],[60.7,29.5]],t:[rect(52.8,9.9,64.8,31)]},
+ {id:"jatszohaz",ut:[ITT,[78.6,31.6],[78.6,9.7],[98,9.7]],t:[rect(96.5,4.5,110.4,10.3)]},
+ {id:"retro",ut:[ITT,[78.6,31.6],[78.6,9]],t:[rect(68.4,4.5,94.3,10.3)]},
+ {id:"kamilla",ut:[...UT_SUPERIOR,[27.9,36.7],[27.9,44.3],[31.2,44.3]],t:[rect(29.7,41.7,40.4,47.8)]},
+ {id:"konditerem",ala:1,kicsi:1,ut:[...UT_CLASSIC,[56.9,32.8],[56.9,36.5],[55.8,36.5],[55.8,39.6]],t:[rect(53.4,38.3,57.8,45.7)]},
+ {id:"fodraszat",ala:1,kicsi:1,ut:[...UT_CLASSIC,[63.4,32.8],[63.4,37]],t:[[[62.75,35.2],[64.3,35.2],[64.3,45.6],[59.8,45.6],[59.8,42.3],[62.1,42.3],[62.1,41],[60.9,41],[60.9,38.7],[62.75,38.7]]]},
+ {id:"kozmetika",ala:1,kicsi:1,ut:[...UT_SUPERIOR,[27.9,36.7],[27.9,47.6]],t:[rect(26.4,46.5,29.4,50.1)]},
+ {id:"pedikur",ala:1,kicsi:1,ut:[...UT_SUPERIOR,[37.7,36.7],[37.7,39.6]],t:[rect(37.3,38.7,40.5,41.4)]},
+ {id:"konferencia",ut:[...UT_ETTEREM,[111,22.8],[127.5,22.8],[127.5,20.4]],t:[rect(119.6,10.3,155.4,21.9)]}
 ];
 const LOBBY = [[77.2,23.4],[83.2,23.4],[83.2,29.6],[88,29.6],[88,34],[65.4,34],[65.4,31.4],[77.2,31.4]];
-const ITT = [80.2,31.6];
 
 /* ---- a földszint teljes körvonala tömbönként ---- */
 const TOMBOK = [
- rect(3.2,34,40.9,48),
+ rect(3.2,34,40.9,48), rect(26.1,48,29.7,50.2),
  [[5.4,31.2],[5.4,21.5],[11.2,21.5],[11.2,18.6],[17.3,18.6],[17.3,15.6],[23.6,15.6],[23.6,12.6],[39.1,12.6],[39.1,9.6],[52.4,9.6],[52.4,38.1],[40.9,38.1],[40.9,34],[11.2,34],[11.2,31.2]],
  rect(52.4,9.6,65.2,45.9),
  [[65.2,17],[71.3,17],[71.3,22.6],[77.1,22.6],[77.1,16.9],[73.8,16.9],[73.8,10.6],[85.1,10.6],[85.1,14.5],[83.5,14.5],[83.5,29.5],[88,29.5],[88,35],[83.5,35],[83.5,38],[77,38],[77,35],[65.2,35]],
@@ -42,6 +47,12 @@ const UZEMI = [
  rect(20.6,41.8,23.3,48), rect(65.3,17.2,71.2,30.8), rect(73.9,10.8,77.1,16.8), rect(80,10.8,83.4,23.3),
  rect(101.9,16.9,109.3,21.3), rect(101.9,32.3,109.4,36), rect(122.8,24,160.5,35.3), rect(122.8,37.6,160.5,43.7),
  rect(155.8,10.2,160.5,23.8), rect(115.5,40,119.5,42.4)
+];
+/* ---- liftaknák: a fülkék területe és a szárny tetejénél kicsit magasabb felső szint ---- */
+const LIFTEK = [
+ {t:rect(21.5,36.1,23.2,37.8),m:20.9}, {t:rect(21.5,38,23.2,39.6),m:20.9},      // Superior
+ {t:rect(59.7,35.1,61.2,36.9),m:23.4}, {t:rect(61.3,35.1,62.6,36.9),m:23.4},    // Classic
+ {t:rect(98.2,34,100,35.9),m:14.2}                                              // Standard
 ];
 const VIZ = [{r:[31.4,17,35.8,23.6]},{c:[33.6,25.5,2.1]},{c:[30.2,20.2,1.6]},{r:[42.1,14.4,49.4,26.7]}];
 
@@ -130,6 +141,31 @@ const elv = vonal(elek,KREM,.42); torony.add(elv);
 { const g = new THREE.BufferGeometry(); g.setAttribute("position",new THREE.Float32BufferAttribute(negy,3)); torony.add(new THREE.Mesh(g,ABLAK)); }
 const HALV = [[FAL,.13],[ABLAK,.5],[SAV,.2],[elv.material,.42]];
 
+/* ---- liftaknák: a szárnyaknál erősebb, kiválasztáskor is jobban látszanak ---- */
+const AKNA = anyag(KREM,.3), aknaEl = [], aknak = new THREE.Group(); M.add(aknak);
+LIFTEK.forEach(l => { aknak.add(test(alak(l.t),l.m,0,AKNA)); kontur(l.t,0,l.m,aknaEl); });
+const aknaVonal = vonal(aknaEl,KREM,.85); aknak.add(aknaVonal); aknak.children.forEach(m => m.renderOrder = 1);
+
+/* ---- útvonal: lekerekített sarkú szalag nyílheggyel, a falakon átlátszik ---- */
+const PIROS = new THREE.MeshBasicMaterial({color:0xe5262b,transparent:true,opacity:.85,side:THREE.DoubleSide,depthTest:false,depthWrite:false});
+const szalag = new THREE.Mesh(new THREE.BufferGeometry(),PIROS); szalag.renderOrder = 5; szalag.visible = false; szalag.frustumCulled = false; M.add(szalag);
+let utDb = 0, utKesz = 0;
+function utRajz(ut,sz){
+  const p = ut.map(q => new THREE.Vector2(q[0]-OX,q[1]-OY)), n = p.length, sor = [p[0].clone()];
+  for(let i=1;i<n-1;i++){ const be = p[i-1].clone().sub(p[i]), ki = p[i+1].clone().sub(p[i]), r = Math.min(sz*1.2,be.length()/2,ki.length()/2);
+    const a = p[i].clone().add(be.setLength(r)), b = p[i].clone().add(ki.setLength(r));
+    for(let j=0;j<=6;j++){ const t=j/6,u=1-t; sor.push(new THREE.Vector2(u*u*a.x+2*u*t*p[i].x+t*t*b.x,u*u*a.y+2*u*t*p[i].y+t*t*b.y)); } }
+  const hegy = p[n-1], ir = hegy.clone().sub(p[n-2]), nyil = Math.min(sz*2.4,ir.length()*.8); ir.normalize();
+  const tove = hegy.clone().addScaledVector(ir,-nyil); sor.push(tove);
+  /* sűrű, egyenletes osztás, hogy a vonal egyenletesen fusson végig */
+  const s = [sor[0]]; for(let i=1;i<sor.length;i++){ const a=sor[i-1], h=a.distanceTo(sor[i]); if(h<.001) continue; const db=Math.ceil(h); for(let j=1;j<=db;j++) s.push(a.clone().lerp(sor[i],j/db)); }
+  const v = [], old = s.map((q,i) => { const d = s[Math.min(i+1,s.length-1)].clone().sub(s[Math.max(i-1,0)]).setLength(sz/2); return [q.x-d.y,q.y+d.x,q.x+d.y,q.y-d.x]; });
+  for(let i=1;i<old.length;i++){ const a=old[i-1],b=old[i]; v.push(a[0],.5,a[1],a[2],.5,a[3],b[0],.5,b[1], a[2],.5,a[3],b[2],.5,b[3],b[0],.5,b[1]); }
+  v.push(tove.x-ir.y*sz*1.2,.5,tove.y+ir.x*sz*1.2, tove.x+ir.y*sz*1.2,.5,tove.y-ir.x*sz*1.2, hegy.x,.5,hegy.y);
+  szalag.geometry.dispose(); szalag.geometry = new THREE.BufferGeometry(); szalag.geometry.setAttribute("position",new THREE.Float32BufferAttribute(v,3));
+  utDb = v.length/3; utKesz = 0; szalag.geometry.setDrawRange(0,0);
+}
+
 /* ---- címkék ---- */
 const cd = o.cimkek, cimkek = [];
 function cimke(id,p,cls,h){ const b = document.createElement("button"), i = document.createElement("i"); b.className = cls; i.className = cls; cd.insertBefore(i,cd.firstChild); b.tabIndex = -1;
@@ -152,9 +188,11 @@ meret(); cel = ALAP(); all = Object.assign({},cel); if(!lassu){ all.d*=1.25; all
 addEventListener("resize",()=>{ if(cv.clientWidth) { meret(); if(!kiv) cel = ALAP(); } });
 
 function valaszt(h){ kiv = h; utolso = performance.now();
-  if(h){ const b=h.bb,x0=Math.min(b[0],ITT[0]),x1=Math.max(b[2],ITT[0]),y0=Math.min(b[1],ITT[1]),y1=Math.max(b[3],ITT[1]);   // a hely és a lobby együtt látsszon
-    cel = {x:(x0+x1)/2-OX,y:0,z:(y0+y1)/2-OY,th:-.16,ph:.74,d:Math.max(85,12+1.9*Math.max(x1-x0,(y1-y0)*1.35))*1.36*H/(W-KARTYA),o:KARTYA/2}; }
+  if(h){ const b=h.bb,ux=h.ut.map(q=>q[0]),uy=h.ut.map(q=>q[1]),x0=Math.min(b[0],...ux),x1=Math.max(b[2],...ux),y0=Math.min(b[1],...uy),y1=Math.max(b[3],...uy);   // a hely és az egész út látsszon
+    cel = {x:(x0+x1)/2-OX,y:0,z:(y0+y1)/2-OY,th:-.16,ph:.74,d:Math.max(85,12+1.9*Math.max(x1-x0,(y1-y0)*1.35))*1.36*H/(W-KARTYA),o:KARTYA/2};
+    utRajz(h.ut,cel.d*.0055); }
   else cel = ALAP();
+  szalag.visible = !!h;
   o.valasztott(h?h.id:null); }
 const zoom = f => { cel.d = Math.max(35,Math.min(560,cel.d*f)); utolso = performance.now(); };
 const hol = e => { const r=cv.getBoundingClientRect(), s=r.width/W||1; return [(e.clientX-r.left)/s,(e.clientY-r.top)/s]; };
@@ -169,7 +207,7 @@ cv.addEventListener("pointerup",fel); cv.addEventListener("pointercancel",fel);
 cv.addEventListener("wheel",e=>{ e.preventDefault(); zoom(e.deltaY>0?1.08:.93); },{passive:false});
 
 /* ---- képkocka ---- */
-const v = new THREE.Vector3(); let elozo = performance.now(), halvany = 1, raf = 0;
+const v = new THREE.Vector3(); let elozo = performance.now(), halvany = 1, akna = 1, raf = 0;
 function kep(most){
   if(!megy) return;
   const dt = Math.min(.05,(most-elozo)/1000), k = lassu?1:1-Math.exp(-dt*3.2); elozo = most;
@@ -178,7 +216,9 @@ function kep(most){
   const pihen = !lassu && !kiv && most-utolso>4000, th = all.th+(lassu||kiv?0:Math.sin(most/9000)*.22*(pihen?1:.25));
   M.position.y = lassu?0:Math.sin(most/1700)*.45;
   K.position.set(all.x+all.d*Math.sin(all.ph)*Math.sin(th),all.y+all.d*Math.cos(all.ph),all.z+all.d*Math.sin(all.ph)*Math.cos(th)); K.lookAt(all.x,all.y,all.z);
-  const cf = !emeletek?0:kiv?.16:1; halvany += (cf-halvany)*k; torony.visible = halvany>.01; HALV.forEach(a=>a[0].opacity=a[1]*halvany);
+  const cf = !emeletek?0:kiv?.16:1, ca = !emeletek?0:kiv?.5:1; halvany += (cf-halvany)*k; torony.visible = halvany>.01; HALV.forEach(a=>a[0].opacity=a[1]*halvany);
+  akna += (ca-akna)*k; aknak.visible = akna>.01; AKNA.opacity = .3*akna; aknaVonal.material.opacity = .85*akna;
+  if(kiv && utKesz<1){ utKesz = lassu?1:Math.min(1,utKesz+dt/1.4); szalag.geometry.setDrawRange(0,utKesz<1?Math.floor((utDb-3)*utKesz/6)*6:utDb); }
   const lu = lassu?.4:(most/1600)%1; gyuru.scale.setScalar(1+lu*3); gyuru.material.opacity = lassu?.6:1-lu;
   HELYEK.forEach(h=>{ const on=h===kiv; h.a.color.setHex(on?NAP:ARANY); h.a.opacity+=((on?.78:kiv?.16:.42)-h.a.opacity)*k; h.m.forEach(m=>m.scale.y+=((on?.7:.12)-m.scale.y)*k); });
   R.render(S,K); cimkeRajz(k);
@@ -187,15 +227,15 @@ function kep(most){
 function cimkeRajz(k){
   const latszik = [];
   cimkek.forEach(c => { const ki = c.cls==="szarny" ? (!!kiv||!emeletek) : c.h ? (!!kiv||!!c.h.kicsi)&&c.h!==kiv : false;
-    v.copy(c.p); if(c.h===kiv&&kiv) v.y=1.2; v.y+=M.position.y; v.project(K); c.x=(v.x+1)/2*W; c.y=(1-v.y)/2*H;
+    v.copy(c.p); const ala = !!kiv&&c.h===kiv&&!!kiv.ala; if(c.h===kiv&&kiv) v.y=1.2; if(ala) v.z=kiv.bb[3]-OY; v.y+=M.position.y; v.project(K); c.x=(v.x+1)/2*W; c.y=(1-v.y)/2*H;
     const cl = (c.cls+(ki?" ki":"")+(c.h&&c.h===kiv?" on":"")).trim(); if(c.b.className!==cl) c.b.className=c.i.className=cl;
-    if(!c.w){ c.w=c.b.offsetWidth; c.mg=c.b.offsetHeight; } if(!ki) latszik.push(c); });
+    if(!c.w){ c.w=c.b.offsetWidth; c.mg=c.b.offsetHeight; } c.ala=ala; if(!ki) latszik.push(c); });
   /* az elöl lévő címke marad alul, a mögötte lévő feljebb kerül */
   latszik.sort((a,b)=>b.y-a.y); const kesz=[];
-  latszik.forEach(c => { let e = c.cls==="szarny"?4:c.mg*.8, ujra=true, n=0;
+  latszik.forEach(c => { let e = c.ala?-c.mg-14:c.cls==="szarny"?4:c.mg*.8, ujra=true, n=0;
     while(ujra&&n++<30){ ujra=false; for(const d of kesz) if(Math.abs(c.x-d.x)<(c.w+d.w)/2+6 && Math.abs((c.y-e)-(d.y-d.cel))<c.mg+5){ e=c.y-(d.y-d.cel)+c.mg+6; ujra=true; } }
     c.cel=e; kesz.push(c); c.em+=(e-c.em)*Math.min(1,k*3); });
-  cimkek.forEach(c => { const e=Math.round(c.em); c.b.style.transform="translate("+Math.round(c.x-c.w/2)+"px,"+Math.round(c.y-e-c.mg)+"px)"; c.i.style.transform="translate("+Math.round(c.x-1)+"px,"+Math.round(c.y-e)+"px)"; c.i.style.height=e+"px"; });
+  cimkek.forEach(c => { const e=Math.round(c.em); c.b.style.transform="translate("+Math.round(c.x-c.w/2)+"px,"+Math.round(c.y-e-c.mg)+"px)"; c.i.style.transform="translate("+Math.round(c.x-1)+"px,"+Math.round(c.y-e)+"px)"; c.i.style.height=Math.max(0,e)+"px"; });
 }
 if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>cimkek.forEach(c=>c.w=0));
 return {
