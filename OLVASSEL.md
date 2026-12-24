@@ -46,3 +46,10 @@ A program bármilyen felbontásra arányosan méreteződik, de 1920×1080-ra ké
 ## Egyéb
 - 90 másodperc érintés nélkül → visszaáll a magyar nyelvű főoldalra.
 - A nyitvatartást, a masszázsok időpontjait (most 10:00–19:00) és a többi paramétert a `config.js`-ben lehet módosítani. A szövegek és az árak az `index.html` elején, a `MASSAGES` és `L` blokkban vannak.
+
+## Concierge (3D makettes kezdőképernyő) – próbaváltozat
+- Cím: `…/concierge/` (a mappában: `index.html`, `makett.js`, `walls.js`, `three.min.js`). Az éles kioszk a gyökérben lévő `index.html`, ezt a próbaváltozat nem módosítja.
+- A képek, a `data/` (programok, látnivalók), a `config.js`, a `setup.html`-ben megadott TeamUp adatok és a `version.json` **közösek** a kioszkkal. Ezért a napi programfrissítés itt is megjelenik, és ha a készüléken be van állítva a TeamUp, a foglalás itt is éles.
+- Helyszínek helye a maketten: `makett.js`, `HELYEK` (méterben, az alaprajz szerint). Nevük, helyleírásuk és nyitvatartásuk: `concierge/index.html`, `CT` és `HELY`.
+- Ha a kioszk szövegein, árain vagy a foglaláson változtat, a `concierge/index.html`-ben is át kell vezetni.
+- WebGL nélküli készüléken a makett helyén fotó látszik, minden más működik.
