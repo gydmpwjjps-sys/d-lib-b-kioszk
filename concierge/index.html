@@ -258,6 +258,9 @@ ul.rules li::marker{color:var(--arany)}
 .lep button[disabled]{opacity:.3}
 .lep b{width:76px;text-align:center;font:700 30px/1 var(--fs)}
 .tr .pipa{width:44px;height:44px;border:2px solid var(--arany);text-align:center;font:700 26px/40px var(--fs);flex:none}
+#lap.szuk img{height:110px}
+#lap.szuk .unn{margin-top:2px;line-height:1.35}
+.unn{display:inline-block;margin-top:6px;font-size:.82em;font-weight:400;line-height:1.45}
 .ugras{margin:0 0 26px}.ugras .btn{margin-right:14px}
 .ful{margin-bottom:18px}
 .ful button{height:64px;padding:0 22px;margin:0 8px 8px 0;border:1px solid var(--arany);background:var(--krem);font-size:20px;font-weight:700}
@@ -770,6 +773,7 @@ for (const l in P) Object.assign(L[l], P[l]);
 /* Mirage étlap: feliratok hu, en, de, pl, sk, ro, uk sorrendben */
 const ML = {
  me_sef:["Séfajánlat","Chef's offer","Empfehlung des Küchenchefs","Propozycja szefa kuchni","Ponuka šéfkuchára","Oferta bucătarului-șef","Пропозиція шеф-кухаря"],
+ me_unnep:["Ünnepi nyitvatartás","Festive opening hours","Öffnungszeiten an den Feiertagen","Godziny otwarcia w święta","Otváracie hodiny počas sviatkov","Program de sărbători","Графік роботи у свята"],
  me_sef2:["Havonta megújuló, szezonális fogások az állandó étlapon kívül.","Seasonal dishes that change every month, not on the regular menu.","Saisonale Gerichte, die monatlich wechseln und nicht auf der Standardkarte stehen.","Sezonowe dania zmieniane co miesiąc, spoza stałej karty.","Sezónne jedlá, ktoré sa menia každý mesiac a nie sú v stálom menu.","Preparate de sezon, schimbate lunar, în afara meniului permanent.","Сезонні страви, що змінюються щомісяця й не входять до постійного меню."],
  me_lap:["Étlap","Menu","Speisekarte","Menu","Jedálny lístok","Meniu","Меню"],
  me_note:["Az étlap a mirage-etterem.hu oldalról származik, az árak változhatnak. Az allergénekről ott vagy az étteremben tájékozódhat.","The menu comes from mirage-etterem.hu; prices may change. For allergens, see the website or ask in the restaurant.","Die Speisekarte stammt von mirage-etterem.hu, Preise können sich ändern. Allergene finden Sie dort oder erfragen Sie im Restaurant.","Menu pochodzi ze strony mirage-etterem.hu, ceny mogą się zmienić. O alergeny prosimy pytać w restauracji lub sprawdzić na stronie.","Menu pochádza zo stránky mirage-etterem.hu, ceny sa môžu zmeniť. Alergény nájdete na stránke alebo sa opýtajte v reštaurácii.","Meniul provine de pe mirage-etterem.hu, prețurile se pot modifica. Alergenii sunt pe site sau îi puteți afla în restaurant.","Меню взято з mirage-etterem.hu, ціни можуть змінюватися. Про алергени дізнайтеся на сайті або в ресторані."],
@@ -1044,7 +1048,7 @@ KERES.nyelvek.forEach((l,i)=>{ for (const k in KERES.szoveg) L[l][k] = KERES.szo
 /* helyszínek: név-kulcs, kép, leírás-kulcs, nyitvatartás, részletes oldal, foglalás */
 const HELY = {
   recepcio:{n:"i_reception",h:()=>esc(PHONE.reception)},
-  mirage:{n:"i_mirage",img:"mirage",d:"s_mirage",h:()=>dayRange(3,6)+" 12:00–22:00",go:"mirage",book:"table"},
+  mirage:{n:"i_mirage",img:"mirage",d:"s_mirage",h:()=>dayRange(3,6)+" 12:00–22:00"+unnepRovid(),go:"mirage",book:"table"},
   terasz:{n:"n_terasz",h:()=>t("c_terasz"),go:"mirage",zarva:true},
   kavezo:{n:"d2",img:"kavezo",d:"d2d",h:()=>t("daily")+" 07:00–22:00",go:"dining"},
   etterem:{n:"d1",img:"etterem_belso",h:()=>`${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00`,go:"dining"},
@@ -1073,6 +1077,7 @@ function helyLap(){
   document.querySelectorAll("#hely button").forEach(b=>b.classList.toggle("on",b.dataset.hely===hely));
   const h = HELY[hely]; $("#lap").classList.toggle("on",!!h); if (!h) return;
   $("#lap").innerHTML = `${h.img?`<img src="img/${h.img}.jpg" alt="">`:""}<button class="lx" data-mk="alap" aria-label="${t("close")}">✕</button><div class="lt"><h2>${t(h.n)}</h2><p class="lh">${t("h_"+hely)}</p>${h.d?`<p>${t(h.d)}</p>`:""}${h.h?`<p class="lo">${h.h()}</p>`:""}${h.book?`<button class="btn gold" data-book="${h.book}">${t(h.book==="table"?"bookTable":"bookMassage")} →</button>`:""}${h.go?`<button class="btn" data-go="${h.go}">${t("c_more")} →</button>`:""}</div>`;
+  $("#lap").classList.toggle("szuk",!!$("#lap .unn"));
 }
 function emeletGomb(v){ $('[data-mk="emelet"]').classList.toggle("on",v); if (mk) mk.emeletek(v); }
 function helyre(id){ if (mk) mk.valaszt(id); else { hely=id; helyLap(); } }
@@ -1113,6 +1118,21 @@ async function loadMenu(){
     if (elso && page==="mirage") show("mirage");   // később csak a következő megnyitáskor frissül, hogy olvasás közben ne ugorjon el
   } catch(e) {}
 }
+/* ünnepi nyitvatartás: a mirage-etterem.hu-ról, az asztalfoglalás is ehhez igazodik */
+const unnep = d => ((MENU&&MENU.unnepi)||[]).find(x=>x.nap===ymd(d));
+function mirageNap(d){   // az adott nap nyitvatartása percben, vagy null, ha zárva
+  const u = unnep(d), R = C.restaurant, raHagyas = hm("22:00")-hm(R.lastSeating);
+  if (u) return u.zarva ? null : {tol:hm(u.nyit), ig:hm(u.zar), utolso:hm(u.zar)-raHagyas};
+  return R.days.includes(d.getDay()) ? {tol:hm(R.firstSeating), ig:hm("22:00"), utolso:hm(R.lastSeating)} : null;
+}
+const unnepNapok = csakElteres => ((MENU&&MENU.unnepi)||[]).filter(x=>{
+  if (x.nap<ymd(new Date())) return false; if (!csakElteres) return true;
+  const d = new Date(x.nap+"T12:00:00"), nyitva = C.restaurant.days.includes(d.getDay());
+  return x.zarva ? nyitva : !nyitva || hm(x.nyit)!==hm(C.restaurant.firstSeating) || x.zar!=="22:00";
+});
+const unnepSor = x => { const d = new Date(x.nap+"T12:00:00"); return [new Intl.DateTimeFormat(loc(),{month:"long",day:"numeric",weekday:"long"}).format(d), x.zarva?t("closed"):x.nyit+"–"+x.zar]; };
+const unnepRovid = () => { const l = unnepNapok(true); return l.length ? `<br><small class="unn">${t("me_unnep")}: ${l.map(x=>`<span style="white-space:nowrap">${unnepSor(x).map(esc).join(" ")}</span>`).join("; ")}</small>` : ""; };
+const unnepTabla = () => unnepNapok(true).length ? `<h3>${t("me_unnep")}</h3><dl class="hours">${unnepNapok().map(x=>unnepSor(x).map(esc)).map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl>` : "";
 const mNev = x => esc(x[lang]||x.en||x.hu);
 const mTetel = x => `<div class="tr">${`<span class="n">${x.fogas?`<small>${mNev(x.fogas)}</small>`:""}${mNev(x.nev)}${x.leiras?`<span class="d">${mNev(x.leiras)}</span>`:""}</span>`}<span class="p">${x.dkg?x.ar.toLocaleString("hu-HU").replace(/\s/g,"\u00a0")+"\u00a0"+t("unit"):ft(x.ar).replace(/ /g,"\u00a0")}</span></div>`;
 const mLista = () => { const sz = MENU.etlap.find(z=>z.id===menuFul)||MENU.etlap[0]; return sz.tetelek.map(x=>(x.csop?`<div class="csop">${t("mc_"+x.csop)}</div>`:"")+mTetel(x)).join(""); };
@@ -1138,12 +1158,13 @@ const PAGES = {
   mirage:{img:"steak",cta:()=>`<button class="btn big gold" data-book="table">${t("bookTable")} →</button>`,body:()=>`<p class="lead">${t("mi_intro")}</p>
     ${MENU?`<div class="ugras"><button class="btn gold" data-ugras="mSef">${t("me_sef")} ↓</button><button class="btn" data-ugras="mLap">${t("me_lap")} ↓</button></div>`:""}
     <div class="cards">${card(t("hours"),dayRange(3,6),"12:00–22:00")}${card("Mirage",C.restaurant.capacity+" "+t("seats"),esc(PHONE.mirage))}</div>
+    ${unnepTabla()}
     ${menuHTML()}
     <p class="about">${t("mi_about")}</p>
     <img class="wide" src="img/mirage.jpg" alt="">`},
   dining:{img:"kavezo",body:()=>[
     ["etterem",t("d1"),t("d1d"),`${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00`],
-    ["mirage","Mirage à la carte",t("mi_intro"),`${dayRange(3,6)} 12:00–22:00`,`<button class="btn gold" style="margin-top:14px" data-book="table">${t("bookTable")} →</button>`],
+    ["mirage","Mirage à la carte",t("mi_intro"),`${dayRange(3,6)} 12:00–22:00${unnepRovid()}`,`<button class="btn gold" style="margin-top:14px" data-book="table">${t("bookTable")} →</button>`],
     ["kavezo",t("d2"),t("d2d"),`${t("daily")} 07:00–22:00`],
     ["retro",t("d3"),t("d3d"),`${wd(5)}, ${wd(6)} 19:30–24:00`],
     ["kamilla",t("d4"),t("d4d"),t("seasonal")]
@@ -1287,7 +1308,8 @@ const leadOk = s => s - Date.now() >= C.minLeadMinutes*60000;
 async function slotsFor(b){
   if (b.kind==="table"){
     const R=C.restaurant, ev=await events(b.day,[R.subcalendarId],"table"), out=[];
-    for(let m=hm(R.firstSeating); m<=hm(R.lastSeating); m+=R.step){
+    const nap=mirageNap(b.day); if (!nap) return out;
+    for(let m=nap.tol; m<=nap.utolso; m+=R.step){
       const s=at(b.day,m), e=at(b.day,m+R.duration);
       const used = ev.filter(x=>overlaps(x,s,e)).reduce((a,x)=>a+partyOf(x),0);
       out.push({m, ok: leadOk(s) && used + b.party <= R.capacity});
@@ -1336,8 +1358,8 @@ function openBook(kind, treatName){
 function closeBook(){ bk=null; $("#book").classList.remove("on"); if (mk && (!page || ($("#dtv") && mkLatszik()))) mk.fut(true); }
 function days(){
   const out=[], d0=new Date(); d0.setHours(0,0,0,0);
-  const open = bk.kind==="table" ? C.restaurant.days : C.massage.days;
-  for(let i=0;i<C.bookingDaysAhead;i++){ const d=new Date(d0); d.setDate(d0.getDate()+i); out.push({d,i,open:open.includes(d.getDay())}); }
+  const open = bk.kind==="table" ? d=>!!mirageNap(d) : d=>C.massage.days.includes(d.getDay());
+  for(let i=0;i<C.bookingDaysAhead;i++){ const d=new Date(d0); d.setDate(d0.getDate()+i); out.push({d,i,open:open(d)}); }
   return out;
 }
 function stepLabel(s){
