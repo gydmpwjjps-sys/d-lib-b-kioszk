@@ -251,7 +251,13 @@ ul.rules li::marker{color:var(--arany)}
 .lep button[disabled]{opacity:.3}
 .lep b{width:76px;text-align:center;font:700 30px/1 var(--fs)}
 .tr .pipa{width:44px;height:44px;border:2px solid var(--arany);text-align:center;font:700 26px/40px var(--fs);flex:none}
-.bev{margin:-14px 0 26px;max-width:62ch;font-size:22px;line-height:1.5}
+.csop{margin:24px 0 10px;font:700 18px/1.2 var(--fs);letter-spacing:.08em;text-transform:uppercase;color:var(--szoveg2)}
+.tr.mb{padding:12px 26px}
+.tr.mb .l{min-width:70px;font-size:20px;color:var(--szoveg2);text-align:right;white-space:nowrap}
+.ossz{display:flex;justify-content:space-between;align-items:baseline;padding:20px 26px;margin:16px 0 26px;border-top:2px solid var(--arany);font-size:26px}
+.ossz b{font:700 32px/1 var(--fc)}
+.sum .ar{font-weight:400;color:var(--szoveg2);margin-left:14px;white-space:nowrap}
+.bev{white-space:pre-line;margin:-14px 0 26px;max-width:84ch;font-size:22px;line-height:1.5}
 .parna{display:grid;grid-template-columns:240px minmax(0,1fr) 400px;column-gap:28px;align-items:center;background:var(--krem);margin-bottom:12px;padding-right:26px}
 .parna img{display:block;width:240px;height:100%;min-height:180px;object-fit:cover}
 .parna .pl{padding:20px 0}
@@ -1349,8 +1355,11 @@ const NYI = () => KERES.nyelvek.indexOf(lang);
 const CL = ["q_l1","q_l2","q_l3","q_l4"];
 /* egy tétel lehet egyszerű név (7 nyelven), vagy képes, leírásos, méretekre bontott tétel */
 const cSorok = () => cq.kat.tetelek.flatMap((x,i)=>{ const nev = esc((x.nev||x)[NYI()]);
-  return x.meretek ? x.meretek.map((m,j)=>({k:i+"-"+j,x,nev:nev+", "+esc(m.nev[NYI()])+" ("+m.cm+")",meret:esc(m.nev[NYI()]),cm:m.cm})) : [{k:""+i,x,nev,meret:"",cm:x.cm||""}]; });
-const cTetelek = () => cSorok().map(o=>({nev:o.nev,db:cq.db[o.k]||0})).filter(o=>o.db);
+  return x.meretek ? x.meretek.map((m,j)=>({k:i+"-"+j,x,nev:nev+", "+esc(m.nev[NYI()])+" ("+m.cm+")",meret:esc(m.nev[NYI()]),cm:m.cm})) : [{k:""+i,x,nev,meret:"",cm:x.cm||"",ar:x.ar||0}]; });
+const cTetelek = () => cSorok().map(o=>({nev:o.nev+(o.ar&&o.cm?" "+cLiter(o.cm):""),db:cq.db[o.k]||0,ar:o.ar||0})).filter(o=>o.db);
+const cLiter = s => (lang==="en" ? s.replace(",",".") : s).replace(" ","\u00a0");
+const cAr = n => ft(n).replace(/ /g,"\u00a0");
+const cOssz = () => cTetelek().reduce((s,o)=>s+o.db*o.ar,0);
 const cLeptet = k => { const v = cq.db[k]||0; return `<span class="lep"><button data-conc="db" data-i="${k}" data-v="-1"${v?"":" disabled"}>−</button><b>${v}</b><button data-conc="db" data-i="${k}" data-v="1"${v<cq.kat.max?"":" disabled"}>+</button></span>`; };
 function openConc(){ cq = {step:0,kat:null,db:{},note:"",room:"",name:""}; $("#conc").classList.add("on"); if (mk) mk.fut(false); renderConc(); poke(); }
 function closeConc(){ if (!cq) return; clearTimeout(cq.auto); cq = null; $("#cBody").innerHTML = ""; $("#cSteps").innerHTML = ""; $("#conc").classList.remove("on"); if (mk && !page) mk.fut(true); }
@@ -1377,11 +1386,12 @@ function renderConc(){
   else if (c.step===1){
     h = `<div class="q">${esc(c.kat.nev[n])}${c.kat.valodi?"":`<span class="minta">${t("q_minta")}</span>`}</div>${c.kat.bevezeto?`<p class="bev">${esc(c.kat.bevezeto[n])}</p>`:""}` + c.kat.tetelek.map((x,i)=>{ const v=c.db[i]||0, nev=`<span class="n">${esc((x.nev||x)[n])}</span>`;
       if (x.kep) return `<div class="parna"><img src="concierge/parna/${x.kep}.jpg" alt=""><div class="pl"><b>${esc(x.nev[n])}</b><p>${esc(x.leiras[n])}</p></div><div class="pm">${cSorok().filter(o=>o.x===x).map(o=>`<div class="pmr"><small>${o.meret?o.meret+"<br>":""}${o.cm}</small>${cLeptet(o.k)}</div>`).join("")}</div></div>`;
-      return c.kat.fajta==="db" ? `<div class="tr">${nev}${cLeptet(i)}</div>` : `<button class="tr${v?" sel":""}" data-conc="val" data-i="${i}">${nev}<span class="pipa">${v?"✓":""}</span></button>`; }).join("") + jegyzet();
+      if (x.ar) return `${x.csop?`<div class="csop">${esc(x.csop[n])}</div>`:""}<div class="tr mb">${nev}<span class="l">${cLiter(x.cm)}</span><span class="p">${cAr(x.ar)}</span>${cLeptet(i)}</div>`;
+      return c.kat.fajta==="db" ? `<div class="tr">${nev}${cLeptet(i)}</div>` : `<button class="tr${v?" sel":""}" data-conc="val" data-i="${i}">${nev}<span class="pipa">${v?"✓":""}</span></button>`; }).join("") + (c.kat.tetelek[0].ar?`<div class="ossz"><span>${t("q_ossz")}</span><b>${cAr(cOssz())}</b></div>`:"") + jegyzet();
   }
   else if (c.step===2) h = `<div class="q">${t("q_szoba")}</div><div class="szoba"><div>${t("f_room")}<div class="szk" id="szk">${c.room}</div><div class="szb">${[1,2,3,4,5,6,7,8,9,"",0,"x"].map(x=>x===""?"<span></span>":`<button data-conc="szam" data-v="${x}">${x==="x"?"⌫":x}</button>`).join("")}</div></div>
       <div><label>${t("q_nev")}<input id="cName" autocomplete="off" maxlength="60" value="${esc(c.name)}"></label><p class="note" style="font-weight:400">${t("q_adat")}</p></div></div>`;
-  else h = `<div class="q">${t("q_jo")}</div><dl class="sum"><dt>${t("q_l1")}</dt><dd>${esc(c.kat.nev[n])}</dd>${cTetelek().length?`<dt>${t("q_l2")}</dt><dd>${cTetelek().map(x=>(c.kat.fajta==="db"?x.db+" × ":"")+x.nev).join("<br>")}</dd>`:""}${c.note.trim()?`<dt>${t("f_note")}</dt><dd>${esc(c.note.trim())}</dd>`:""}<dt>${t("f_room")}</dt><dd>${c.room}</dd><dt>${t("f_name")}</dt><dd>${esc(c.name.trim())}</dd></dl>`;
+  else h = `<div class="q">${t("q_jo")}</div><dl class="sum"><dt>${t("q_l1")}</dt><dd>${esc(c.kat.nev[n])}</dd>${cTetelek().length?`<dt>${t("q_l2")}</dt><dd>${cTetelek().map(x=>(c.kat.fajta==="db"?x.db+" × ":"")+x.nev+(x.ar?` <span class="ar">${cAr(x.db*x.ar)}</span>`:"")).join("<br>")}</dd>`:""}${cOssz()?`<dt>${t("q_ossz")}</dt><dd>${cAr(cOssz())}</dd>`:""}${c.note.trim()?`<dt>${t("f_note")}</dt><dd>${esc(c.note.trim())}</dd>`:""}<dt>${t("f_room")}</dt><dd>${c.room}</dd><dt>${t("f_name")}</dt><dd>${esc(c.name.trim())}</dd></dl>`;
   b.innerHTML = h; b.scrollTop = c.elozo===c.step ? top : 0; c.elozo = c.step;
   const j=$("#cNote"), nv=$("#cName");
   if (j) j.addEventListener("input",()=>{ c.note=j.value; $("#cNext").disabled=!concJo(); });

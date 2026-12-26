@@ -1,21 +1,32 @@
 /* Concierge: szobával kapcsolatos kérések – választék és szövegek 7 nyelven.
-   A párnamenü a valódi választék ("valodi:1"), a többi MINTA, amíg a szálloda meg nem adja a véglegest. Új tétel: egy sor a "tetelek" listába, szövege mind a 7 nyelven.
+   A minibár és a párnamenü a valódi választék ("valodi:1"), a többi MINTA, amíg a szálloda meg nem adja a véglegest. Új tétel: egy sor a "tetelek" listába, szövege mind a 7 nyelven.
    fajta: "db" = darabszámmal, "egy" = egy választható, "tobb" = több is bejelölhető */
 const FEL = ["Félpárna","Half pillow","Kleines Kissen","Mała poduszka","Malý vankúš","Pernă mică","Мала подушка"], NAGY = ["Nagypárna","Large pillow","Großes Kissen","Duża poduszka","Veľký vankúš","Pernă mare","Велика подушка"];
 window.KERES = {
 nyelvek:["hu","en","de","pl","sk","ro","uk"],
 kategoriak:[
- {id:"minibar",ikon:"minibar",fajta:"db",max:6,
+ {id:"minibar",ikon:"minibar",fajta:"db",max:6,valodi:1,   // a szálloda egyéni minibár-megrendelőlapja és ártáblázata szerint (2026. július); ar = Ft, áfával
   nev:["Minibár-bekészítés","Minibar refill","Minibar-Auffüllung","Uzupełnienie minibaru","Doplnenie minibaru","Completare minibar","Поповнення мінібару"],
   leiras:["Italok és rágcsálnivaló a szobájába","Drinks and snacks for your room","Getränke und Snacks für Ihr Zimmer","Napoje i przekąski do pokoju","Nápoje a pochutiny do izby","Băuturi și gustări în cameră","Напої та закуски до номера"],
+  bevezeto:["Állítsa össze egyéni minibárját, és mi bekészítjük Önnek. Rendelés 15:00 óráig adható le.\nÁraink forintban értendők, és az áfát tartalmazzák. Az összeget a szobaszámlájára terheljük.","Set up your own minibar and we will stock it for you. Orders can be placed until 3 pm.\nPrices are in HUF and include VAT. The total will be charged to your room account.","Stellen Sie Ihre eigene Minibar zusammen, wir füllen sie für Sie auf. Bestellungen sind bis 15:00 Uhr möglich.\nPreise in HUF inklusive Mehrwertsteuer. Der Betrag wird Ihrer Zimmerrechnung belastet.","Proszę skomponować własny minibar, a my go uzupełnimy. Zamówienia przyjmujemy do godz. 15:00.\nCeny w forintach (HUF) zawierają VAT. Kwotą obciążymy rachunek pokoju.","Zostavte si vlastný minibar a my vám ho doplníme. Objednávky prijímame do 15:00.\nCeny sú vo forintoch (HUF) vrátane DPH. Sumu pripíšeme na účet vašej izby.","Alcătuiți-vă propriul minibar, iar noi îl vom pregăti. Comenzile se pot face până la ora 15:00.\nPrețurile sunt în forinți (HUF) și includ TVA. Suma se adaugă la nota camerei.","Складіть власний мінібар, а ми його поповнимо. Замовлення приймаються до 15:00.\nЦіни вказано у форинтах (HUF) з ПДВ. Суму буде додано до рахунку за номер."],
   tetelek:[
-   ["Szénsavas ásványvíz","Sparkling water","Mineralwasser mit Kohlensäure","Woda gazowana","Sýtená minerálka","Apă minerală carbogazoasă","Вода газована"],
-   ["Szénsavmentes ásványvíz","Still water","Stilles Wasser","Woda niegazowana","Nesýtená voda","Apă plată","Вода негазована"],
-   ["Üdítőital","Soft drink","Erfrischungsgetränk","Napój bezalkoholowy","Nealkoholický nápoj","Băutură răcoritoare","Безалкогольний напій"],
-   ["Gyümölcslé","Fruit juice","Fruchtsaft","Sok owocowy","Ovocný džús","Suc de fructe","Фруктовий сік"],
-   ["Sör","Beer","Bier","Piwo","Pivo","Bere","Пиво"],
-   ["Csokoládé","Chocolate","Schokolade","Czekolada","Čokoláda","Ciocolată","Шоколад"],
-   ["Sós rágcsálnivaló","Salty snack","Salzgebäck","Słona przekąska","Slaná pochutina","Gustare sărată","Солона закуска"]]},
+   {csop:["Szentkirályi ásványvíz","Szentkirályi mineral water","Szentkirályi Mineralwasser","Woda mineralna Szentkirályi","Minerálna voda Szentkirályi","Apă minerală Szentkirályi","Мінеральна вода Szentkirályi"],
+    nev:["Szénsavas ásványvíz","Sparkling mineral water","Mineralwasser mit Kohlensäure","Woda mineralna gazowana","Sýtená minerálna voda","Apă minerală carbogazoasă","Газована мінеральна вода"],cm:"0,33 l",ar:800},
+   {nev:["Szénsavmentes ásványvíz","Still mineral water","Stilles Mineralwasser","Woda mineralna niegazowana","Nesýtená minerálna voda","Apă minerală plată","Негазована мінеральна вода"],cm:"0,33 l",ar:800},
+   {csop:["Cappy gyümölcslevek","Cappy fruit juices","Cappy Fruchtsäfte","Soki owocowe Cappy","Ovocné džúsy Cappy","Sucuri de fructe Cappy","Фруктові соки Cappy"],
+    nev:["Cappy alma 100%","Cappy apple 100%","Cappy Apfel 100 %","Cappy jabłko 100%","Cappy jablko 100 %","Cappy mere 100%","Cappy яблуко 100%"],cm:"0,25 l",ar:1200},
+   {nev:["Cappy őszibarack 46%","Cappy peach 46%","Cappy Pfirsich 46 %","Cappy brzoskwinia 46%","Cappy broskyňa 46 %","Cappy piersici 46%","Cappy персик 46%"],cm:"0,25 l",ar:1200},
+   {nev:["Cappy narancs 100%","Cappy orange 100%","Cappy Orange 100 %","Cappy pomarańcza 100%","Cappy pomaranč 100 %","Cappy portocale 100%","Cappy апельсин 100%"],cm:"0,25 l",ar:1200},
+   {csop:["Szénsavas üdítők","Soft drinks","Erfrischungsgetränke","Napoje gazowane","Sýtené nealkoholické nápoje","Băuturi răcoritoare carbogazoase","Газовані напої"],
+    nev:["Coca-Cola","Coca-Cola","Coca-Cola","Coca-Cola","Coca-Cola","Coca-Cola","Coca-Cola"],cm:"0,25 l",ar:1000},
+   {nev:["Coke Zero","Coke Zero","Coke Zero","Coke Zero","Coke Zero","Coke Zero","Coke Zero"],cm:"0,25 l",ar:1000},
+   {nev:["Fanta narancs","Fanta orange","Fanta Orange","Fanta pomarańczowa","Fanta pomaranč","Fanta portocale","Fanta апельсин"],cm:"0,25 l",ar:1000},
+   {csop:["Pezsgő","Hungarian sparkling wine","Ungarischer Sekt","Węgierskie wino musujące","Maďarské šumivé víno","Vin spumant unguresc","Угорське ігристе вино"],
+    nev:["Törley Gála Sec","Törley Gála Sec","Törley Gála Sec","Törley Gála Sec","Törley Gála Sec","Törley Gála Sec","Törley Gála Sec"],cm:"0,2 l",ar:2000},
+   {nev:["Törley Charmant Doux","Törley Charmant Doux","Törley Charmant Doux","Törley Charmant Doux","Törley Charmant Doux","Törley Charmant Doux","Törley Charmant Doux"],cm:"0,2 l",ar:2000},
+   {csop:["Snack","Snacks","Snacks","Przekąski","Snacky","Gustări","Снеки"],
+    nev:["Mogyoró (sós)","Peanuts (salted)","Erdnüsse (gesalzen)","Orzeszki ziemne (solone)","Arašidy (solené)","Arahide (sărate)","Арахіс (солоний)"],cm:"",ar:700},
+   {nev:["Sós pálcika (Ropi)","Salty sticks","Salzstangen","Słone paluszki","Slané tyčinky","Sticksuri sărate","Солоні палички"],cm:"",ar:500}]},
  {id:"parna",ikon:"parna",fajta:"db",max:4,valodi:1,   // a szálloda párnamenüje szerint (PARNAMENU_ONLINE_HU / _EN)
   nev:["Párnamenü","Pillow menu","Kissenmenü","Menu poduszek","Ponuka vankúšov","Meniu de perne","Меню подушок"],
   leiras:["Válassza ki a kényelmes párnát","Choose the pillow that suits you","Wählen Sie Ihr Lieblingskissen","Wybierz wygodną poduszkę","Vyberte si pohodlný vankúš","Alegeți perna potrivită","Оберіть зручну подушку"],
@@ -77,6 +88,7 @@ szoveg:{
  q_szoba:["Melyik szobába kéri?","Which room is it for?","Für welches Zimmer?","Do którego pokoju?","Do ktorej izby?","Pentru ce cameră?","До якого номера?"],
  q_nev:["Vezetéknév, amelyre a szoba szól","Surname on the booking","Nachname der Buchung","Nazwisko z rezerwacji","Priezvisko z rezervácie","Numele din rezervare","Прізвище з бронювання"],
  q_adat:["Az adatait a képernyőről a küldés vagy a kilépés után azonnal töröljük.","Your details are cleared from the screen as soon as you send or exit.","Ihre Angaben werden nach dem Senden oder Verlassen sofort vom Bildschirm gelöscht.","Dane znikają z ekranu od razu po wysłaniu lub wyjściu.","Vaše údaje sa z obrazovky vymažú hneď po odoslaní alebo odchode.","Datele dispar de pe ecran imediat după trimitere sau ieșire.","Ваші дані зникають з екрана одразу після надсилання або виходу."],
+ q_ossz:["Összesen","Total","Gesamt","Razem","Spolu","Total","Разом"],
  q_jo:["Minden rendben?","Is everything correct?","Ist alles richtig?","Czy wszystko się zgadza?","Je všetko v poriadku?","Este totul corect?","Усе правильно?"],
  q_kuld:["Küldés (próba)","Send (test)","Senden (Test)","Wyślij (test)","Odoslať (skúška)","Trimite (test)","Надіслати (тест)"],
  q_minta:["Minta","Sample","Muster","Wzór","Vzor","Exemplu","Зразок"],
