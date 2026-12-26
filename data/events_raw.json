@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T04:37",
- "from": "2026-12-25",
- "to": "2027-01-04",
+ "generated": "2026-12-26T04:37",
+ "from": "2026-12-26",
+ "to": "2027-01-05",
  "events": [
   {
    "date": "2026-11-29",
@@ -578,6 +578,22 @@
   {
    "date": "2026-12-31",
    "end": null,
+   "time": "20:00",
+   "until": null,
+   "title": "Szilveszteri Disco party! 2027",
+   "place": "Casa Tineretului - Oradea",
+   "city": "Nagyvárad",
+   "cat": "kultur",
+   "free": false,
+   "details": "Várd az újévet úgy, ahogy a legjobb bulikban szoktad. December 31-én ne csak átlépj az új évbe, táncolj bele! Az este, ahol a cipőd hamarabb elfárad, mint te, és még januárban is erről fogtok beszélni. Igazi diszkóparty, az év utolsó és első nagy emléke.🥳🥳🥳🥳🥳🥳",
+   "url": "https://facebook.com/events/s/szilveszteri-disco-party-2027/1149741041135306/",
+   "source": "nagyvárad.hu",
+   "note": "Románia – az időpont magyar idő szerint (helyi idő +1 óra)",
+   "km": 70
+  },
+  {
+   "date": "2026-12-31",
+   "end": null,
    "time": "21:00",
    "until": null,
    "title": "One Last Shine – Szilveszter 2026",
@@ -590,6 +606,22 @@
    "url": "https://debreceniprogramok.com/hu/programok/one-last-shine-szilveszter-2026",
    "source": "debreceniprogramok.com",
    "km": 20
+  },
+  {
+   "date": "2026-12-31",
+   "end": "2027-01-01",
+   "time": "21:00",
+   "until": null,
+   "title": "New Year’s Eve @ Moszkva",
+   "place": "str. Moscovei 12., Oradea, Romania",
+   "city": "Nagyvárad",
+   "cat": "koncert",
+   "free": false,
+   "details": "Wanna do New Year’s Eve together again? Because we definitely do. 🪩 This year, we’re bringing you electronic, techno, alternative, rock, indie and everything in between, spread across different spaces, all under one roof. Come roam, dance, party, switch rooms, discover your new favourite sound and welcome 2027 with us. More details & the full lineup dropping very soon. Stay tuned! Entry: 50 RON MOSZKVA | Str. Moscovei nr. 12",
+   "url": "https://facebook.com/events/s/new-years-eve-moszkva/1168203895940108/",
+   "source": "nagyvárad.hu",
+   "note": "Románia – az időpont magyar idő szerint (helyi idő +1 óra)",
+   "km": 70
   },
   {
    "date": "2026-12-31",
