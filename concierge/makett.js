@@ -14,10 +14,11 @@ const UT_STANDARD = [ITT,[82,31.4]], UT_ETTEREM = [...UT_STANDARD,[111,31.4]];
 const TERASZ = [[86.6,46.9],[93.5,46.9],[93.5,48.6],[96,48.6],[96,46.9],[98,46.9],[98,50.5],[86.6,50.5]];
 const KONYHA = rect(96.2,37.7,99.8,46.5), PULT = rect(95.7,37.8,96.15,45.6);
 
-/* ---- szolgáltatások: id, út a lobbytól, terület(ek); kicsi: a felirata csak kiválasztva látszik; ala: kiválasztva a felirat a hely alá kerül, hogy ne takarja a nyilat ---- */
+/* ---- szolgáltatások: id, út a lobbytól, terület(ek); kicsi: a felirata csak kiválasztva látszik; zarva: nem választható, csak a körvonala látszik (lásd nyitva()); ala: kiválasztva a felirat a hely alá kerül, hogy ne takarja a nyilat ---- */
 const HELYEK = [
  {id:"recepcio",ut:[ITT,[77.3,27]],t:[rect(74.4,23,77,29.8)]},
- {id:"mirage",ala:1,ut:[...UT_STANDARD,[94.6,31.4],[94.6,37.6]],t:[rect(89.8,32.4,95.6,46.6),TERASZ]},
+ {id:"mirage",ala:1,ut:[...UT_STANDARD,[94.6,31.4],[94.6,37.6]],t:[rect(89.8,32.4,95.6,46.6)]},
+ {id:"terasz",ala:1,zarva:1,ut:[...UT_STANDARD,[94.8,31.4],[94.8,49.8]],t:[TERASZ]},
  {id:"kavezo",ut:[...UT_STANDARD,[92,31.4],[92,29.6]],t:[rect(89.8,24.8,101.4,32.1)]},
  {id:"etterem",ut:[...UT_ETTEREM,[113,31.4]],t:[rect(109.7,23.8,122.4,35.2),rect(109.7,12.9,118.9,21.4)]},
  {id:"wellness",ut:[...UT_WELLNESS,[27.9,29]],t:[rect(23.8,12.9,38.8,31),rect(39.2,9.9,52.3,31)]},
@@ -110,7 +111,7 @@ const pont = new THREE.Mesh(new THREE.CylinderGeometry(.75,.75,.3,32),new THREE.
 const celok = [];
 HELYEK.forEach(h => {
   h.a = anyag(ARANY,.42); h.m = [];
-  h.t.forEach(p => { const m = test(alak(p),1,.02,h.a); m.scale.y = .12; m.userData.h = h; h.m.push(m); celok.push(m); M.add(m); });
+  h.t.forEach(p => { const m = test(alak(p),1,.02,h.a); m.scale.y = .12; m.userData.h = h; m.visible = !h.zarva; h.m.push(m); celok.push(m); M.add(m); });
   let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9; h.t.forEach(p=>p.forEach(q=>{x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);y0=Math.min(y0,q[1]);y1=Math.max(y1,q[1]);}));
   h.meret = Math.max(x1-x0,y1-y0); h.bb = [x0,y0,x1,y1]; h.p = new THREE.Vector3((x0+x1)/2-OX,1,(y0+y1)/2-OY);
 });
@@ -218,7 +219,7 @@ cv.addEventListener("pointermove",e=>{ const u = ujj.get(e.pointerId); if(!u) re
   if(ujj.size===1){ cel.th-=dx*.005; cel.ph=Math.max(.12,Math.min(1.42,cel.ph-dy*.004)); }
   else { const p=[...ujj.values()],t=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]); if(tav) zoom(tav/t); tav=t; } });
 const fel = e => { const egy = ujj.size===1; ujj.delete(e.pointerId); tav=0;
-  if(e.type==="pointerup" && egy && mozdult<12){ const r = new THREE.Raycaster(); r.setFromCamera(new THREE.Vector2(hol(e)[0]/W*2-1,1-hol(e)[1]/H*2),K); const t = r.intersectObjects(celok)[0]; if(t) valaszt(t.object.userData.h); } };
+  if(e.type==="pointerup" && egy && mozdult<12){ const r = new THREE.Raycaster(); r.setFromCamera(new THREE.Vector2(hol(e)[0]/W*2-1,1-hol(e)[1]/H*2),K); const t = r.intersectObjects(celok.filter(m=>m.visible))[0]; if(t) valaszt(t.object.userData.h); } };
 cv.addEventListener("pointerup",fel); cv.addEventListener("pointercancel",fel);
 cv.addEventListener("wheel",e=>{ e.preventDefault(); zoom(e.deltaY>0?1.08:.93); },{passive:false});
 
@@ -242,7 +243,7 @@ function kep(most){
 }
 function cimkeRajz(k){
   const latszik = [];
-  cimkek.forEach(c => { const ki = c.cls==="szarny" ? (!!kiv||!emeletek) : c.h ? (!!kiv||!!c.h.kicsi)&&c.h!==kiv : false;
+  cimkek.forEach(c => { const ki = c.cls==="szarny" ? (!!kiv||!emeletek) : c.h ? !!c.h.zarva||((!!kiv||!!c.h.kicsi)&&c.h!==kiv) : false;
     v.copy(c.p); const ala = !!kiv&&c.h===kiv&&!!kiv.ala; if(c.h===kiv&&kiv) v.y=1.2; if(ala) v.z=kiv.bb[3]-OY; v.y+=M.position.y; v.project(K); c.x=(v.x+1)/2*W; c.y=(1-v.y)/2*H;
     const cl = (c.cls+(ki?" ki":"")+(c.h&&c.h===kiv?" on":"")).trim(); if(c.b.className!==cl) c.b.className=c.i.className=cl;
     if(!c.w){ c.w=c.b.offsetWidth; c.mg=c.b.offsetHeight; } c.ala=ala; if(!ki) latszik.push(c); });
@@ -255,7 +256,8 @@ function cimkeRajz(k){
 }
 if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>cimkek.forEach(c=>c.w=0));
 return {
-  valaszt:id=>valaszt(HELYEK.find(h=>h.id===id)||null),
+  valaszt:id=>valaszt(HELYEK.find(h=>h.id===id&&!h.zarva)||null),
+  nyitva:(id,v)=>{ const h=HELYEK.find(h=>h.id===id); h.zarva=!v; h.m.forEach(m=>m.visible=!!v); if(!v&&kiv===h) valaszt(null); },
   feliratok, zoom,
   emeletek:v=>{ emeletek=v; utolso=performance.now(); },
   alap:()=>{ emeletek=true; valaszt(null); },

@@ -53,3 +53,4 @@ A program bármilyen felbontásra arányosan méreteződik, de 1920×1080-ra ké
 - Helyszínek helye és a lobbytól oda vezető piros útvonal: `makett.js`, `HELYEK` (`t`: terület, `ut`: az út töréspontjai, méterben, az alaprajz szerint). A liftaknák: `LIFTEK`. Nevük, helyleírásuk és nyitvatartásuk: `concierge/index.html`, `CT` és `HELY`.
 - Ha a kioszk szövegein, árain vagy a foglaláson változtat, a `concierge/index.html`-ben is át kell vezetni.
 - WebGL nélküli készüléken a makett helyén fotó látszik, minden más működik.
+- **Mirage terasz (időjárásfüggő):** kézzel kapcsolható a `data/terasz.json` fájlban, az érték `nyitva` vagy `zarva`. A GitHubon: a fájl megnyitása → ceruza ikon → az érték átírása → „Commit changes”. A kijelző pár percen belül átveszi, a `version.json`-t nem kell módosítani. Zárva a terasz nincs a listában, a maketten csak a körvonala látszik.
