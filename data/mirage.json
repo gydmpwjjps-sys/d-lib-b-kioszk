@@ -1,0 +1,1242 @@
+{
+ "frissitve": "2026-12-26",
+ "sef": [
+  {
+   "nev": {
+    "hu": "Kecskesajttal töltött cékla \"ravioli\"",
+    "en": "Goat Cheese Filled Beetroot “Ravioli”",
+    "de": "Rote-Bete-„Ravioli“ mit Ziegenkäsefüllung",
+    "pl": "„Ravioli“ z buraka z kozim serem",
+    "sk": "„Ravioli“ z cvikly plnené kozím syrom",
+    "ro": "„Ravioli” de sfeclă cu brânză de capră",
+    "uk": "«Равіолі» з буряка з козячим сиром"
+   },
+   "ar": 3000,
+   "fogas": {
+    "hu": "Előétel",
+    "en": "Starter",
+    "de": "Vorspeise",
+    "pl": "Przystawka",
+    "sk": "Predjedlo",
+    "ro": "Aperitiv",
+    "uk": "Закуска"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Parmezános csirke, burgonyapüré",
+    "en": "Parmesan Chicken, Mashed Potatoes",
+    "de": "Parmesanhähnchen, Kartoffelpüree",
+    "pl": "Kurczak w parmezanie, puree ziemniaczane",
+    "sk": "Kurča s parmezánom, zemiaková kaša",
+    "ro": "Pui cu parmezan, piure de cartofi",
+    "uk": "Курка з пармезаном, картопляне пюре"
+   },
+   "ar": 5500,
+   "fogas": {
+    "hu": "Főétel",
+    "en": "Main Course",
+    "de": "Hauptgericht",
+    "pl": "Danie główne",
+    "sk": "Hlavné jedlo",
+    "ro": "Fel principal",
+    "uk": "Основна страва"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Halászlé, harcsa, rántott haltej",
+    "en": "Hungarian Fisherman’s Soup, Catfish, Fried Fish Milt",
+    "de": "Ungarische Fischsuppe, Wels, panierte Fischmilch",
+    "pl": "Węgierska zupa rybna, sum, panierowany mlecz rybi",
+    "sk": "Maďarská rybacia polievka, sumec, vyprážané rybie mliečie",
+    "ro": "Supă pescărească maghiară, somn, lapți de pește pane",
+    "uk": "Угорська рибна юшка, сом, смажені рибні молоки"
+   },
+   "ar": 3400,
+   "fogas": {
+    "hu": "Leves",
+    "en": "Soup",
+    "de": "Suppe",
+    "pl": "Zupa",
+    "sk": "Polievka",
+    "ro": "Supă",
+    "uk": "Суп"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Gombás gesztenyés pásztorpite",
+    "en": "Mushroom & Chestnut Shepherd’s Pie",
+    "de": "Shepherd’s Pie mit Pilzen und Kastanien",
+    "pl": "Zapiekanka pasterska z grzybami i kasztanami",
+    "sk": "Pastiersky koláč s hubami a gaštanmi",
+    "ro": "Plăcintă ciobănească cu ciuperci și castane",
+    "uk": "Пастуший пиріг із грибами та каштанами"
+   },
+   "ar": 4600,
+   "fogas": {
+    "hu": "Főétel",
+    "en": "Main Course",
+    "de": "Hauptgericht",
+    "pl": "Danie główne",
+    "sk": "Hlavné jedlo",
+    "ro": "Fel principal",
+    "uk": "Основна страва"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Wellington bélszín",
+    "en": "Beef Wellington",
+    "de": "Filet Wellington",
+    "pl": "Polędwica Wellington",
+    "sk": "Sviečková Wellington",
+    "ro": "Mușchi de vită Wellington",
+    "uk": "Яловичина Веллінгтон"
+   },
+   "ar": 13500,
+   "fogas": {
+    "hu": "Főétel",
+    "en": "Main Course",
+    "de": "Hauptgericht",
+    "pl": "Danie główne",
+    "sk": "Hlavné jedlo",
+    "ro": "Fel principal",
+    "uk": "Основна страва"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Pizza Salmone Affumicato",
+    "en": "Pizza Salmone Affumicato"
+   },
+   "ar": 4900,
+   "leiras": {
+    "hu": "Mustáros mascarpone, fior di latte, füstölt lazac, lilahagyma, rukkola, kapribogyó",
+    "en": "Mustard Mascarpone Base, Fior di Latte, Smoked Salmon, Red Onion, Arugula, Capers",
+    "de": "Senf-Mascarpone, Fior di Latte, Räucherlachs, rote Zwiebeln, Rucola, Kapern",
+    "pl": "Mascarpone z musztardą, fior di latte, wędzony łosoś, czerwona cebula, rukola, kapary",
+    "sk": "Horčicové mascarpone, fior di latte, údený losos, červená cibuľa, rukola, kapary",
+    "ro": "Mascarpone cu muștar, fior di latte, somon afumat, ceapă roșie, rucola, capere",
+    "uk": "Маскарпоне з гірчицею, фіор ді латте, копчений лосось, червона цибуля, рукола, каперси"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Szarvasgombás sertésszűz, burgonyapüré",
+    "en": "Truffle Pork Tenderloin, Mashed Potatoes",
+    "de": "Schweinefilet mit Trüffel, Kartoffelpüree",
+    "pl": "Polędwiczka wieprzowa z truflami, puree ziemniaczane",
+    "sk": "Bravčová panenka s hľuzovkou, zemiaková kaša",
+    "ro": "Mușchiuleț de porc cu trufe, piure de cartofi",
+    "uk": "Свиняча вирізка з трюфелем, картопляне пюре"
+   },
+   "ar": 6200,
+   "fogas": {
+    "hu": "Főétel",
+    "en": "Main Course",
+    "de": "Hauptgericht",
+    "pl": "Danie główne",
+    "sk": "Hlavné jedlo",
+    "ro": "Fel principal",
+    "uk": "Основна страва"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Meggyes mákos guba",
+    "en": "Poppy Seed Bread Pudding with Sour Cherries",
+    "de": "Ungarischer Mohnauflauf mit Sauerkirschen",
+    "pl": "Węgierski pudding makowy z wiśniami",
+    "sk": "Maková žemľovka s višňami",
+    "ro": "Budincă de pâine cu mac și vișine",
+    "uk": "Маковий хлібний пудинг із вишнею"
+   },
+   "ar": 1900,
+   "fogas": {
+    "hu": "Desszert",
+    "en": "Dessert",
+    "de": "Dessert",
+    "pl": "Deser",
+    "sk": "Dezert",
+    "ro": "Desert",
+    "uk": "Десерт"
+   }
+  },
+  {
+   "nev": {
+    "hu": "Grillezett harcsa, citrusos kuszkusz, sáfrányos veluté, édeskömény",
+    "en": "Grilled Catfish, Citrus Couscous, Saffron Velouté, Fennel",
+    "de": "Gegrillter Wels, Zitrus-Couscous, Safran-Velouté, Fenchel",
+    "pl": "Grillowany sum, cytrusowy kuskus, velouté szafranowe, koper włoski",
+    "sk": "Grilovaný sumec, citrusový kuskus, šafranové velouté, fenikel",
+    "ro": "Somn la grătar, cușcuș cu citrice, velouté cu șofran, fenicul",
+    "uk": "Сом на грилі, цитрусовий кускус, велюте з шафраном, фенхель"
+   },
+   "ar": 6500,
+   "fogas": {
+    "hu": "Főétel",
+    "en": "Main Course",
+    "de": "Hauptgericht",
+    "pl": "Danie główne",
+    "sk": "Hlavné jedlo",
+    "ro": "Fel principal",
+    "uk": "Основна страва"
+   }
+  }
+ ],
+ "etlap": [
+  {
+   "id": "eloetel",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Kacsamáj, gyümölcs, kesudió, kalács, birsalma",
+      "en": "Duck Liver, Fruits, Cashews, Toasted Brioche, Quince",
+      "de": "Entenleber, Früchte, Cashewkerne, Brioche, Quitte",
+      "pl": "Wątróbka kacza, owoce, nerkowce, brioszka, pigwa",
+      "sk": "Kačacia pečeň, ovocie, kešu, brioška, dula",
+      "ro": "Ficat de rață, fructe, caju, brioșă, gutuie",
+      "uk": "Качина печінка, фрукти, кеш'ю, бріош, айва"
+     },
+     "ar": 6700
+    },
+    {
+     "nev": {
+      "hu": "Burgonyataco, érlelt marha, coleslaw, savanyított szilva",
+      "en": "Potato Taco, Aged Beef, Coleslaw, Pickled Plum",
+      "de": "Kartoffeltaco, gereiftes Rindfleisch, Coleslaw, eingelegte Pflaume",
+      "pl": "Taco ziemniaczane, sezonowana wołowina, coleslaw, marynowana śliwka",
+      "sk": "Zemiakové taco, vyzretá hovädzina, coleslaw, nakladaná slivka",
+      "ro": "Taco din cartofi, vită maturată, coleslaw, prune murate",
+      "uk": "Картопляне тако, витримана яловичина, коулслоу, маринована слива"
+     },
+     "ar": 4000
+    },
+    {
+     "nev": {
+      "hu": "Kemencés füstös padlizsánkrém, kápia, pizzakenyér",
+      "en": "Wood-Fired Smoky Eggplant Dip, Roasted Kapia Pepper, Pizza Bread",
+      "de": "Rauchige Auberginencreme aus dem Ofen, Kapia-Paprika, Pizzabrot",
+      "pl": "Wędzona pasta z pieczonego bakłażana, papryka kapia, chleb pizzowy",
+      "sk": "Údený baklažánový krém z pece, kapia, pizzový chlieb",
+      "ro": "Cremă afumată de vinete la cuptor, ardei kapia, pâine de pizza",
+      "uk": "Копчений крем із печених баклажанів, перець капія, хліб для піци"
+     },
+     "ar": 3000
+    },
+    {
+     "nev": {
+      "hu": "Marha tatár, pirított kenyér, zöldségek",
+      "en": "Beef Tartare, Toasted Bread, Vegetables",
+      "de": "Rindertatar, geröstetes Brot, Gemüse",
+      "pl": "Tatar wołowy, grzanki, warzywa",
+      "sk": "Hovädzí tatarák, opečený chlieb, zelenina",
+      "ro": "Tartar de vită, pâine prăjită, legume",
+      "uk": "Тартар із яловичини, підсмажений хліб, овочі"
+     },
+     "ar": 7000
+    }
+   ]
+  },
+  {
+   "id": "leves",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Mirage Signature Palócos racka gulyás",
+      "en": "Mirage Signature Palóc Style Racka Sheep Goulash",
+      "de": "Mirage Signature Gulasch vom Racka-Schaf nach Palozen-Art",
+      "pl": "Mirage Signature gulasz z owcy racka po palocku",
+      "sk": "Mirage Signature guláš z ovce racka po palócky",
+      "ro": "Mirage Signature gulaș de oaie racka în stil palóc",
+      "uk": "Mirage Signature гуляш із вівці рацка по-палоцьки"
+     },
+     "ar": 3400
+    },
+    {
+     "nev": {
+      "hu": "Tyúkhúsleves csirkegaluskával",
+      "en": "Free Range Chicken Broth, Chicken Meatballs",
+      "de": "Hühnersuppe mit Hähnchenklößchen",
+      "pl": "Rosół z kury z kluseczkami z kurczaka",
+      "sk": "Slepačia polievka s kuracími haluškami",
+      "ro": "Supă de găină cu găluște de pui",
+      "uk": "Курячий бульйон із курячими галушками"
+     },
+     "ar": 3100
+    }
+   ]
+  },
+  {
+   "id": "steak",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Mirage Classic",
+      "en": "Mirage Classic"
+     },
+     "ar": 40000,
+     "leiras": {
+      "hu": "USA Prime bélszín, Vajas burgonyapüré, Krémes zöldborsmártás",
+      "en": "USA Prime Tenderloin, Mashed Potatoes with Butter, Creamy Green Pepper Sauce",
+      "de": "USA-Prime-Filet, Butter-Kartoffelpüree, cremige grüne Pfeffersauce",
+      "pl": "Polędwica USA Prime, puree ziemniaczane z masłem, kremowy sos z zielonego pieprzu",
+      "sk": "Sviečková USA Prime, maslová zemiaková kaša, krémová omáčka zo zeleného korenia",
+      "ro": "Mușchi USA Prime, piure de cartofi cu unt, sos cremos de piper verde",
+      "uk": "Вирізка USA Prime, картопляне пюре з маслом, вершковий соус із зеленого перцю"
+     },
+     "csop": "chef"
+    },
+    {
+     "nev": {
+      "hu": "Mirage Signature",
+      "en": "Mirage Signature"
+     },
+     "ar": 42000,
+     "leiras": {
+      "hu": "Angus rib-eye Nagyberek, Parmezános szarvasgombás sült burgonya, Szarvasgombás jus",
+      "en": "Angus Rib-Eye Nagyberek, Truffle and Parmesan Fries, Truffle-Infused Jus",
+      "de": "Angus-Rib-Eye Nagyberek, Pommes mit Parmesan und Trüffel, Trüffeljus",
+      "pl": "Rib-eye Angus Nagyberek, frytki z parmezanem i truflami, jus truflowy",
+      "sk": "Rib-eye Angus Nagyberek, hranolky s parmezánom a hľuzovkou, hľuzovkové jus",
+      "ro": "Rib-eye Angus Nagyberek, cartofi prăjiți cu parmezan și trufe, jus cu trufe",
+      "uk": "Рібай Ангус Nagyberek, картопля фрі з пармезаном і трюфелем, трюфельний жу"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Mirage Experience",
+      "en": "Mirage Experience"
+     },
+     "ar": 60000,
+     "leiras": {
+      "hu": "Wagyu Faluvégi ökofarm 21 napos érlelt, Szarvasgombás burgonyapüré, Szarvasgombás jus",
+      "en": "Wagyu Faluvégi ökofarm, Mashed Potatoes with Truffle, Truffle-Infused Jus",
+      "de": "Wagyu vom Ökohof Faluvégi, 21 Tage gereift, Trüffel-Kartoffelpüree, Trüffeljus",
+      "pl": "Wagyu z ekofarmy Faluvégi, sezonowane 21 dni, puree z truflami, jus truflowy",
+      "sk": "Wagyu z ekofarmy Faluvégi, zrejúce 21 dní, hľuzovková zemiaková kaša, hľuzovkové jus",
+      "ro": "Wagyu de la ferma eco Faluvégi, maturat 21 de zile, piure cu trufe, jus cu trufe",
+      "uk": "Вагю з екоферми Faluvégi, витримка 21 день, трюфельне пюре, трюфельний жу"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Hortobágyi Angus",
+      "en": "Hortobágyi Angus"
+     },
+     "ar": 1000,
+     "dkg": true,
+     "csop": "ribeye"
+    },
+    {
+     "nev": {
+      "hu": "Faluvégi Charolais",
+      "en": "Faluvégi Charolais"
+     },
+     "ar": 900,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Nagyberek Angus",
+      "en": "Nagyberek Angus"
+     },
+     "ar": 1100,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Uruguay",
+      "en": "Uruguay"
+     },
+     "ar": 1200,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "USA",
+      "en": "USA"
+     },
+     "ar": 1300,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Hortobágyi Angus",
+      "en": "Hortobágyi Angus"
+     },
+     "ar": 1200,
+     "dkg": true,
+     "csop": "belszin"
+    },
+    {
+     "nev": {
+      "hu": "Faluvégi Charolais",
+      "en": "Faluvégi Charolais"
+     },
+     "ar": 1100,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Nagyberek Angus",
+      "en": "Nagyberek Angus"
+     },
+     "ar": 1300,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Uruguay",
+      "en": "Uruguay"
+     },
+     "ar": 1400,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "USA Prime",
+      "en": "USA Prime"
+     },
+     "ar": 1500,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Nagyberek Angus",
+      "en": "Nagyberek Angus"
+     },
+     "ar": 900,
+     "dkg": true,
+     "csop": "hatszin"
+    },
+    {
+     "nev": {
+      "hu": "Hortobágyi Angus",
+      "en": "Hortobágyi Angus"
+     },
+     "ar": 900,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Picanha - Nagyberek Angus",
+      "en": "Picanha - Nagyberek Angus",
+      "de": "Picanha – Nagyberek Angus",
+      "pl": "Picanha – Nagyberek Angus",
+      "sk": "Picanha – Nagyberek Angus",
+      "ro": "Picanha – Nagyberek Angus",
+      "uk": "Picanha – Nagyberek Angus"
+     },
+     "ar": 1200,
+     "dkg": true,
+     "csop": "cuts"
+    },
+    {
+     "nev": {
+      "hu": "T-bone Nagyberek Angus",
+      "en": "T-bone Nagyberek Angus"
+     },
+     "ar": 1400,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Tomahawk Nagyberek Angus",
+      "en": "Tomahawk Nagyberek Angus"
+     },
+     "ar": 1500,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Denver Steak Hortobágyi Angus",
+      "en": "Denver Steak Hortobágyi Angus"
+     },
+     "ar": 800,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "Flat Iron Steak Hortobágyi Angus",
+      "en": "Flat Iron Steak Hortobágyi Angus"
+     },
+     "ar": 800,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "A5 Wagyu Kagoshima bélszín",
+      "en": "A5 Wagyu Kagoshima Tenderloin",
+      "de": "A5 Wagyu Kagoshima Filet",
+      "pl": "A5 Wagyu Kagoshima polędwica",
+      "sk": "A5 Wagyu Kagoshima sviečková",
+      "ro": "A5 Wagyu Kagoshima mușchi",
+      "uk": "A5 Вагю Кагосіма, вирізка"
+     },
+     "ar": 2400,
+     "dkg": true,
+     "csop": "wagyu"
+    },
+    {
+     "nev": {
+      "hu": "A5 Wagyu rib-eye",
+      "en": "A5 Wagyu rib-eye",
+      "de": "A5 Wagyu Rib-Eye",
+      "pl": "A5 Wagyu rib-eye",
+      "sk": "A5 Wagyu rib-eye",
+      "ro": "A5 Wagyu rib-eye",
+      "uk": "A5 Вагю рібай"
+     },
+     "ar": 2600,
+     "dkg": true
+    },
+    {
+     "nev": {
+      "hu": "2 személyes kóstoló",
+      "en": "Tasting Plate for 2",
+      "de": "Verkostung für 2 Personen",
+      "pl": "Degustacja dla 2 osób",
+      "sk": "Ochutnávka pre 2 osoby",
+      "ro": "Degustare pentru 2 persoane",
+      "uk": "Дегустація на 2 особи"
+     },
+     "ar": 40000,
+     "leiras": {
+      "hu": "Charolais, USA, Uruguay bélszín",
+      "en": "Charolais, USA, Uruguay Tenderloin",
+      "de": "Filet: Charolais, USA, Uruguay",
+      "pl": "Polędwica: Charolais, USA, Urugwaj",
+      "sk": "Sviečková: Charolais, USA, Uruguaj",
+      "ro": "Mușchi: Charolais, SUA, Uruguay",
+      "uk": "Вирізка: Шароле, США, Уругвай"
+     },
+     "csop": "kostolo"
+    },
+    {
+     "nev": {
+      "hu": "Mustáros Charolais bélszín",
+      "en": "Charolais Tenderloin with Mustard",
+      "de": "Charolais-Filet mit Senf",
+      "pl": "Polędwica Charolais z musztardą",
+      "sk": "Sviečková Charolais s horčicou",
+      "ro": "Mușchi Charolais cu muștar",
+      "uk": "Вирізка Шароле з гірчицею"
+     },
+     "ar": 1300,
+     "dkg": true,
+     "csop": "josper"
+    },
+    {
+     "nev": {
+      "hu": "Grillezett sertéstarja, mustáros pác",
+      "en": "Pork Collar, Mustard Marinade",
+      "de": "Gegrillter Schweinenacken, Senfmarinade",
+      "pl": "Grillowana karkówka, marynata musztardowa",
+      "sk": "Grilovaná bravčová krkovička, horčicová marináda",
+      "ro": "Ceafă de porc la grătar, marinată cu muștar",
+      "uk": "Свинячий ошийок на грилі, гірчичний маринад"
+     },
+     "ar": 4700
+    },
+    {
+     "nev": {
+      "hu": "Grillezett csirkemell steak",
+      "en": "Grilled Chicken Steak",
+      "de": "Gegrilltes Hähnchenbruststeak",
+      "pl": "Grillowany stek z piersi kurczaka",
+      "sk": "Grilovaný steak z kuracích pŕs",
+      "ro": "Steak de piept de pui la grătar",
+      "uk": "Стейк із курячої грудки на грилі"
+     },
+     "ar": 4000
+    },
+    {
+     "nev": {
+      "hu": "Sült karfiol steak",
+      "en": "Grilled Cauliflower Steak",
+      "de": "Gebratenes Blumenkohlsteak",
+      "pl": "Pieczony stek z kalafiora",
+      "sk": "Pečený karfiolový steak",
+      "ro": "Steak de conopidă la cuptor",
+      "uk": "Запечений стейк із цвітної капусти"
+     },
+     "ar": 3700
+    },
+    {
+     "nev": {
+      "hu": "Lazacsteak",
+      "en": "Salmon Steak",
+      "de": "Lachssteak",
+      "pl": "Stek z łososia",
+      "sk": "Lososový steak",
+      "ro": "Steak de somon",
+      "uk": "Стейк із лосося"
+     },
+     "ar": 5500
+    },
+    {
+     "nev": {
+      "hu": "Királyrák",
+      "en": "King Prawns",
+      "de": "Riesengarnelen",
+      "pl": "Krewetki królewskie",
+      "sk": "Kráľovské krevety",
+      "ro": "Creveți regali",
+      "uk": "Королівські креветки"
+     },
+     "ar": 2400,
+     "csop": "extra"
+    },
+    {
+     "nev": {
+      "hu": "Kacsamáj",
+      "en": "Duck Liver",
+      "de": "Entenleber",
+      "pl": "Wątróbka kacza",
+      "sk": "Kačacia pečeň",
+      "ro": "Ficat de rață",
+      "uk": "Качина печінка"
+     },
+     "ar": 2800
+    }
+   ]
+  },
+  {
+   "id": "koret",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Sült burgonya",
+      "en": "French Fries",
+      "de": "Pommes frites",
+      "pl": "Frytki",
+      "sk": "Hranolky",
+      "ro": "Cartofi prăjiți",
+      "uk": "Картопля фрі"
+     },
+     "ar": 1800
+    },
+    {
+     "nev": {
+      "hu": "Rozmaringos burgonya",
+      "en": "Rosemary Potatoes",
+      "de": "Rosmarinkartoffeln",
+      "pl": "Ziemniaki z rozmarynem",
+      "sk": "Rozmarínové zemiaky",
+      "ro": "Cartofi cu rozmarin",
+      "uk": "Картопля з розмарином"
+     },
+     "ar": 1800
+    },
+    {
+     "nev": {
+      "hu": "Vajas burgonyapüré",
+      "en": "Mashed Potatoes with Butter",
+      "de": "Kartoffelpüree mit Butter",
+      "pl": "Puree ziemniaczane z masłem",
+      "sk": "Maslová zemiaková kaša",
+      "ro": "Piure de cartofi cu unt",
+      "uk": "Картопляне пюре з маслом"
+     },
+     "ar": 1800
+    },
+    {
+     "nev": {
+      "hu": "Szarvasgombás burgonyapüré",
+      "en": "Mashed Potatoes with Truffle",
+      "de": "Trüffel-Kartoffelpüree",
+      "pl": "Puree ziemniaczane z truflami",
+      "sk": "Hľuzovková zemiaková kaša",
+      "ro": "Piure de cartofi cu trufe",
+      "uk": "Картопляне пюре з трюфелем"
+     },
+     "ar": 2400
+    },
+    {
+     "nev": {
+      "hu": "Parmezános-szarvasgombás sült burgonya",
+      "en": "Truffle and Parmesan Fries",
+      "de": "Pommes mit Parmesan und Trüffel",
+      "pl": "Frytki z parmezanem i truflami",
+      "sk": "Hranolky s parmezánom a hľuzovkou",
+      "ro": "Cartofi prăjiți cu parmezan și trufe",
+      "uk": "Картопля фрі з пармезаном і трюфелем"
+     },
+     "ar": 2400
+    },
+    {
+     "nev": {
+      "hu": "Erdei gomba, serpenyős zöldség",
+      "en": "Wild Mushrooms, Pan Roasted Vegetables",
+      "de": "Waldpilze, Pfannengemüse",
+      "pl": "Grzyby leśne, warzywa z patelni",
+      "sk": "Lesné huby, zelenina na panvici",
+      "ro": "Ciuperci de pădure, legume la tigaie",
+      "uk": "Лісові гриби, овочі на сковороді"
+     },
+     "ar": 3100
+    },
+    {
+     "nev": {
+      "hu": "Rukkola, parmezán saláta",
+      "en": "Arugula Salad, Parmesan",
+      "de": "Rucolasalat mit Parmesan",
+      "pl": "Sałatka z rukoli z parmezanem",
+      "sk": "Rukolový šalát s parmezánom",
+      "ro": "Salată de rucola cu parmezan",
+      "uk": "Салат із руколи з пармезаном"
+     },
+     "ar": 2800
+    },
+    {
+     "nev": {
+      "hu": "Mézes-vajas sült gyökérzöldségek, friss kakukkfű",
+      "en": "Honey-Butter Roasted Root Vegetables, Fresh Thyme",
+      "de": "Wurzelgemüse in Honigbutter, frischer Thymian",
+      "pl": "Pieczone warzywa korzeniowe z miodem i masłem, świeży tymianek",
+      "sk": "Pečená koreňová zelenina s medom a maslom, čerstvý tymian",
+      "ro": "Rădăcinoase coapte cu miere și unt, cimbru proaspăt",
+      "uk": "Печені коренеплоди з медом і маслом, свіжий чебрець"
+     },
+     "ar": 1800
+    },
+    {
+     "nev": {
+      "hu": "Josperben pirított brokkoli, ropogós parmezán",
+      "en": "Josper-Charred Broccoli with Crispy Parmesan",
+      "de": "Brokkoli aus dem Josper, knuspriger Parmesan",
+      "pl": "Brokuły z pieca Josper, chrupiący parmezan",
+      "sk": "Brokolica z pece Josper, chrumkavý parmezán",
+      "ro": "Broccoli la Josper, parmezan crocant",
+      "uk": "Броколі з печі Josper, хрусткий пармезан"
+     },
+     "ar": 2100
+    }
+   ]
+  },
+  {
+   "id": "martas",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Krémes zöldbors szósz",
+      "en": "Creamy green pepper sauce",
+      "de": "Cremige grüne Pfeffersauce",
+      "pl": "Kremowy sos z zielonego pieprzu",
+      "sk": "Krémová omáčka zo zeleného korenia",
+      "ro": "Sos cremos de piper verde",
+      "uk": "Вершковий соус із зеленого перцю"
+     },
+     "ar": 1000
+    },
+    {
+     "nev": {
+      "hu": "Füstös BBQ szósz",
+      "en": "Smoky BBQ sauce",
+      "de": "Rauchige BBQ-Sauce",
+      "pl": "Wędzony sos BBQ",
+      "sk": "Údená BBQ omáčka",
+      "ro": "Sos BBQ afumat",
+      "uk": "Димний соус BBQ"
+     },
+     "ar": 1000
+    },
+    {
+     "nev": {
+      "hu": "Mézes-mustáros glaze",
+      "en": "Honey mustard glaze",
+      "de": "Honig-Senf-Glasur",
+      "pl": "Glazura miodowo-musztardowa",
+      "sk": "Medovo-horčicová glazúra",
+      "ro": "Glazură cu miere și muștar",
+      "uk": "Медово-гірчична глазур"
+     },
+     "ar": 1000
+    },
+    {
+     "nev": {
+      "hu": "Krémes cheddar szósz",
+      "en": "Creamy cheddar sauce",
+      "de": "Cremige Cheddarsauce",
+      "pl": "Kremowy sos cheddar",
+      "sk": "Krémová čedarová omáčka",
+      "ro": "Sos cremos de cheddar",
+      "uk": "Вершковий соус чедер"
+     },
+     "ar": 1100
+    },
+    {
+     "nev": {
+      "hu": "Vörösboros jus",
+      "en": "Red wine jus",
+      "de": "Rotweinjus",
+      "pl": "Jus z czerwonego wina",
+      "sk": "Jus z červeného vína",
+      "ro": "Jus cu vin roșu",
+      "uk": "Жу з червоного вина"
+     },
+     "ar": 1200
+    },
+    {
+     "nev": {
+      "hu": "Parmezán szósz",
+      "en": "Parmesan sauce",
+      "de": "Parmesansauce",
+      "pl": "Sos parmezanowy",
+      "sk": "Parmezánová omáčka",
+      "ro": "Sos de parmezan",
+      "uk": "Соус із пармезану"
+     },
+     "ar": 1600
+    },
+    {
+     "nev": {
+      "hu": "Mirage Signature – Szarvasgombás jus",
+      "en": "Mirage Signature – Truffle jus",
+      "de": "Mirage Signature – Trüffeljus",
+      "pl": "Mirage Signature – Jus truflowy",
+      "sk": "Mirage Signature – Hľuzovkové jus",
+      "ro": "Mirage Signature – Jus cu trufe",
+      "uk": "Mirage Signature – Трюфельний жу"
+     },
+     "ar": 1600
+    },
+    {
+     "nev": {
+      "hu": "Chimichurri szósz",
+      "en": "Chimichurri sauce",
+      "de": "Chimichurri-Sauce",
+      "pl": "Sos chimichurri",
+      "sk": "Omáčka chimichurri",
+      "ro": "Sos chimichurri",
+      "uk": "Соус чимічурі"
+     },
+     "ar": 1200
+    },
+    {
+     "nev": {
+      "hu": "Chili, méz, Laphroaig Whiskey +18 szósz",
+      "en": "Chilli, honey and Laphroaig whisky sauce (18+)",
+      "de": "Sauce mit Chili, Honig und Laphroaig-Whisky (ab 18)",
+      "pl": "Sos z chili, miodem i whisky Laphroaig (18+)",
+      "sk": "Omáčka s chilli, medom a whisky Laphroaig (18+)",
+      "ro": "Sos cu chili, miere și whisky Laphroaig (18+)",
+      "uk": "Соус із чилі, медом і віскі Laphroaig (18+)"
+     },
+     "ar": 1300
+    }
+   ]
+  },
+  {
+   "id": "foetel",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Paprikás csirke, sodort tészta, uborkasaláta",
+      "en": "Chicken Paprikash, Noodles, Cucumber Salad",
+      "de": "Paprikahuhn, Nudeln, Gurkensalat",
+      "pl": "Kurczak w sosie paprykowym, kluski, mizeria",
+      "sk": "Kurací paprikáš, cestoviny, uhorkový šalát",
+      "ro": "Papricaș de pui, paste, salată de castraveți",
+      "uk": "Курячий паприкаш, локшина, салат з огірків"
+     },
+     "ar": 5700
+    },
+    {
+     "nev": {
+      "hu": "Kacsamell, édesburgonya püré, sült cékla, ribizlis jus",
+      "en": "Duck Breast, Sweet Potato Puree, Roasted Beetroot, Redcurrant Jus",
+      "de": "Entenbrust, Süßkartoffelpüree, gebackene Rote Bete, Johannisbeerjus",
+      "pl": "Pierś z kaczki, puree z batatów, pieczony burak, jus porzeczkowy",
+      "sk": "Kačacie prsia, batatové pyré, pečená cvikla, ríbezľové jus",
+      "ro": "Piept de rață, piure de cartofi dulci, sfeclă coaptă, jus de coacăze",
+      "uk": "Качина грудка, пюре з батату, печений буряк, смородиновий жу"
+     },
+     "ar": 7400
+    },
+    {
+     "nev": {
+      "hu": "Josperben sült mangalicaszűz, bácskai rizseshús, szecsuáni borsos répa",
+      "en": "Josper-Grilled Mangalica Tenderloin, Bácska-Style Braised Rice, Sichuan Pepper Glazed Carrots",
+      "de": "Mangalica-Filet aus dem Josper, Reisfleisch nach Batschka-Art, Karotten mit Szechuanpfeffer",
+      "pl": "Polędwiczka z mangalicy z pieca Josper, ryż z mięsem po baczkowsku, marchew z pieprzem syczuańskim",
+      "sk": "Panenka z mangalice z pece Josper, báčske rizoto s mäsom, mrkva so sečuánskym korením",
+      "ro": "Mușchiuleț de Mangalița la Josper, orez cu carne ca în Bačka, morcovi cu piper de Sichuan",
+      "uk": "Вирізка мангалиці з печі Josper, рис із м'ясом по-бацьки, морква з сичуанським перцем"
+     },
+     "ar": 8500
+    },
+    {
+     "nev": {
+      "hu": "Borjú bécsi, petrezselymes burgonya, káposztasaláta",
+      "en": "Wiener Schnitzel, Potatoes with Parsley, Coleslaw",
+      "de": "Wiener Schnitzel vom Kalb, Petersilienkartoffeln, Krautsalat",
+      "pl": "Sznycel wiedeński z cielęciny, ziemniaki z pietruszką, surówka z kapusty",
+      "sk": "Viedenský teľací rezeň, petržlenové zemiaky, kapustový šalát",
+      "ro": "Șnițel vienez de vițel, cartofi cu pătrunjel, salată de varză",
+      "uk": "Віденський шніцель із телятини, картопля з петрушкою, салат із капусти"
+     },
+     "ar": 7900
+    },
+    {
+     "nev": {
+      "hu": "Marhapofa, pirított tarhonya rizottó",
+      "en": "Beef Cheek, Toasted Tarhonya Risotto",
+      "de": "Rinderbacke, Risotto aus geröstetem Tarhonya (Eiergraupen)",
+      "pl": "Policzek wołowy, risotto z prażonej tarhoni",
+      "sk": "Hovädzie líčka, rizoto z praženej tarhone",
+      "ro": "Obraz de vită, risotto din tarhonya prăjită",
+      "uk": "Яловичі щічки, різото з обсмаженої тархоні"
+     },
+     "ar": 7600
+    },
+    {
+     "nev": {
+      "hu": "Harcsafilé, kapros juhtúrós lángos, sült paprikasaláta",
+      "en": "Catfish Fillet, Dill & Sheep’s Curd Lángos, Roasted Pepper Salad",
+      "de": "Welsfilet, Lángos mit Dill und Schafsquark, Salat aus gebratener Paprika",
+      "pl": "Filet z suma, langosz z koperkiem i bryndzą, sałatka z pieczonej papryki",
+      "sk": "Filet zo sumca, langoš s kôprom a bryndzou, šalát z pečenej papriky",
+      "ro": "File de somn, langoș cu mărar și brânză de oaie, salată de ardei copți",
+      "uk": "Філе сома, лангош із кропом і овечим сиром, салат із печеного перцю"
+     },
+     "ar": 6600
+    },
+    {
+     "nev": {
+      "hu": "Tagliatelle, pirított marhacsíkok, erdei gomba",
+      "en": "Tagliatelle, Roasted Beef Strips, Wild Mushrooms",
+      "de": "Tagliatelle, gebratene Rinderstreifen, Waldpilze",
+      "pl": "Tagliatelle, smażone paski wołowiny, grzyby leśne",
+      "sk": "Tagliatelle, opekané hovädzie rezančeky, lesné huby",
+      "ro": "Tagliatelle, fâșii de vită rumenite, ciuperci de pădure",
+      "uk": "Тальятеле, обсмажені смужки яловичини, лісові гриби"
+     },
+     "ar": 6900
+    },
+    {
+     "nev": {
+      "hu": "Carbonara spagetti",
+      "en": "Spaghetti Carbonara",
+      "de": "Spaghetti Carbonara",
+      "pl": "Spaghetti carbonara",
+      "sk": "Špagety carbonara",
+      "ro": "Spaghete carbonara",
+      "uk": "Спагеті карбонара"
+     },
+     "ar": 4500
+    },
+    {
+     "nev": {
+      "hu": "Füstös, lassan sült marhaszegy, mac & cheese, pikáns káposztasaláta",
+      "en": "Smoked Slow-Roasted Beef Brisket, Mac & Cheese, Tangy Coleslaw",
+      "de": "Geräucherte, langsam gegarte Rinderbrust, Mac & Cheese, pikanter Krautsalat",
+      "pl": "Wędzony, wolno pieczony mostek wołowy, mac & cheese, pikantna surówka z kapusty",
+      "sk": "Údené, pomaly pečené hovädzie hrudie, mac & cheese, pikantný kapustový šalát",
+      "ro": "Piept de vită afumat, gătit lent, mac & cheese, salată de varză picantă",
+      "uk": "Копчена яловича грудинка повільного приготування, мак-н-чіз, пікантний салат із капусти"
+     },
+     "ar": 7000
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Mirage Signature - Chef's Selection",
+      "en": "Mirage Signature - Chef's Selection"
+     },
+     "ar": 7300,
+     "leiras": {
+      "hu": "Steak & szarvasgomba",
+      "en": "Steak & Truffle",
+      "de": "Steak & Trüffel",
+      "pl": "Stek i trufle",
+      "sk": "Steak a hľuzovka",
+      "ro": "Steak și trufe",
+      "uk": "Стейк і трюфель"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Pizza Margherita",
+      "en": "Pizza Margherita"
+     },
+     "ar": 3300,
+     "leiras": {
+      "hu": "San Marzano paradicsom, Fior di Latte, bazsalikom, parmezán",
+      "en": "San Marzano Tomato, Fior di Latte, Basil, Parmesan",
+      "de": "San-Marzano-Tomaten, Fior di Latte, Basilikum, Parmesan",
+      "pl": "Pomidory San Marzano, fior di latte, bazylia, parmezan",
+      "sk": "Paradajky San Marzano, fior di latte, bazalka, parmezán",
+      "ro": "Roșii San Marzano, fior di latte, busuioc, parmezan",
+      "uk": "Томати Сан-Марцано, фіор ді латте, базилік, пармезан"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Prosciutto Cotto",
+      "en": "Prosciutto Cotto"
+     },
+     "ar": 4600,
+     "leiras": {
+      "hu": "San Marzano paradicsom, Fior di Latte, Prágai sonka",
+      "en": "San Marzano Tomato, Fior di Latte, Prague Ham",
+      "de": "San-Marzano-Tomaten, Fior di Latte, Prager Schinken",
+      "pl": "Pomidory San Marzano, fior di latte, szynka praska",
+      "sk": "Paradajky San Marzano, fior di latte, pražská šunka",
+      "ro": "Roșii San Marzano, fior di latte, șuncă de Praga",
+      "uk": "Томати Сан-Марцано, фіор ді латте, празька шинка"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Diavola",
+      "en": "Diavola"
+     },
+     "ar": 4500,
+     "leiras": {
+      "hu": "San Marzano paradicsom, Fior di Latte, csípős szalámi",
+      "en": "San Marzano Tomato, Fior di Latte, Spicy Salami",
+      "de": "San-Marzano-Tomaten, Fior di Latte, scharfe Salami",
+      "pl": "Pomidory San Marzano, fior di latte, pikantne salami",
+      "sk": "Paradajky San Marzano, fior di latte, pikantná saláma",
+      "ro": "Roșii San Marzano, fior di latte, salam picant",
+      "uk": "Томати Сан-Марцано, фіор ді латте, гостра салямі"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Cinque Formaggi",
+      "en": "Cinque Formaggi"
+     },
+     "ar": 4900,
+     "leiras": {
+      "hu": "San Marzano paradicsom, 5 sajt, rukkola",
+      "en": "San Marzano Tomato, 5 Types of Cheese, Arugula",
+      "de": "San-Marzano-Tomaten, 5 Käsesorten, Rucola",
+      "pl": "Pomidory San Marzano, 5 serów, rukola",
+      "sk": "Paradajky San Marzano, 5 druhov syra, rukola",
+      "ro": "Roșii San Marzano, 5 feluri de brânză, rucola",
+      "uk": "Томати Сан-Марцано, 5 сирів, рукола"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Tartufo Funghi",
+      "en": "Tartufo Funghi"
+     },
+     "ar": 4400,
+     "leiras": {
+      "hu": "Mascarpone, szarvasgomba, gomba",
+      "en": "Mascarpone, Truffle, Mushroom",
+      "de": "Mascarpone, Trüffel, Pilze",
+      "pl": "Mascarpone, trufle, pieczarki",
+      "sk": "Mascarpone, hľuzovka, huby",
+      "ro": "Mascarpone, trufe, ciuperci",
+      "uk": "Маскарпоне, трюфель, гриби"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Pizza Parma",
+      "en": "Pizza Parma"
+     },
+     "ar": 5200,
+     "leiras": {
+      "hu": "24 hónapos pármai sonka, rukkola, parmezán, koktélparadicsom",
+      "en": "24-Month-Aged Parma Ham, Arugula, Parmesan, Cherry Tomatoes",
+      "de": "24 Monate gereifter Parmaschinken, Rucola, Parmesan, Kirschtomaten",
+      "pl": "24-miesięczna szynka parmeńska, rukola, parmezan, pomidorki koktajlowe",
+      "sk": "24-mesačná parmská šunka, rukola, parmezán, cherry paradajky",
+      "ro": "Prosciutto di Parma maturat 24 de luni, rucola, parmezan, roșii cherry",
+      "uk": "Пармська шинка 24-місячної витримки, рукола, пармезан, помідори чері"
+     }
+    },
+    {
+     "nev": {
+      "hu": "Pizzakenyér, fokhagymás olívaolaj",
+      "en": "Pizza Pane, Garlic Olive Oil",
+      "de": "Pizzabrot, Knoblauch-Olivenöl",
+      "pl": "Chleb pizzowy, oliwa czosnkowa",
+      "sk": "Pizzový chlieb, cesnakový olivový olej",
+      "ro": "Pâine de pizza, ulei de măsline cu usturoi",
+      "uk": "Хліб для піци, часникова оливкова олія"
+     },
+     "ar": 1100
+    },
+    {
+     "nev": {
+      "hu": "Pizzakenyér, rozmaring, olívaolaj, tengeri só",
+      "en": "Pizza Pane, Rosemary, Olive Oil, Sea Salt",
+      "de": "Pizzabrot, Rosmarin, Olivenöl, Meersalz",
+      "pl": "Chleb pizzowy, rozmaryn, oliwa, sól morska",
+      "sk": "Pizzový chlieb, rozmarín, olivový olej, morská soľ",
+      "ro": "Pâine de pizza, rozmarin, ulei de măsline, sare de mare",
+      "uk": "Хліб для піци, розмарин, оливкова олія, морська сіль"
+     },
+     "ar": 1100
+    }
+   ]
+  },
+  {
+   "id": "desszert",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Tiramisu, pisztácia, málna",
+      "en": "Tiramisu, Pistachio, Raspberry",
+      "de": "Tiramisu, Pistazie, Himbeere",
+      "pl": "Tiramisu, pistacje, maliny",
+      "sk": "Tiramisu, pistácie, maliny",
+      "ro": "Tiramisu, fistic, zmeură",
+      "uk": "Тірамісу, фісташки, малина"
+     },
+     "ar": 3000
+    },
+    {
+     "nev": {
+      "hu": "Mirage Signature - Rántott tarhonya, vanília sodó, gönci barackpálinkás lekvár",
+      "en": "Mirage Signature - Fried Egg Barley, Vanilla Custard, Apricot Jam with Gönci Apricot Pálinka",
+      "de": "Mirage Signature – Gebackene Tarhonya (Eiergraupen), Vanillesauce, Marmelade mit Aprikosen-Pálinka aus Gönc",
+      "pl": "Mirage Signature – Smażona tarhonia, sos waniliowy, konfitura z palinką morelową z Gönc",
+      "sk": "Mirage Signature – Vyprážaná tarhoňa, vanilkový krém, lekvár s marhuľovou pálenkou z Gönca",
+      "ro": "Mirage Signature – Tarhonya prăjită, sos de vanilie, gem cu pălincă de caise din Gönc",
+      "uk": "Mirage Signature – Смажена тархоня, ванільний соус, джем з абрикосовою палінкою з Генца"
+     },
+     "ar": 3300
+    },
+    {
+     "nev": {
+      "hu": "Meleg csokoládébrownie, sós karamell, vaníliafagylalt",
+      "en": "Warm Chocolate Brownie, Salted Caramel, Vanilla Ice Cream",
+      "de": "Warmer Schokoladenbrownie, Salzkaramell, Vanilleeis",
+      "pl": "Ciepłe brownie czekoladowe, słony karmel, lody waniliowe",
+      "sk": "Teplé čokoládové brownie, slaný karamel, vanilková zmrzlina",
+      "ro": "Brownie cald de ciocolată, caramel sărat, înghețată de vanilie",
+      "uk": "Теплий шоколадний брауні, солона карамель, ванільне морозиво"
+     },
+     "ar": 2700
+    }
+   ]
+  },
+  {
+   "id": "gyerek",
+   "tetelek": [
+    {
+     "nev": {
+      "hu": "Húsleves, csigatészta",
+      "en": "Free Range Bouillon, Hungarian „Snail” Pasta",
+      "de": "Fleischbrühe mit Schneckennudeln",
+      "pl": "Rosół z makaronem ślimaczki",
+      "sk": "Mäsový vývar so slimáčikmi",
+      "ro": "Supă de carne cu melcișori",
+      "uk": "Бульйон із локшиною-равликами"
+     },
+     "ar": 1600
+    },
+    {
+     "nev": {
+      "hu": "Bolognai spagetti",
+      "en": "Spaghetti Bolognese",
+      "de": "Spaghetti Bolognese",
+      "pl": "Spaghetti bolognese",
+      "sk": "Bolonské špagety",
+      "ro": "Spaghete bolognese",
+      "uk": "Спагеті болоньєзе"
+     },
+     "ar": 2500
+    },
+    {
+     "nev": {
+      "hu": "Brokkolival töltött tészta, sajtmártás",
+      "en": "Broccoli Stuffed Pasta, Cheese Sauce",
+      "de": "Gefüllte Pasta mit Brokkoli, Käsesauce",
+      "pl": "Makaron nadziewany brokułami, sos serowy",
+      "sk": "Cestoviny plnené brokolicou, syrová omáčka",
+      "ro": "Paste umplute cu broccoli, sos de brânză",
+      "uk": "Паста з начинкою з броколі, сирний соус"
+     },
+     "ar": 2500
+    },
+    {
+     "nev": {
+      "hu": "Chips-bundás csirkemell",
+      "en": "Chips-Coated Chicken Nuggets",
+      "de": "Hähnchenbrust in Chipskruste",
+      "pl": "Pierś z kurczaka w panierce z chipsów",
+      "sk": "Kuracie prsia v čipsovom obale",
+      "ro": "Piept de pui în crustă de chips",
+      "uk": "Куряча грудка в паніровці з чипсів"
+     },
+     "ar": 2300
+    },
+    {
+     "nev": {
+      "hu": "Mini burger, sült burgonya",
+      "en": "Mini Burger, French Fries",
+      "de": "Mini-Burger, Pommes frites",
+      "pl": "Mini burger, frytki",
+      "sk": "Mini burger, hranolky",
+      "ro": "Mini burger, cartofi prăjiți",
+      "uk": "Міні-бургер, картопля фрі"
+     },
+     "ar": 3100
+    },
+    {
+     "nev": {
+      "hu": "Mini margherita pizza",
+      "en": "Mini Margherita Pizza",
+      "de": "Mini-Pizza Margherita",
+      "pl": "Mini pizza margherita",
+      "sk": "Mini pizza margherita",
+      "ro": "Mini pizza margherita",
+      "uk": "Міні-піца маргарита"
+     },
+     "ar": 2400
+    },
+    {
+     "nev": {
+      "hu": "Sült burgonya",
+      "en": "French Fries",
+      "de": "Pommes frites",
+      "pl": "Frytki",
+      "sk": "Hranolky",
+      "ro": "Cartofi prăjiți",
+      "uk": "Картопля фрі"
+     },
+     "ar": 1200
+    },
+    {
+     "nev": {
+      "hu": "Burgonyapüré",
+      "en": "Mashed Potatoes",
+      "de": "Kartoffelpüree",
+      "pl": "Puree ziemniaczane",
+      "sk": "Zemiaková kaša",
+      "ro": "Piure de cartofi",
+      "uk": "Картопляне пюре"
+     },
+     "ar": 1200
+    },
+    {
+     "nev": {
+      "hu": "Párolt rizs",
+      "en": "Steamed Rice",
+      "de": "Gedünsteter Reis",
+      "pl": "Ryż na parze",
+      "sk": "Dusená ryža",
+      "ro": "Orez fiert",
+      "uk": "Варений рис"
+     },
+     "ar": 800
+    }
+   ]
+  }
+ ]
+}

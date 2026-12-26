@@ -258,6 +258,11 @@ ul.rules li::marker{color:var(--arany)}
 .lep button[disabled]{opacity:.3}
 .lep b{width:76px;text-align:center;font:700 30px/1 var(--fs)}
 .tr .pipa{width:44px;height:44px;border:2px solid var(--arany);text-align:center;font:700 26px/40px var(--fs);flex:none}
+.ugras{margin:0 0 26px}.ugras .btn{margin-right:14px}
+.ful{margin-bottom:18px}
+.ful button{height:64px;padding:0 22px;margin:0 8px 8px 0;border:1px solid var(--arany);background:var(--krem);font-size:20px;font-weight:700}
+.ful .cur{background:var(--bb);color:var(--krem)}
+#dBody .tr .n small{display:block;font:700 15px/1.3 var(--fs);letter-spacing:.08em;text-transform:uppercase;color:var(--szoveg2);margin-bottom:4px}
 .csop{margin:24px 0 10px;font:700 18px/1.2 var(--fs);letter-spacing:.08em;text-transform:uppercase;color:var(--szoveg2)}
 .tr.mb{padding:12px 26px}
 .tr.mb .l{min-width:70px;font-size:20px;color:var(--szoveg2);text-align:right;white-space:nowrap}
@@ -667,7 +672,6 @@ uk:{mi_about:"Сучасне бістро зі стейками та відкр�
  dd_classic:"Вирізка USA Prime, вершкове картопляне пюре, соус із зеленого перцю",dd_sig:"Рібай Angus (Nagyberek), картопля фрі з пармезаном і трюфелем, трюфельний жус",dd_exp:"Вагю з екоферми Faluvégi, трюфельне пюре, трюфельний жус",dd_taste:"Вирізка Charolais, США та Уругвай",dd_tatar:"Тартар із яловичини, грінки, овочі",dd_gulyas:"Гуляш із баранини породи ракка",dd_pizza:"Неаполітанська піца зі стейком і трюфелем",dd_dessert:"Смажена тархоня, ванільний крем, джем з абрикосовою паленкою з Генца"}
 };
 for (const l in X) Object.assign(L[l], X[l]);
-const DISHES = [["Mirage Classic","classic",39900],["Mirage Signature","sig",42900],["Mirage Experience","exp",59900],["@n_taste","taste",39900],["Mirage Signature tatár","tatar",6990],["Mirage Signature gulyás","gulyas",3190],["Mirage Signature pizza","pizza",5990],["Mirage Signature desszert","dessert",3290]];
 
 /* ---------------- helpers ---------------- */
 const $ = s => document.querySelector(s);
@@ -763,6 +767,33 @@ uk:{services:"Наші послуги",own:"Наші власні локації
  vc_note:"Бронюйте безпосередньо на сайті Villa Cuvée або запитайте на рецепції.",qr_tuba:"Більше про Tuba Tanya",qr_villa:"Забронюйте Villa Cuvée онлайн"}
 };
 for (const l in P) Object.assign(L[l], P[l]);
+/* Mirage étlap: feliratok hu, en, de, pl, sk, ro, uk sorrendben */
+const ML = {
+ me_sef:["Séfajánlat","Chef's offer","Empfehlung des Küchenchefs","Propozycja szefa kuchni","Ponuka šéfkuchára","Oferta bucătarului-șef","Пропозиція шеф-кухаря"],
+ me_sef2:["Havonta megújuló, szezonális fogások az állandó étlapon kívül.","Seasonal dishes that change every month, not on the regular menu.","Saisonale Gerichte, die monatlich wechseln und nicht auf der Standardkarte stehen.","Sezonowe dania zmieniane co miesiąc, spoza stałej karty.","Sezónne jedlá, ktoré sa menia každý mesiac a nie sú v stálom menu.","Preparate de sezon, schimbate lunar, în afara meniului permanent.","Сезонні страви, що змінюються щомісяця й не входять до постійного меню."],
+ me_lap:["Étlap","Menu","Speisekarte","Menu","Jedálny lístok","Meniu","Меню"],
+ me_note:["Az étlap a mirage-etterem.hu oldalról származik, az árak változhatnak. Az allergénekről ott vagy az étteremben tájékozódhat.","The menu comes from mirage-etterem.hu; prices may change. For allergens, see the website or ask in the restaurant.","Die Speisekarte stammt von mirage-etterem.hu, Preise können sich ändern. Allergene finden Sie dort oder erfragen Sie im Restaurant.","Menu pochodzi ze strony mirage-etterem.hu, ceny mogą się zmienić. O alergeny prosimy pytać w restauracji lub sprawdzić na stronie.","Menu pochádza zo stránky mirage-etterem.hu, ceny sa môžu zmeniť. Alergény nájdete na stránke alebo sa opýtajte v reštaurácii.","Meniul provine de pe mirage-etterem.hu, prețurile se pot modifica. Alergenii sunt pe site sau îi puteți afla în restaurant.","Меню взято з mirage-etterem.hu, ціни можуть змінюватися. Про алергени дізнайтеся на сайті або в ресторані."],
+ me_nincs:["Az étlap most nem tölthető be. Megtalálja a mirage-etterem.hu oldalon.","The menu cannot be loaded right now. You can find it at mirage-etterem.hu.","Die Speisekarte kann gerade nicht geladen werden. Sie finden sie auf mirage-etterem.hu.","Nie można teraz wczytać menu. Znajduje się na stronie mirage-etterem.hu.","Menu sa teraz nedá načítať. Nájdete ho na mirage-etterem.hu.","Meniul nu poate fi încărcat acum. Îl găsiți pe mirage-etterem.hu.","Зараз меню не завантажується. Воно є на mirage-etterem.hu."],
+ ms_eloetel:["Előételek","Starters","Vorspeisen","Przystawki","Predjedlá","Aperitive","Закуски"],
+ ms_leves:["Levesek","Soups","Suppen","Zupy","Polievky","Supe","Супи"],
+ ms_steak:["Steak","Steak","Steak","Steki","Steaky","Steak","Стейки"],
+ ms_koret:["Köretek","Sides","Beilagen","Dodatki","Prílohy","Garnituri","Гарніри"],
+ ms_martas:["Mártások","Sauces","Saucen","Sosy","Omáčky","Sosuri","Соуси"],
+ ms_foetel:["Főételek","Main courses","Hauptgerichte","Dania główne","Hlavné jedlá","Feluri principale","Основні страви"],
+ ms_pizza:["Pizza","Pizza","Pizza","Pizza","Pizza","Pizza","Піца"],
+ ms_desszert:["Desszertek","Desserts","Desserts","Desery","Dezerty","Deserturi","Десерти"],
+ ms_gyerek:["Gyerekmenü","Kids' menu","Kinderkarte","Menu dla dzieci","Detské menu","Meniu pentru copii","Дитяче меню"],
+ mc_chef:["A séf ajánlása","Chef's selection","Auswahl des Küchenchefs","Wybór szefa kuchni","Výber šéfkuchára","Selecția bucătarului-șef","Вибір шеф-кухаря"],
+ mc_ribeye:["Rib-eye","Rib-eye","Rib-eye","Rib-eye","Rib-eye","Rib-eye","Рібай"],
+ mc_belszin:["Bélszín","Tenderloin","Filet","Polędwica","Sviečková","Mușchi de vită","Вирізка"],
+ mc_hatszin:["Hátszín","Striploin","Roastbeef","Rostbef","Roštenka","Vrăbioară","Стриплойн"],
+ mc_cuts:["Signature cuts","Signature cuts","Signature cuts","Signature cuts","Signature cuts","Signature cuts","Signature cuts"],
+ mc_wagyu:["Wagyu","Wagyu","Wagyu","Wagyu","Wagyu","Wagyu","Вагю"],
+ mc_kostolo:["Steak kóstoló","Steak tasting","Steak-Verkostung","Degustacja steków","Ochutnávka steakov","Degustare de steak","Дегустація стейків"],
+ mc_josper:["Josper & grill","Josper & grill","Josper & grill","Josper & grill","Josper & grill","Josper & grill","Josper & grill"],
+ mc_extra:["Steak extrák","Steak extras","Steak-Extras","Dodatki do steków","Doplnky k steakom","Extra pentru steak","Додатки до стейка"]
+};
+for (const k in ML) LANGS.forEach((l,i)=>{ L[l][k] = ML[k][i]; });
 PHONE.tuba = "+36 30 300 2988"; PHONE.villa = "+36 21 3500 222";
 /* ---- galériák, térképvázlat, Villa Cuvée foglalás, magyar programajánló ---- */
 const GAL = {
@@ -773,7 +804,7 @@ const GAL = {
   villa:["villa_room","villa_pool","villa_bar","villa_sauna","villa_breakfast","villa_room2","villa_apt","villa_event","villa_room3"]
 };
 /* az Éttermek és bárok oldalon a képsor a kiválasztott hely saját fotóiból áll */
-const HELYGAL = {etterem:["b_etterem1","b_etterem2","b_etterem3","b_etterem4"],mirage:["b_mirage1","b_mirage2","b_mirage3"],kavezo:["b_kavezo1"],retro:["b_retro1","b_retro2","b_retro3"],kamilla:["b_kamilla1","b_kamilla2","b_kamilla3","b_kamilla4"]};
+const HELYGAL = {etterem:["b_etterem1","b_etterem2","b_etterem3","b_etterem4"],mirage:["b_mirage1","b_mirage2","b_mirage3"],kavezo:["b_kavezo1","b_kavezo2"],retro:["b_retro1","b_retro2","b_retro3"],kamilla:["b_kamilla1","b_kamilla2","b_kamilla3","b_kamilla4"]};
 const Q = {
 hu:{abroadT:"Külföld · személyi / útlevél",abroadS:"Romániában található: határátlépés, személyi igazolvány vagy útlevél szükséges. Romániában az idő egy órával több.",abroad:"Külföldi program (Románia): határátlépés, a belépéshez személyi igazolvány vagy útlevél szükséges. Az időpont magyar idő szerint értendő.",vb_form:"Foglaljon közvetlenül itt, a Villa Cuvée foglalási rendszerében, vagy vigye magával a QR-kóddal.",vbook:"Villa Cuvée foglalás",vb_title:"Foglaljon a Villa Cuvée-be",vb_text:"Olvassa be a QR-kódot, és foglaljon közvetlenül a Villa Cuvée online foglalási oldalán. Kérdés esetén hívja a villát, vagy forduljon recepciónkhoz.",close:"Bezárás",approach:"Megközelítés",fromHotel:"a szállodától",approx:"kb.",
  qr_villa:"Ismerje meg a Villa Cuvée-t",vc_note:"Foglaláshoz érintse meg a „Villa Cuvée foglalás” gombot, vagy kérdezze recepciónkat.",
@@ -1072,6 +1103,25 @@ function renderHome(){
   tick();
 }
 function card(title,meta,big){return `<div class="card"><b>${title}</b>${meta?`<div class="meta">${meta}</div>`:""}${big?`<div class="big">${big}</div>`:""}</div>`}
+/* ---------------- Mirage: havi séfajánlat és étlap (data/mirage.json, a tools/mirage_menu.py tölti a mirage-etterem.hu-ról) ---------------- */
+let MENU = null, menuFul = "steak";
+async function loadMenu(){
+  try {
+    const r = await fetch("data/mirage.json?t="+Date.now(),{cache:"no-store"}); if (!r.ok) return;
+    const uj = await r.json(); if (!uj.sef || !uj.etlap || (MENU && JSON.stringify(uj)===JSON.stringify(MENU))) return;
+    const elso = !MENU; MENU = uj;
+    if (elso && page==="mirage") show("mirage");   // később csak a következő megnyitáskor frissül, hogy olvasás közben ne ugorjon el
+  } catch(e) {}
+}
+const mNev = x => esc(x[lang]||x.en||x.hu);
+const mTetel = x => `<div class="tr">${`<span class="n">${x.fogas?`<small>${mNev(x.fogas)}</small>`:""}${mNev(x.nev)}${x.leiras?`<span class="d">${mNev(x.leiras)}</span>`:""}</span>`}<span class="p">${x.dkg?x.ar.toLocaleString("hu-HU").replace(/\s/g,"\u00a0")+"\u00a0"+t("unit"):ft(x.ar).replace(/ /g,"\u00a0")}</span></div>`;
+const mLista = () => { const sz = MENU.etlap.find(z=>z.id===menuFul)||MENU.etlap[0]; return sz.tetelek.map(x=>(x.csop?`<div class="csop">${t("mc_"+x.csop)}</div>`:"")+mTetel(x)).join(""); };
+function menuHTML(){
+  if (!MENU) return `<p class="note">${t("me_nincs")}</p>`;
+  return `<h3 id="mSef">${t("me_sef")}</h3><p class="bev" style="margin:0 0 18px">${t("me_sef2")}</p>${MENU.sef.map(mTetel).join("")}
+    <h3 id="mLap">${t("me_lap")}</h3><div class="ful">${MENU.etlap.map(z=>`<button data-ful="${z.id}" class="${z.id===menuFul?"cur":""}">${t("ms_"+z.id)}</button>`).join("")}</div><div id="mLista">${mLista()}</div>
+    <p class="note">${t("me_note")}</p>`;
+}
 const PAGES = {
   wellness:{img:"elmeny",body:()=>`<p class="lead">${t("w_intro")}</p>
     <h3>${t("pools")}</h3><div class="cards">
@@ -1086,13 +1136,10 @@ const PAGES = {
     ${MASSAGES.map(g=>`<h3>${t("cat_"+g.cat)}</h3>`+g.items.map(m=>`<button class="tr" data-book="massage" data-treat="${esc(m[0])}"><span class="n">${esc(m[0])}</span><span class="d">${m[1]} ${t("min")}</span><span class="p">${ft(m[2])}</span><span class="go">${t("book")}</span></button>`).join("")).join("")}
     <p class="note">${t("m_rule")}</p>`},
   mirage:{img:"steak",cta:()=>`<button class="btn big gold" data-book="table">${t("bookTable")} →</button>`,body:()=>`<p class="lead">${t("mi_intro")}</p>
+    ${MENU?`<div class="ugras"><button class="btn gold" data-ugras="mSef">${t("me_sef")} ↓</button><button class="btn" data-ugras="mLap">${t("me_lap")} ↓</button></div>`:""}
     <div class="cards">${card(t("hours"),dayRange(3,6),"12:00–22:00")}${card("Mirage",C.restaurant.capacity+" "+t("seats"),esc(PHONE.mirage))}</div>
+    ${menuHTML()}
     <p class="about">${t("mi_about")}</p>
-    <div class="strip"><img src="img/m_steak.jpg" alt=""><img src="img/m_kitchen.jpg" alt=""><img src="img/m_pizza.jpg" alt=""></div>
-    <h3>${t("menu_h")}</h3>
-    ${DISHES.map(d=>`<div class="tr"><span class="n">${d[0][0]==="@"?t(d[0].slice(1)):esc(d[0])}<span class="d">${t("dd_"+d[1])}</span></span><span class="p">${ft(d[2])}</span></div>`).join("")}
-    <div class="tr"><span class="n">${t("dry")}<span class="d">Picanha · T-bone · Tomahawk · Rib-eye · Wagyu A5</span></span><span class="p">890–2490 ${t("unit")}</span></div>
-    <p class="note">${t("menu_note")}</p>
     <img class="wide" src="img/mirage.jpg" alt="">`},
   dining:{img:"kavezo",body:()=>[
     ["etterem",t("d1"),t("d1d"),`${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00`],
@@ -1497,6 +1544,8 @@ document.addEventListener("click", e=>{
   if (d.mk) return makettGomb(d.mk);
   if (d.conc) return concGomb(d.conc, d);
   if (d.cel) return terkepCel(d.cel);
+  if (d.ugras){ const e = $("#"+d.ugras), k = $("#stage").getBoundingClientRect().width/1920; return $("#dBody").scrollTo({top:$("#dBody").scrollTop+(e.getBoundingClientRect().top-$("#dBody").getBoundingClientRect().top)/k-30,behavior:"smooth"}); }
+  if (d.ful){ menuFul = d.ful; document.querySelectorAll("[data-ful]").forEach(b=>b.classList.toggle("cur",b.dataset.ful===menuFul)); $("#mLista").innerHTML = mLista(); return; }
   if (d.go) return show(d.go);
   if (d.book) return openBook(d.book, d.treat);
   if (!bk) return;
@@ -1551,6 +1600,7 @@ try { mk = window.THREE && window.Makett ? Makett.indul({canvas:$("#mk"),cimkek:
 if (mk) mk.fut(true); else { $("#mk").insertAdjacentHTML("afterend",'<img id="mkhiba" src="img/hero.jpg" alt="">'); $("#mkg").style.display="none"; }
 loadProg();
 loadTerasz(); setInterval(loadTerasz,300000);
+loadMenu(); setInterval(loadMenu,1800000);
 }
 </script>
 </body>
