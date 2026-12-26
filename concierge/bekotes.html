@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concierge bekötés</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Lato:wght@400;700&display=swap">
+<style>
+/*
+VOICE: belső, technikai beállítóoldal a recepciónak; egyszerű, nyugodt.
+IDEA: a Délibáb arculat egyetlen űrlapja.
+PICTURE: maga az űrlap.
+COLOUR and TYPE: termál homok, Burgundy Black, arany vonal; Playfair Display + Lato.
+LAYOUT: egy oszlop, nagy érintési célpontok.
+*/
+:root{--bb:#24191c;--homok:#efeae3;--krem:#f4f1ec;--arany:#c8a15a;--nap:#f0bf42}
+*{box-sizing:border-box}
+body{margin:0;background:var(--homok);color:var(--bb);font:18px/1.55 Lato,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+h1{font:500 38px/1.15 "Playfair Display",Georgia,serif;letter-spacing:.03em;margin:0 0 8px}
+p{margin:8px 0}
+fieldset{border:0;border-top:1px solid var(--arany);margin:30px 0 0;padding:18px 0 0}
+legend{font:700 14px/1 Lato;letter-spacing:.2em;text-transform:uppercase;color:#9a7a3e;padding-right:14px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+small{font-weight:400;color:#5f5853}
+input,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid rgba(36,25,28,.3);border-radius:0;background:#fff}
+textarea{min-height:110px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+button{font:700 15px/1 Lato;letter-spacing:.1em;text-transform:uppercase;min-height:54px;padding:0 24px;border:1px solid var(--nap);background:transparent;color:var(--bb);cursor:pointer}
+button.main{background:var(--nap)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--bb);outline-offset:2px}
+#msg{margin-top:20px;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <h1>Concierge bekötés</h1>
+  <p>Itt kapcsolható be, hogy a kijelzőn leadott kérések e-mailben elmenjenek. Az adatok csak ezen a készüléken, a böngésző tárolójában maradnak.</p>
+  <form id="f">
+    <label for="url">Webalkalmazás címe <small>(https://script.google.com/macros/s/…/exec)</small></label><input id="url" autocomplete="off">
+    <label for="kulcs">Kulcs</label><input id="kulcs" autocomplete="off">
+    <div class="row">
+      <button class="main" type="submit">Mentés és próbalevél</button>
+      <button type="button" id="link">Link másolása másik készülékhez</button>
+      <button type="button" id="del">Küldés kikapcsolása</button>
+      <button type="button" id="go">Vissza a kijelzőhöz</button>
+    </div>
+    <p id="msg" role="status"></p>
+  </form>
+</main>
+<script src="kuldes.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), msg = s => { $("msg").textContent = s; };
+const b = () => ({url:$("url").value.trim(), kulcs:$("kulcs").value.trim()});
+const ment = KULDES.beallitas() || {url:"",kulcs:""}, h = new URLSearchParams(location.hash.slice(1));
+$("url").value = h.get("u") || ment.url; $("kulcs").value = h.get("k") || ment.kulcs;
+if (h.get("u")){ history.replaceState(null,"",location.pathname); msg("A linkből kitöltve. A bekapcsoláshoz nyomja meg a Mentés és próbalevél gombot."); }
+else msg(ment.url ? "A küldés ezen a készüléken be van kapcsolva." : "A küldés ezen a készüléken ki van kapcsolva.");
+let megy = false;
+$("f").addEventListener("submit", e=>{
+  e.preventDefault(); if (megy) return;
+  const x = b(); if (!KULDES.jo(x)) return msg("A cím vagy a kulcs nem jó. A cím https://script.google.com/ kezdetű és /exec a vége.");
+  megy = true; msg("Próbalevél küldése…");
+  KULDES.kuld(x,{id:KULDES.ujId(),kat:"PRÓBA",szoba:"0",nev:"Próbaüzenet",nyelv:"magyar",tetelek:[],megj:"Ez a bekötés próbája, nincs vele teendő."}).then(()=>{
+    try { localStorage.setItem("conciergeKuldes",JSON.stringify(x)); msg("A próbalevél elment, és a küldés ezen a készüléken be van kapcsolva. Nézze meg, hogy a levél megérkezett-e."); }
+    catch(err){ msg("A próbalevél elment, de ez a böngésző nem enged tárolást, ezért a küldés nincs bekapcsolva."); }
+  }, err=>msg("A próbalevél nem ment el, ezért nem mentettem semmit. "+(err.message==="kulcs"?"A kulcs nem egyezik.":err.message==="sok"?"Túl sok levél ment ki rövid idő alatt, próbálja később.":"Ellenőrizze a címet, és hogy a telepítésnél a hozzáférés „Bárki” legyen."))).then(()=>{ megy = false; });
+});
+$("link").addEventListener("click", ()=>{ const x=b(); if (!KULDES.jo(x)) return msg("Előbb töltse ki a címet és a kulcsot.");
+  const l = location.href.split("#")[0]+"#u="+encodeURIComponent(x.url)+"&k="+x.kulcs;
+  (navigator.clipboard ? navigator.clipboard.writeText(l) : Promise.reject()).then(()=>msg("Kimásolva. A link a kulcsot is tartalmazza, ezért ne ossza meg nyilvánosan."), ()=>msg("Ez a böngésző nem enged másolást.")); });
+$("del").addEventListener("click", ()=>{ try{ localStorage.removeItem("conciergeKuldes"); }catch(e){} $("url").value=$("kulcs").value=""; msg("A küldés ezen a készüléken ki van kapcsolva."); });
+$("go").addEventListener("click", ()=>{ location.href="./"; });
+}
+</script>
+</body>
+</html>
