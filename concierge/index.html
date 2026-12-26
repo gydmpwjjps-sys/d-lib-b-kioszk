@@ -84,7 +84,7 @@ h1,h2,h3{margin:0;text-wrap:balance}
 .hs .clock{margin:0;padding:0;border:0;text-align:left;font-size:58px}
 .hs .date{margin:8px 0 0;text-align:left;font-size:18px;letter-spacing:.02em}
 .hs h1{font:500 34px/1.1 var(--fc);margin:22px 0 12px}
-#hely button{display:block;width:100%;height:50px;padding:0 16px;text-align:left;font-size:21px;line-height:1.15;border-top:1px solid rgba(200,161,90,.28)}
+#hely button{display:block;width:100%;height:47px;padding:0 16px;text-align:left;font-size:21px;line-height:1.15;border-top:1px solid rgba(200,161,90,.28)}
 #hely .on{background:var(--nap);color:var(--bb);font-weight:700}
 .hs .ver{position:absolute;left:0;right:0;bottom:8px;margin:0}
 #home .langs{position:absolute;right:30px;top:26px;display:flex}
@@ -853,37 +853,51 @@ function sightModal(id){
 
 /* ---------------- concierge szövegek ---------------- */
 const CT = {
-hu:{n_furdo:"Átjáró a HungaroSpa fürdőbe",h_furdo:"Földszint: a recepció melletti folyosóról az udvarra, onnan a szabadban",
+hu:{n_dohanyzo:"Kijelölt dohányzóhely",h_dohanyzo:"Földszint: átrium a Mirage Kávézó és a Délibáb Étterem között",
+ c_dohanyzo:"Dohányozni csak itt szabad. A szállodában mindenhol máshol tilos a dohányzás.",
+ n_furdo:"Átjáró a HungaroSpa fürdőbe",h_furdo:"Földszint: a recepció melletti folyosóról az udvarra, onnan a szabadban",
  c_furdo:"Karszalag szükséges hozzá: a recepción megvásárolható, és sok csomagajánlatunk tartalmazza. Akárhányszor átmehet és visszajöhet vele.",c_furdoNyit:"Nyitva a fürdő mindenkori nyitvatartása szerint",
  c_where:"Merre találom?",c_here:"Ön itt áll",c_floors:"Emeletek",c_full:"Teljes nézet",c_more:"Részletek",
  n_jatszohaz:"Játszóház",n_konditerem:"Konditerem",n_fodraszat:"Fodrászat",n_kozmetika:"Kozmetika",n_pedikur:"Pedikűr",n_konferencia:"Konferenciaterem",
  h_recepcio:"Földszint, itt a lobbyban",h_mirage:"Földszint, Standard szárny, az utca felőli végén",h_kavezo:"Földszint, Standard szárny, a lobby mellett",h_etterem:"Földszint, a Mirage Kávézón túl",h_kamilla:"Földszint, Superior szárny, az utca felől",h_retro:"Földszint, a játszóház mellett",h_wellness:"Földszint, a Superior szárny mögött",h_masszazs:"Földszint, a wellness mellett",h_medi:"Földszint, Classic szárny",h_jatszohaz:"Földszint, a hátsó épületben",h_konditerem:"Földszint, Classic szárny, az utca felől",h_fodraszat:"Földszint, Classic szárny, a lobby mellett",h_kozmetika:"Földszint, Superior szárny, a Kamilla Bár mellett",h_pedikur:"Földszint, Superior szárny, a Kamilla Bár mellett",h_konferencia:"Földszint, a Délibáb Étteremen túl"},
-en:{n_furdo:"Passage to HungaroSpa baths",h_furdo:"Ground floor: from the corridor by reception into the courtyard, then outdoors",
+en:{n_dohanyzo:"Designated smoking area",h_dohanyzo:"Ground floor: atrium between the Mirage Café and the Délibáb Restaurant",
+ c_dohanyzo:"Smoking is allowed only here. It is prohibited everywhere else in the hotel.",
+ n_furdo:"Passage to HungaroSpa baths",h_furdo:"Ground floor: from the corridor by reception into the courtyard, then outdoors",
  c_furdo:"You need a wristband: you can buy one at reception, and many of our packages include it. Go back and forth as often as you like.",c_furdoNyit:"Open whenever the baths are open",
  c_where:"Where is it?",c_here:"You are here",c_floors:"Upper floors",c_full:"Full view",c_more:"Details",
  n_jatszohaz:"Play house",n_konditerem:"Gym",n_fodraszat:"Hairdresser",n_kozmetika:"Beauty salon",n_pedikur:"Pedicure",n_konferencia:"Conference hall",
  h_recepcio:"Ground floor, here in the lobby",h_mirage:"Ground floor, Standard wing, at the street end",h_kavezo:"Ground floor, Standard wing, next to the lobby",h_etterem:"Ground floor, beyond the Mirage Café",h_kamilla:"Ground floor, Superior wing, street side",h_retro:"Ground floor, next to the play house",h_wellness:"Ground floor, behind the Superior wing",h_masszazs:"Ground floor, next to the wellness area",h_medi:"Ground floor, Classic wing",h_jatszohaz:"Ground floor, in the rear building",h_konditerem:"Ground floor, Classic wing, street side",h_fodraszat:"Ground floor, Classic wing, next to the lobby",h_kozmetika:"Ground floor, Superior wing, next to the Kamilla Bar",h_pedikur:"Ground floor, Superior wing, next to the Kamilla Bar",h_konferencia:"Ground floor, beyond the Délibáb Restaurant"},
-de:{n_furdo:"Durchgang zum HungaroSpa-Bad",h_furdo:"Erdgeschoss: vom Flur neben der Rezeption in den Hof, dann im Freien weiter",
+de:{n_dohanyzo:"Ausgewiesener Raucherbereich",h_dohanyzo:"Erdgeschoss: Atrium zwischen dem Mirage Café und dem Restaurant Délibáb",
+ c_dohanyzo:"Rauchen ist nur hier erlaubt. Überall sonst im Hotel ist es verboten.",
+ n_furdo:"Durchgang zum HungaroSpa-Bad",h_furdo:"Erdgeschoss: vom Flur neben der Rezeption in den Hof, dann im Freien weiter",
  c_furdo:"Sie benötigen ein Armband: an der Rezeption erhältlich und in vielen unserer Pauschalen enthalten. Damit können Sie beliebig oft hin und zurück.",c_furdoNyit:"Geöffnet zu den jeweiligen Öffnungszeiten des Bades",
  c_where:"Wo finde ich es?",c_here:"Sie sind hier",c_floors:"Etagen",c_full:"Gesamtansicht",c_more:"Details",
  n_jatszohaz:"Spielhaus",n_konditerem:"Fitnessraum",n_fodraszat:"Friseur",n_kozmetika:"Kosmetik",n_pedikur:"Pediküre",n_konferencia:"Konferenzsaal",
  h_recepcio:"Erdgeschoss, hier in der Lobby",h_mirage:"Erdgeschoss, Standard-Flügel, am straßenseitigen Ende",h_kavezo:"Erdgeschoss, Standard-Flügel, neben der Lobby",h_etterem:"Erdgeschoss, hinter dem Mirage Café",h_kamilla:"Erdgeschoss, Superior-Flügel, zur Straße hin",h_retro:"Erdgeschoss, neben dem Spielhaus",h_wellness:"Erdgeschoss, hinter dem Superior-Flügel",h_masszazs:"Erdgeschoss, neben dem Wellnessbereich",h_medi:"Erdgeschoss, Classic-Flügel",h_jatszohaz:"Erdgeschoss, im hinteren Gebäude",h_konditerem:"Erdgeschoss, Classic-Flügel, zur Straße hin",h_fodraszat:"Erdgeschoss, Classic-Flügel, neben der Lobby",h_kozmetika:"Erdgeschoss, Superior-Flügel, neben der Kamilla Bar",h_pedikur:"Erdgeschoss, Superior-Flügel, neben der Kamilla Bar",h_konferencia:"Erdgeschoss, hinter dem Restaurant Délibáb"},
-pl:{n_furdo:"Przejście do kąpieliska HungaroSpa",h_furdo:"Parter: korytarzem obok recepcji na dziedziniec, dalej na zewnątrz",
+pl:{n_dohanyzo:"Miejsce dla palących",h_dohanyzo:"Parter: atrium między kawiarnią Mirage a restauracją Délibáb",
+ c_dohanyzo:"Palić wolno tylko tutaj. W pozostałej części hotelu palenie jest zabronione.",
+ n_furdo:"Przejście do kąpieliska HungaroSpa",h_furdo:"Parter: korytarzem obok recepcji na dziedziniec, dalej na zewnątrz",
  c_furdo:"Potrzebna jest opaska: można ją kupić w recepcji, zawiera ją też wiele naszych pakietów. Można przechodzić tam i z powrotem dowolną liczbę razy.",c_furdoNyit:"Czynne w godzinach otwarcia kąpieliska",
  c_where:"Gdzie to jest?",c_here:"Tu jesteś",c_floors:"Piętra",c_full:"Cały widok",c_more:"Szczegóły",
  n_jatszohaz:"Sala zabaw",n_konditerem:"Siłownia",n_fodraszat:"Fryzjer",n_kozmetika:"Kosmetyczka",n_pedikur:"Pedicure",n_konferencia:"Sala konferencyjna",
  h_recepcio:"Parter, tutaj w lobby",h_mirage:"Parter, skrzydło Standard, od strony ulicy",h_kavezo:"Parter, skrzydło Standard, obok lobby",h_etterem:"Parter, za kawiarnią Mirage",h_kamilla:"Parter, skrzydło Superior, od strony ulicy",h_retro:"Parter, obok sali zabaw",h_wellness:"Parter, za skrzydłem Superior",h_masszazs:"Parter, obok strefy wellness",h_medi:"Parter, skrzydło Classic",h_jatszohaz:"Parter, w tylnym budynku",h_konditerem:"Parter, skrzydło Classic, od strony ulicy",h_fodraszat:"Parter, skrzydło Classic, obok lobby",h_kozmetika:"Parter, skrzydło Superior, obok baru Kamilla",h_pedikur:"Parter, skrzydło Superior, obok baru Kamilla",h_konferencia:"Parter, za restauracją Délibáb"},
-sk:{n_furdo:"Prechod do kúpaliska HungaroSpa",h_furdo:"Prízemie: chodbou vedľa recepcie na dvor, ďalej vonku",
+sk:{n_dohanyzo:"Vyhradené miesto na fajčenie",h_dohanyzo:"Prízemie: átrium medzi kaviarňou Mirage a reštauráciou Délibáb",
+ c_dohanyzo:"Fajčiť je dovolené iba tu. Všade inde v hoteli je fajčenie zakázané.",
+ n_furdo:"Prechod do kúpaliska HungaroSpa",h_furdo:"Prízemie: chodbou vedľa recepcie na dvor, ďalej vonku",
  c_furdo:"Potrebný je náramok: kúpite ho na recepcii a je súčasťou mnohých našich balíkov. Prechádzať tam a späť môžete ľubovoľne veľakrát.",c_furdoNyit:"Otvorené podľa aktuálnych otváracích hodín kúpaliska",
  c_where:"Kde to nájdem?",c_here:"Ste tu",c_floors:"Poschodia",c_full:"Celý pohľad",c_more:"Podrobnosti",
  n_jatszohaz:"Herňa",n_konditerem:"Posilňovňa",n_fodraszat:"Kaderníctvo",n_kozmetika:"Kozmetika",n_pedikur:"Pedikúra",n_konferencia:"Konferenčná sála",
  h_recepcio:"Prízemie, tu v lobby",h_mirage:"Prízemie, krídlo Standard, na konci od ulice",h_kavezo:"Prízemie, krídlo Standard, vedľa lobby",h_etterem:"Prízemie, za kaviarňou Mirage",h_kamilla:"Prízemie, krídlo Superior, od ulice",h_retro:"Prízemie, vedľa herne",h_wellness:"Prízemie, za krídlom Superior",h_masszazs:"Prízemie, vedľa wellness",h_medi:"Prízemie, krídlo Classic",h_jatszohaz:"Prízemie, v zadnej budove",h_konditerem:"Prízemie, krídlo Classic, od ulice",h_fodraszat:"Prízemie, krídlo Classic, vedľa lobby",h_kozmetika:"Prízemie, krídlo Superior, vedľa baru Kamilla",h_pedikur:"Prízemie, krídlo Superior, vedľa baru Kamilla",h_konferencia:"Prízemie, za reštauráciou Délibáb"},
-ro:{n_furdo:"Trecere spre băile HungaroSpa",h_furdo:"Parter: pe coridorul de lângă recepție în curte, apoi pe afară",
+ro:{n_dohanyzo:"Loc special pentru fumat",h_dohanyzo:"Parter: atriumul dintre cafeneaua Mirage și restaurantul Délibáb",
+ c_dohanyzo:"Fumatul este permis numai aici. În restul hotelului fumatul este interzis.",
+ n_furdo:"Trecere spre băile HungaroSpa",h_furdo:"Parter: pe coridorul de lângă recepție în curte, apoi pe afară",
  c_furdo:"Este necesară o brățară: se poate cumpăra de la recepție și este inclusă în multe dintre pachetele noastre. Puteți trece dus-întors ori de câte ori doriți.",c_furdoNyit:"Deschis conform programului băilor",
  c_where:"Unde se află?",c_here:"Sunteți aici",c_floors:"Etaje",c_full:"Vedere completă",c_more:"Detalii",
  n_jatszohaz:"Loc de joacă",n_konditerem:"Sală de fitness",n_fodraszat:"Coafor",n_kozmetika:"Cosmetică",n_pedikur:"Pedichiură",n_konferencia:"Sală de conferințe",
  h_recepcio:"Parter, aici în lobby",h_mirage:"Parter, aripa Standard, la capătul dinspre stradă",h_kavezo:"Parter, aripa Standard, lângă lobby",h_etterem:"Parter, după cafeneaua Mirage",h_kamilla:"Parter, aripa Superior, spre stradă",h_retro:"Parter, lângă locul de joacă",h_wellness:"Parter, în spatele aripii Superior",h_masszazs:"Parter, lângă zona wellness",h_medi:"Parter, aripa Classic",h_jatszohaz:"Parter, în clădirea din spate",h_konditerem:"Parter, aripa Classic, spre stradă",h_fodraszat:"Parter, aripa Classic, lângă lobby",h_kozmetika:"Parter, aripa Superior, lângă barul Kamilla",h_pedikur:"Parter, aripa Superior, lângă barul Kamilla",h_konferencia:"Parter, după restaurantul Délibáb"},
-uk:{n_furdo:"Прохід до купальні HungaroSpa",h_furdo:"Перший поверх: коридором біля рецепції у двір, далі надворі",
+uk:{n_dohanyzo:"Місце для куріння",h_dohanyzo:"Перший поверх: атріум між кав'ярнею Mirage і рестораном Délibáb",
+ c_dohanyzo:"Курити дозволено лише тут. В усіх інших місцях готелю куріння заборонено.",
+ n_furdo:"Прохід до купальні HungaroSpa",h_furdo:"Перший поверх: коридором біля рецепції у двір, далі надворі",
  c_furdo:"Потрібен браслет: його можна придбати на рецепції, він також входить до багатьох наших пакетів. Проходити туди й назад можна скільки завгодно разів.",c_furdoNyit:"Відчинено в години роботи купальні",
  c_where:"Де це знайти?",c_here:"Ви тут",c_floors:"Поверхи",c_full:"Повний вигляд",c_more:"Докладніше",
  n_jatszohaz:"Ігрова кімната",n_konditerem:"Тренажерний зал",n_fodraszat:"Перукарня",n_kozmetika:"Косметолог",n_pedikur:"Педикюр",n_konferencia:"Конференц-зал",
@@ -903,7 +917,8 @@ const HELY = {
   furdo:{n:"n_furdo",d:"c_furdo",h:()=>t("c_furdoNyit")},
   masszazs:{n:"t_massage",img:"masszazs",d:"s_massage",go:"massage",book:"massage"},
   medi:{n:"t_medi",img:"medi",d:"s_medi",h:()=>dayRange(2,6)+" 09:00–17:00",go:"medi"},
-  jatszohaz:{n:"n_jatszohaz"},konditerem:{n:"n_konditerem"},fodraszat:{n:"n_fodraszat"},kozmetika:{n:"n_kozmetika"},pedikur:{n:"n_pedikur"},konferencia:{n:"n_konferencia"}
+  jatszohaz:{n:"n_jatszohaz"},konditerem:{n:"n_konditerem"},fodraszat:{n:"n_fodraszat"},kozmetika:{n:"n_kozmetika"},pedikur:{n:"n_pedikur"},konferencia:{n:"n_konferencia"},
+  dohanyzo:{n:"n_dohanyzo",d:"c_dohanyzo"}
 };
 const nev = id => L[lang][id==="itt"?"c_here":HELY[id].n];
 let mk = null, hely = null;

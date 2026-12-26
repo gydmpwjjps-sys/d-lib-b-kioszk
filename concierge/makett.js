@@ -10,10 +10,14 @@ const ITT = [80.2,31.6];
 const UT_CLASSIC = [ITT,[78,32.8]], UT_SUPERIOR = [...UT_CLASSIC,[56.9,32.8],[56.9,36.7]], UT_WELLNESS = [...UT_SUPERIOR,[27.9,36.7],[27.9,30.2]];
 const UT_STANDARD = [ITT,[82,31.4]], UT_ETTEREM = [...UT_STANDARD,[111,31.4]];
 
+/* ---- a Mirage terasza az utcai végen (a szélfogó kihagyva), látványkonyhája az oszlopok és a közlekedő között, előtte a pult ---- */
+const TERASZ = [[86.6,46.9],[93.5,46.9],[93.5,48.6],[96,48.6],[96,46.9],[98,46.9],[98,50.5],[86.6,50.5]];
+const KONYHA = rect(96.2,37.7,99.8,46.5), PULT = rect(95.7,37.8,96.15,45.6);
+
 /* ---- szolgáltatások: id, út a lobbytól, terület(ek); kicsi: a felirata csak kiválasztva látszik; ala: kiválasztva a felirat a hely alá kerül, hogy ne takarja a nyilat ---- */
 const HELYEK = [
  {id:"recepcio",ut:[ITT,[77.3,27]],t:[rect(74.4,23,77,29.8)]},
- {id:"mirage",ala:1,ut:[...UT_STANDARD,[97.1,31.4],[97.1,33.9],[94,33.9],[94,38]],t:[rect(89.8,35.2,99.8,46.6)]},
+ {id:"mirage",ala:1,ut:[...UT_STANDARD,[94.6,31.4],[94.6,37.6]],t:[rect(89.8,32.4,95.6,46.6),TERASZ]},
  {id:"kavezo",ut:[...UT_STANDARD,[92,31.4],[92,29.6]],t:[rect(89.8,24.8,101.4,32.1)]},
  {id:"etterem",ut:[...UT_ETTEREM,[113,31.4]],t:[rect(109.7,23.8,122.4,35.2),rect(109.7,12.9,118.9,21.4)]},
  {id:"wellness",ut:[...UT_WELLNESS,[27.9,29]],t:[rect(23.8,12.9,38.8,31),rect(39.2,9.9,52.3,31)]},
@@ -27,6 +31,7 @@ const HELYEK = [
  {id:"kozmetika",ala:1,kicsi:1,ut:[...UT_SUPERIOR,[27.9,36.7],[27.9,47.6]],t:[rect(26.4,46.5,29.4,50.1)]},
  {id:"pedikur",ala:1,kicsi:1,ut:[...UT_SUPERIOR,[37.7,36.7],[37.7,39.6]],t:[rect(37.3,38.7,40.5,41.4)]},
  {id:"furdo",ut:[ITT,[78.6,31.6],[78.6,18.6],[87,18.6],[87,11.6],[113,11.6],[113,7],[140,7],[140,4.9]],t:[rect(138.4,3.5,141.6,4.9)]},
+ {id:"dohanyzo",kicsi:1,ut:[...UT_STANDARD,[103.7,31.4],[103.7,27.6]],t:[rect(101.7,24.9,109.3,29.5)]},
  {id:"konferencia",ut:[...UT_ETTEREM,[111,22.8],[127.5,22.8],[127.5,20.4]],t:[rect(119.6,10.3,155.4,21.9)]}
 ];
 const LOBBY = [[77.2,23.4],[83.2,23.4],[83.2,29.6],[88,29.6],[88,34],[65.4,34],[65.4,31.4],[77.2,31.4]];
@@ -86,6 +91,9 @@ const uz = []; UZEMI.forEach(p => kontur(p,.04,2.6,uz)); M.add(vonal(uz,KREM,.34
 M.add(test(alak(UDVAR),.1,-.3,anyag(0x5d6b4a,.45)));
 const ker = []; KERITES.forEach(k => { const a=k[0]-OX,b=k[1]-OX,z=HATAR-OY; ker.push(a,0,z,b,0,z,a,1.6,z,b,1.6,z); for(let i=0,n=Math.round((b-a)/2.4);i<=n;i++){ const x=a+(b-a)*i/n; ker.push(x,0,z,x,1.6,z); } }); M.add(vonal(ker,KREM,.5));
 { const kapu = anyag(KREM,1); [[138.2,138.6,0,3],[141.4,141.8,0,3],[138.2,141.8,3,.4]].forEach(k => M.add(test(alak(rect(k[0],HATAR-.2,k[1],HATAR+.2)),k[3],k[2],kapu))); }
+
+M.add(test(alak(TERASZ),.3,-.32,padlo)); M.add(test(alak(KONYHA),.05,.01,anyag(KREM,.3))); M.add(test(alak(PULT),1.1,.01,anyag(ARANY,1)));
+const korlat = []; kontur(TERASZ,0,1,korlat); M.add(vonal(korlat,KREM,.55));
 
 const falak = WALLS.map(w => { const pt = a => { const r=[]; for(let i=0;i<a.length;i+=2) r.push([a[i],a[i+1]]); return r; };
   const s = alak(pt(w[0])); s.holes = w.slice(1).map(h => alak(pt(h))); return s; });
