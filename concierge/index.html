@@ -123,6 +123,13 @@ h1,h2,h3{margin:0;text-wrap:balance}
 #dtv{position:relative;height:520px;overflow:hidden}
 #dtv #mk,#dtv #mkc{left:0;width:100%;height:100%}
 #dtv #mk{touch-action:pan-y}
+.helyek{padding-top:0!important;padding-bottom:0!important}
+.helyek #dTerkep{position:sticky;top:0;z-index:2;margin-top:0;margin-bottom:24px}
+.helyek #dtv{height:470px}
+.helyek .dtl{padding:12px 60px 14px}
+.helyek .venue{border-left:6px solid transparent;transition:border-color .3s}
+.helyek .venue.cur{border-color:var(--arany)}
+.helyek .venue b{font-size:36px}.helyek .venue p{font-size:23px;margin:10px 0 14px}.helyek .venue .h{font-size:23px;line-height:1.5}
 .dtc{position:absolute;left:24px;top:20px;z-index:1}
 .dtc button{height:56px;padding:0 18px;margin:0 8px 8px 0;background:rgba(29,20,22,.86);border:1px solid var(--arany);font-size:18px;font-weight:700}
 .dtc .cur{background:var(--krem);color:var(--bb)}
@@ -760,11 +767,13 @@ PHONE.tuba = "+36 30 300 2988"; PHONE.villa = "+36 21 3500 222";
 /* ---- galériák, térképvázlat, Villa Cuvée foglalás, magyar programajánló ---- */
 const GAL = {
   wellness:["elmeny","wellness","gyogy","hero","szauna"], massage:["masszazs2","masszazs","elmeny"],
-  mirage:["steak","mirage","m_steak","m_kitchen","m_pizza"], dining:["kavezo","etterem","retro","steak"],
-  medi:["medi","gyogy","masszazs"], info:["hero","kavezo","wellness","etterem"],
+  mirage:["b_mirage1","b_mirage2","b_mirage3","m_steak","m_kitchen","m_pizza"], dining:["kavezo"],
+  medi:["medi","gyogy","masszazs"], info:["hero","kavezo","wellness","b_etterem1"],
   tuba:["tuba_tile","tuba_hero","tuba_gastro","tuba_wine","tuba_events","tuba_eskuvo"],
   villa:["villa_room","villa_pool","villa_bar","villa_sauna","villa_breakfast","villa_room2","villa_apt","villa_event","villa_room3"]
 };
+/* az Éttermek és bárok oldalon a képsor a kiválasztott hely saját fotóiból áll */
+const HELYGAL = {etterem:["b_etterem1","b_etterem2","b_etterem3","b_etterem4"],mirage:["b_mirage1","b_mirage2","b_mirage3"],kavezo:["b_kavezo1"],retro:["b_retro1","b_retro2","b_retro3"],kamilla:["b_kamilla1","b_kamilla2","b_kamilla3","b_kamilla4"]};
 const Q = {
 hu:{abroadT:"Külföld · személyi / útlevél",abroadS:"Romániában található: határátlépés, személyi igazolvány vagy útlevél szükséges. Romániában az idő egy órával több.",abroad:"Külföldi program (Románia): határátlépés, a belépéshez személyi igazolvány vagy útlevél szükséges. Az időpont magyar idő szerint értendő.",vb_form:"Foglaljon közvetlenül itt, a Villa Cuvée foglalási rendszerében, vagy vigye magával a QR-kóddal.",vbook:"Villa Cuvée foglalás",vb_title:"Foglaljon a Villa Cuvée-be",vb_text:"Olvassa be a QR-kódot, és foglaljon közvetlenül a Villa Cuvée online foglalási oldalán. Kérdés esetén hívja a villát, vagy forduljon recepciónkhoz.",close:"Bezárás",approach:"Megközelítés",fromHotel:"a szállodától",approx:"kb.",
  qr_villa:"Ismerje meg a Villa Cuvée-t",vc_note:"Foglaláshoz érintse meg a „Villa Cuvée foglalás” gombot, vagy kérdezze recepciónkat.",
@@ -1007,8 +1016,8 @@ const HELY = {
   mirage:{n:"i_mirage",img:"mirage",d:"s_mirage",h:()=>dayRange(3,6)+" 12:00–22:00",go:"mirage",book:"table"},
   terasz:{n:"n_terasz",h:()=>t("c_terasz"),go:"mirage",zarva:true},
   kavezo:{n:"d2",img:"kavezo",d:"d2d",h:()=>t("daily")+" 07:00–22:00",go:"dining"},
-  etterem:{n:"d1",img:"etterem",h:()=>`${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00`,go:"dining"},
-  kamilla:{n:"d4",d:"d4d",h:()=>t("seasonal"),go:"dining"},
+  etterem:{n:"d1",img:"etterem_belso",h:()=>`${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00`,go:"dining"},
+  kamilla:{n:"d4",img:"kamilla",d:"d4d",h:()=>t("seasonal"),go:"dining"},
   retro:{n:"d3",img:"retro",d:"d3d",h:()=>`${wd(5)}, ${wd(6)} 19:30–24:00`,go:"dining"},
   wellness:{n:"t_wellness",img:"wellness",d:"s_wellness",h:()=>t("daily")+" 08:00–20:00",go:"wellness"},
   furdo:{n:"n_furdo",d:"c_furdo",h:()=>t("c_furdoNyit")},
@@ -1085,12 +1094,13 @@ const PAGES = {
     <div class="tr"><span class="n">${t("dry")}<span class="d">Picanha · T-bone · Tomahawk · Rib-eye · Wagyu A5</span></span><span class="p">890–2490 ${t("unit")}</span></div>
     <p class="note">${t("menu_note")}</p>
     <img class="wide" src="img/mirage.jpg" alt="">`},
-  dining:{img:"kavezo",body:()=>`
-    <div class="venue"><img src="img/etterem.jpg" alt=""><div class="vt"><b>${t("d1")}</b><p>${t("d1d")}</p><div class="h">${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00</div></div></div>
-    <div class="venue"><img src="img/steak.jpg" alt=""><div class="vt"><b>Mirage à la carte</b><p>${t("s_mirage")}</p><div class="h">${dayRange(3,6)} 12:00–22:00</div><button class="btn gold" style="margin-top:14px" data-book="table">${t("bookTable")} →</button></div></div>
-    <div class="venue"><img src="img/kavezo.jpg" alt=""><div class="vt"><b>${t("d2")}</b><p>${t("d2d")}</p><div class="h">${t("daily")} 07:00–22:00</div></div></div>
-    <div class="venue"><img src="img/retro.jpg" alt=""><div class="vt"><b>${t("d3")}</b><p>${t("d3d")}</p><div class="h">${wd(5)}, ${wd(6)} 19:30–24:00</div></div></div>
-    <div class="venue solo"><div class="vt"><b>${t("d4")}</b><p>${t("d4d")}</p><div class="h">${t("seasonal")}</div></div></div>`},
+  dining:{img:"kavezo",body:()=>[
+    ["etterem",t("d1"),t("d1d"),`${t("breakfast")} 07:00–10:00<br>${t("lunch")} 12:30–15:00<br>${t("dinner")} 18:00–21:00`],
+    ["mirage","Mirage à la carte",t("mi_intro"),`${dayRange(3,6)} 12:00–22:00`,`<button class="btn gold" style="margin-top:14px" data-book="table">${t("bookTable")} →</button>`],
+    ["kavezo",t("d2"),t("d2d"),`${t("daily")} 07:00–22:00`],
+    ["retro",t("d3"),t("d3d"),`${wd(5)}, ${wd(6)} 19:30–24:00`],
+    ["kamilla",t("d4"),t("d4d"),t("seasonal")]
+  ].map(([k,n,d,h,x])=>`<div class="venue solo" data-venue="${k}"><div class="vt"><b>${n}</b><p>${d}</p><div class="h">${h}</div>${x||""}</div></div>`).join("")},
   medi:{img:"medi",body:()=>`<p class="lead">${t("me_intro")}</p>
     <div class="cards">${card(t("me1"),t("me1d"),ft(6700))}${card(t("me2"),"30 "+t("min"),ft(13350))}${card(t("me3"),"",ft(11150))}${card(t("me4"),"",ft(27800))}</div>
     <h3>${t("hours")}</h3><dl class="hours"><dt>MediClinic</dt><dd>${dayRange(2,6)} 09:00–17:00</dd>
@@ -1140,7 +1150,31 @@ function terkepSzoveg(){
   if (!celhely) return;
   $("#dtl").innerHTML = `<small>${t("c_ut")}</small><b>${t("h_"+celhely)}</b>`;
   document.querySelectorAll(".dtc button").forEach(b=>b.classList.toggle("cur",b.dataset.cel===celhely));
+  if (page==="dining") helyInfo();
 }
+/* Éttermek és bárok: a makett felül rögzítve marad, alatta a kiválasztott hely leírása, balra a fotói */
+let galHely = null, gorgetIde = null, gorgetVege = 0;
+function helyInfo(){
+  const v = $(`[data-venue="${celhely}"]`), b = $("#dBody"); if (!v) return;
+  document.querySelectorAll(".venue").forEach(x=>x.classList.toggle("cur",x===v));
+  if (galHely!==celhely){ galHely = celhely; if (HELYGAL[celhely].length) buildGal(HELYGAL[celhely]); }
+  if (gorgetIde==="kezi") return;
+  const y = Math.min(v.offsetTop-$("#dTerkep").offsetHeight-24, b.scrollHeight-b.clientHeight);
+  if (Math.abs(b.scrollTop-y)<3) return;
+  gorgetIde = celhely; gorgetFigyel(); b.scrollTo({top:y,behavior:"smooth"});
+}
+/* ha a vendég ujjal görget át egy másik helyhez, a makett és a képsor követi */
+function gorgetFigyel(){
+  clearTimeout(gorgetVege);
+  gorgetVege = setTimeout(()=>{
+    if (page!=="dining") return;
+    if (gorgetIde){ gorgetIde = null; return; }
+    const y = $("#dBody").scrollTop+$("#dTerkep").offsetHeight+24; let k = null, d = 1e9;
+    document.querySelectorAll(".venue").forEach(v=>{ const e = Math.abs(v.offsetTop-y); if (e<d){ d = e; k = v.dataset.venue; } });
+    if (k && k!==celhely){ gorgetIde = "kezi"; terkepCel(k); gorgetIde = null; }
+  },180);
+}
+const mkLatszik = ()=>page==="dining" || $("#dBody").scrollTop<540;
 function terkepCel(id){ if (mk) mk.valaszt(id); else { celhely=id; terkepSzoveg(); } }
 function makettHaza(){
   if (!mk || !$("#dtv")) return;
@@ -1162,18 +1196,20 @@ function show(id){
   const p = PAGES[id];
   $("#dTitle").innerHTML = t("t_"+id);
   $(".page").classList.toggle("full", !!p.full);
-  if (p.full) clearInterval(galTimer); else buildGal(GAL[id] || [p.img]);
+  galHely = null; gorgetIde = null; clearTimeout(gorgetVege);
+  if (p.full || id==="dining") clearInterval(galTimer); else buildGal(GAL[id] || [p.img]);
   $("#detail .vbtn").innerHTML = t("vbook")+" →"; $("#detail .vbtn").style.display = id==="villa" ? "" : "none";
   $("#dCta").innerHTML = (p.cta ? p.cta() : "");
   $(".photo .plogo")?.remove(); $(".photo").classList.toggle("haslogo",!!p.logo); if (p.logo) $(".photo").insertAdjacentHTML("afterbegin",`<img class="plogo" src="img/${p.logo}" alt="">`);
-  $("#dBody").innerHTML = p.body(); makettIde(id);
+  $("#dBody").innerHTML = p.body(); makettIde(id); $("#dBody").classList.toggle("helyek",id==="dining");
   $("#mini").innerHTML = LANGS.map(l=>`<button class="${l===lang?"cur":""}" data-l="${l}">${LCODE[l]}</button>`).join("");
   document.querySelectorAll("#detail [data-t], #modal [data-t]").forEach(e=>e.innerHTML=t(e.dataset.t));
   void $("#detail").offsetWidth; $("#detail").classList.add("on"); $("#dBody").scrollTop = 0; $("#bBody").scrollTop = 0;
+  if (id==="dining"){ const u = $("#dBody").lastElementChild; u.style.marginBottom = Math.max(0,$("#dBody").clientHeight-$("#dTerkep").offsetHeight-u.offsetHeight-24)+"px"; }
   if ($("#dTerkep")){ if (mk && !bk) mk.fut(true); terkepCel(celhely); }
 }
 /* a makett csak akkor rajzol, ha látszik */
-$("#dBody").addEventListener("scroll",()=>{ if (mk && $("#dtv") && !bk) mk.fut($("#dBody").scrollTop<540); },{passive:true});
+$("#dBody").addEventListener("scroll",()=>{ if (mk && $("#dtv") && !bk) mk.fut(mkLatszik()); if (page==="dining") gorgetFigyel(); },{passive:true});
 function setLang(l){ lang=l; if(bk) renderBook(); show(page); }
 
 /* ---------------- TeamUp ---------------- */
@@ -1250,7 +1286,7 @@ function openBook(kind, treatName){
   $("#book").classList.add("on"); if (mk) mk.fut(false);
   renderBook();
 }
-function closeBook(){ bk=null; $("#book").classList.remove("on"); if (mk && (!page || ($("#dtv") && $("#dBody").scrollTop<540))) mk.fut(true); }
+function closeBook(){ bk=null; $("#book").classList.remove("on"); if (mk && (!page || ($("#dtv") && mkLatszik()))) mk.fut(true); }
 function days(){
   const out=[], d0=new Date(); d0.setHours(0,0,0,0);
   const open = bk.kind==="table" ? C.restaurant.days : C.massage.days;
