@@ -195,7 +195,7 @@ feliratok();
 
 /* ---- kamera ---- */
 const lassu = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const KARTYA = 440;                             // ennyi helyet takar jobbról az adatlap
+let KARTYA = 440, koppint = true;               // ennyi helyet takar jobbról az adatlap; lehet-e a maketten helyet választani
 const ALAP = () => ({x:2,y:4,z:0,th:-.3,ph:.88,d:372*H/W,o:0});
 let W=1,H=1,kiv=null,emeletek=true,megy=false,utolso=performance.now(),cel,all;
 function meret(){ W=cv.clientWidth; H=cv.clientHeight; const s=cv.getBoundingClientRect().width/W||1;
@@ -206,7 +206,7 @@ addEventListener("resize",()=>{ if(cv.clientWidth) { meret(); if(!kiv) cel = ALA
 
 function valaszt(h){ kiv = h; utolso = performance.now();
   if(h){ const b=h.bb,ux=h.ut.map(q=>q[0]),uy=h.ut.map(q=>q[1]),x0=Math.min(b[0],...ux),x1=Math.max(b[2],...ux),y0=Math.min(b[1],...uy),y1=Math.max(b[3],...uy);   // a hely és az egész út látsszon
-    cel = {x:(x0+x1)/2-OX,y:0,z:(y0+y1)/2-OY,th:-.16,ph:.74,d:Math.max(85,12+1.9*Math.max(x1-x0,(y1-y0)*1.35))*1.36*H/(W-KARTYA),o:KARTYA/2};
+    cel = {x:(x0+x1)/2-OX,y:0,z:(y0+y1)/2-OY,th:-.16,ph:.74,d:Math.max(Math.max(85,12+1.9*Math.max(x1-x0,(y1-y0)*1.35))*1.36*H/(W-KARTYA),((y1-y0)*.74+16)*2.3),o:KARTYA/2};
     utRajz(h.ut,cel.d*.0055); }
   else cel = ALAP();
   szalag.visible = !!h;
@@ -219,9 +219,9 @@ cv.addEventListener("pointermove",e=>{ const u = ujj.get(e.pointerId); if(!u) re
   if(ujj.size===1){ cel.th-=dx*.005; cel.ph=Math.max(.12,Math.min(1.42,cel.ph-dy*.004)); }
   else { const p=[...ujj.values()],t=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]); if(tav) zoom(tav/t); tav=t; } });
 const fel = e => { const egy = ujj.size===1; ujj.delete(e.pointerId); tav=0;
-  if(e.type==="pointerup" && egy && mozdult<12){ const r = new THREE.Raycaster(); r.setFromCamera(new THREE.Vector2(hol(e)[0]/W*2-1,1-hol(e)[1]/H*2),K); const t = r.intersectObjects(celok.filter(m=>m.visible))[0]; if(t) valaszt(t.object.userData.h); } };
+  if(koppint && e.type==="pointerup" && egy && mozdult<12){ const r = new THREE.Raycaster(); r.setFromCamera(new THREE.Vector2(hol(e)[0]/W*2-1,1-hol(e)[1]/H*2),K); const t = r.intersectObjects(celok.filter(m=>m.visible))[0]; if(t) valaszt(t.object.userData.h); } };
 cv.addEventListener("pointerup",fel); cv.addEventListener("pointercancel",fel);
-cv.addEventListener("wheel",e=>{ e.preventDefault(); zoom(e.deltaY>0?1.08:.93); },{passive:false});
+cv.addEventListener("wheel",e=>{ if(!koppint) return; e.preventDefault(); zoom(e.deltaY>0?1.08:.93); },{passive:false});
 
 /* ---- képkocka ---- */
 const v = new THREE.Vector3(); let elozo = performance.now(), halvany = 1, akna = 1, raf = 0;
@@ -259,6 +259,7 @@ return {
   valaszt:id=>valaszt(HELYEK.find(h=>h.id===id&&!h.zarva)||null),
   nyitva:(id,v)=>{ const h=HELYEK.find(h=>h.id===id); h.zarva=!v; h.m.forEach(m=>m.visible=!!v); if(!v&&kiv===h) valaszt(null); },
   feliratok, zoom,
+  keret:(kartya,valaszthato)=>{ KARTYA=kartya; koppint=valaszthato; },
   emeletek:v=>{ emeletek=v; utolso=performance.now(); },
   alap:()=>{ emeletek=true; valaszt(null); },
   fut:v=>{ if(v===megy) return; megy=v; cancelAnimationFrame(raf); if(v){ elozo=performance.now(); if(cv.clientWidth!==W||cv.clientHeight!==H) meret(); raf = requestAnimationFrame(kep); } }
