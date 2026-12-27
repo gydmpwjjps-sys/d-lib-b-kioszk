@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T04:40",
- "from": "2026-12-26",
- "to": "2027-01-05",
+ "updated": "2026-12-27T04:38",
+ "from": "2026-12-27",
+ "to": "2027-01-06",
  "events": [
   {
    "id": "nyh-forgatag",
@@ -86,35 +86,6 @@
     "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
-   }
-  },
-  {
-   "id": "deb-neoton",
-   "date": "2026-12-26",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kölcsey Központ",
-   "ic": "zene",
-   "free": false,
-   "url": "https://debreceniprogramok.com/hu/programok/neoton-familia-sztarjai",
-   "t": {
-    "hu": "NEOTON Família Sztárjai – koncert",
-    "en": "NEOTON Família Stars – concert",
-    "de": "NEOTON Família Stars – Konzert",
-    "pl": "Gwiazdy NEOTON Família – koncert",
-    "sk": "Hviezdy NEOTON Família – koncert",
-    "ro": "Vedetele NEOTON Família – concert",
-    "uk": "Зірки NEOTON Família – концерт"
-   },
-   "d": {
-    "hu": "Ünnep utáni koncert a Neoton Família legismertebb slágereivel, Csepregi Évával.",
-    "en": "A post-Christmas concert with Neoton Família's best-known hits, featuring Éva Csepregi.",
-    "de": "Konzert nach Weihnachten mit den bekanntesten Hits von Neoton Família, mit Éva Csepregi.",
-    "pl": "Poświąteczny koncert z największymi przebojami Neoton Família, z udziałem Évy Csepregi.",
-    "sk": "Koncert po sviatkoch s najznámejšími hitmi Neoton Família, s Évou Csepregi.",
-    "ro": "Concert după Crăciun cu cele mai cunoscute hituri Neoton Família, cu Éva Csepregi.",
-    "uk": "Концерт після Різдва з найвідомішими хітами Neoton Família за участі Еви Чепреґі."
    }
   },
   {

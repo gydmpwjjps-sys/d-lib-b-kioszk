@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T04:37",
- "from": "2026-12-26",
- "to": "2027-01-05",
+ "generated": "2026-12-27T04:38",
+ "from": "2026-12-27",
+ "to": "2027-01-06",
  "events": [
   {
    "date": "2026-11-29",
@@ -77,22 +77,6 @@
    "url": "https://www.programturizmus.hu/ajanlat-sostoi-muzeumfalu-programok.html",
    "source": "programturizmus.hu",
    "km": 70
-  },
-  {
-   "date": "2026-12-26",
-   "end": null,
-   "time": "19:00",
-   "until": null,
-   "title": "NEOTON Família Sztárjai",
-   "place": "Kölcsey Központ",
-   "city": "Debrecen",
-   "cat": "művészet, zene, előadás",
-   "free": false,
-   "price": null,
-   "details": "A januári, teltházas MVM Dome-ban tartott nagykoncert után a Neoton Família Sztárjai megújult technikával, új zenészekkel és látványos színpadképpel indul turnéra. A Finálén elhangzott slágerek mellett régi kedvenc Neoton-dalok is helyet kaptak a műsorban, a rajongók nagy örömére – és ez most sem lesz másképp. Csepregi Éváék zeneileg idén visszanyúlnak a lemezekről ismert, legendás hangzáshoz, amit élőben hallani az igazi. Az ünnepek után, amikor már lecsendesedett a karácsony, de még ott van a hangulat a levegőben, egy este, amikor újra együtt lehet énekelni azokat a dalokat, amiket mindenki kívülről tud.",
-   "url": "https://debreceniprogramok.com/hu/programok/neoton-familia-sztarjai",
-   "source": "debreceniprogramok.com",
-   "km": 20
   },
   {
    "date": "2026-12-27",
