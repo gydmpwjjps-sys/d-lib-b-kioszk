@@ -7,7 +7,7 @@ A vendég megadja az érkezést, az éjszakákat és a létszámot, majd naponta
 ## Honnan jönnek a szabad helyek?
 A Google-táblázat „Szabad helyek” lapjáról. Ehhez a táblázatnak megtekinthetőnek kell lennie a link birtokában.
 
-**Éles használatnál külön, nyilvános táblázat kell, amelyben csak ezek a számok vannak.** A foglalásokat (név, allergén) tartalmazó táblázatot nem szabad megosztani.
+**Ez egy külön, nyilvános táblázat, amelyben csak ezek a számok vannak.** IMPORTRANGE képlettel veszi át őket a személyzet zárt táblázatából. A foglalásokat tartalmazó táblázatot nem szabad nyilvánossá tenni.
 
 A vendég csak azt látja, hogy van-e hely, számot nem. A nyilvános lap legfeljebb 20-at mutat, így a valódi foglaltság onnan sem olvasható ki. A pontos számok a személyzet zárt táblázatában vannak.
 
@@ -27,3 +27,6 @@ R = reggeli, V = vacsora, 1/2 = turnus, 0 = várólista. A várólista utáni sz
 ## Ha valami nem működik
 - Ha a táblázat nem érhető el, a widget turnusválasztást enged szabad helyek nélkül, „a recepció visszaigazolja” megjegyzéssel.
 - A turnusidőpontok az `index.html` elején, az `IDO` sorban módosíthatók.
+
+## Allergének
+Csak darabszám kerül a beküldésbe, név nélkül, és csak akkor, ha a vendég hozzájárul: `allergének: Glutén 1; Tej (laktóz) 2 | hozzájárulás az allergiaadatokhoz: igen`.
