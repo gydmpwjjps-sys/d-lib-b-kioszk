@@ -11,7 +11,7 @@ A Google-táblázat „Szabad helyek” lapjáról. Ehhez a táblázatnak megtek
 
 A vendég csak azt látja, hogy van-e hely, számot nem. A nyilvános lap legfeljebb 20-at mutat, így a valódi foglaltság onnan sem olvasható ki. A pontos számok a személyzet zárt táblázatában vannak.
 
-Oszlopok: `Datum` (szöveg, éééé-hh-nn), `R1`, `R2`, `Rmod`, `V1`, `V2`, `Vmod`, `Megjegyzes`. A mód: `két turnus`, `közös` vagy `zárva`.
+Oszlopok: `Datum` (szöveg, éééé-hh-nn), `R1`, `R2`, `Rmod`, `V1`, `V2`, `Vmod`, `Megjegyzes`, és a szabad etetőszékek: `RS1`, `RS2`, `VS1`, `VS2`. A mód: `két turnus`, `közös` vagy `zárva`.
 
 ## Beállítás a Jotformban
 - Típus: iFrame Widget, URL: a fenti cím.
