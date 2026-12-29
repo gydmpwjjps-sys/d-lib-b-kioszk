@@ -86,8 +86,8 @@ function mindre(m,t){pref[m]=t;for(const k of kulcsok())if(M(k)==m&&kell(k))val[
 /* ---- Érték a Jotformnak: olvasható szöveg + kódsor, a táblázat a kódsorból számol ---- */
 function ertek(){const b=be(),ks=kulcsok();if(!ks.length)return'';
   const t=T.hu,nev=t.tn.split('|');
-  const sor=ks.filter(k=>k in val).map(k=>`${D(k)} ${t[M(k)].toLowerCase()}: ${val[k]==0?t.kesz:mod(k)=='közös'?'közös étkezés':nev[val[k]-1]+(mod(k)=='?'?' ('+t.egy+')':'')}`);
-  return`${b.f} fő, érkezés: ${b.e}, ${b.n} éj | ${sor.join('; ')}${$('szek').checked?' | etetőszék: '+$('db').value:''} | KÓD: ${ks.filter(k=>k in val).map(k=>k+val[k]).join(' ')}`}
+  const sor=ks.filter(k=>k in val).map(k=>`${D(k)} ${t[M(k)].toLowerCase()}: ${val[k]==0?t.kesz+(pref[M(k)]?' ('+nev[pref[M(k)]-1]+')':' (bármelyik turnus)'):mod(k)=='közös'?'közös étkezés':nev[val[k]-1]+(mod(k)=='?'?' ('+t.egy+')':'')}`);
+  return`${b.f} fő, érkezés: ${b.e}, ${b.n} éj | ${sor.join('; ')}${$('szek').checked?' | etetőszék: '+$('db').value:''} | KÓD: ${ks.filter(k=>k in val).map(k=>k+val[k]+(val[k]===0?(pref[M(k)]||0):'')).join(' ')}`}
 const kesz=()=>{const ks=kulcsok();return ks.length>0&&ks.every(k=>mod(k)=='zárva'||k in val)};
 function kuld(){try{api&&api.sendData&&api.sendData({value:kesz()?ertek():''})}catch(e){}}
 function meret(){try{api&&api.requestFrameResize&&api.requestFrameResize({height:document.documentElement.offsetHeight+24})}catch(e){}}
@@ -114,7 +114,7 @@ function rajz(){
     if(en.length){const cella=k=>{const c=el('div',{});if(!ks.includes(k))return c;c.append(el('span',{class:'cim'},t[M(k)]));
         if(!(k in val))c.append(el('span',{class:'s'},'–'));
         else if(!mas(k))c.append(el('span',{class:'s'},nev[val[k]-1]));
-        else if(val[k]===0)c.append(el('b',{},t.kesz));
+        else if(val[k]===0)c.append(el('b',{},t.kesz),pref[M(k)]?', '+nev[pref[M(k)]-1]:'');
         else if(mod(k)=='közös')c.append(el('b',{},adat[D(k)].m||t[M(k)]));
         else{c.append(el('b',{},nev[val[k]-1]),', '+IDO[M(k)][hv(D(k))][val[k]-1]);if(egy(k)==val[k])c.append(el('small',{class:'s',style:'display:block'},t.csak))}
         return c};

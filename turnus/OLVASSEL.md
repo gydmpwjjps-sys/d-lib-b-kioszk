@@ -22,7 +22,7 @@ Oszlopok: `Datum` (szöveg, éééé-hh-nn), `R1`, `R2`, `Rmod`, `V1`, `V2`, `Vm
 Olvasható szöveget és egy kódsort, például:
 `3 fő, érkezés: 2027-02-10, 2 éj | … | KÓD: 2027-02-10V1 2027-02-11R2 2027-02-11V1 2027-02-12R2`
 Ha a vendég etetőszéket kér, a kódsor előtt ez áll: `etetőszék: 1`.
-R = reggeli, V = vacsora, 1/2 = turnus, 0 = várólista. A táblázat ebből számolja a foglaltságot.
+R = reggeli, V = vacsora, 1/2 = turnus, 0 = várólista. A várólista utáni szám a kért turnus: `V01` = az I., `V02` = a II. turnusra vár, `V00` = bármelyikre. A táblázat ebből számolja a foglaltságot.
 
 ## Ha valami nem működik
 - Ha a táblázat nem érhető el, a widget turnusválasztást enged szabad helyek nélkül, „a recepció visszaigazolja” megjegyzéssel.
