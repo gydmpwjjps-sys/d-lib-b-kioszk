@@ -25,7 +25,7 @@ button small{display:block;font-size:13px}
 .nap{grid-template-columns:120px 1fr 1fr;border-top:1px solid var(--arany);padding:12px 0;align-items:start}
 .nap b{padding-top:10px}.cim{display:none;font-size:14px;color:var(--szurke)}
 .var{grid-column:1/-1}.kozos{padding:10px;background:var(--homok)}
-#uz{margin-top:12px}
+#uz{margin-top:12px}#uz:empty{display:none}
 .jel{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding-top:9px}.jel input{width:22px;height:22px;min-height:0;flex:none;accent-color:var(--bb)}
 #alb{background:#fff;border:1px solid var(--arany);padding:12px 14px;display:grid;gap:12px}#alg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px 24px}#alg label{display:flex;justify-content:space-between;align-items:center;gap:10px}#alg select{width:auto;flex:none}a{color:var(--bb)}
 #idok{margin-top:18px;background:var(--homok);padding:12px 14px}#idok table{border-collapse:collapse;width:100%;font-size:15px}#idok caption{text-align:left;font-weight:700;padding-bottom:6px}#idok th{font-weight:400;text-align:left;color:var(--szurke);padding:3px 8px 3px 0}#idok td{padding:3px 8px 3px 0;white-space:nowrap}#idok tbody th{color:var(--bb)}
@@ -116,7 +116,9 @@ function ertek(){const b=be(),ks=kulcsok();if(!ks.length)return'';
   return`${b.f} fő, érkezés: ${b.e}, ${b.n} éj | ${sor.join('; ')}${szekdb()?' | etetőszék: '+szekdb()+(szekhiany().length?' (egyeztetendő: '+szekhiany().map(k=>D(k)+' '+t[M(k)].toLowerCase()).join(', ')+')':''):''}${alszoveg()} | KÓD: ${ks.filter(k=>k in val).map(k=>k+val[k]+(val[k]===0?(pref[M(k)]||0):'')).join(' ')}`}
 const kesz=()=>{const ks=kulcsok();return ks.length>0&&ks.every(k=>mod(k)=='zárva'||k in val)};
 function kuld(){try{api&&api.sendData&&api.sendData({value:kesz()&&!alhiba()?ertek():''})}catch(e){}}
-function meret(){try{api&&api.requestFrameResize&&api.requestFrameResize({height:document.documentElement.offsetHeight+24})}catch(e){}}
+let kertm=0;   // az utoljára kért keretmagasság
+function meret(ujra){try{const h=Math.ceil(document.documentElement.getBoundingClientRect().height)+4;if(api&&api.requestFrameResize&&(ujra===true||h!=kertm)){kertm=h;api.requestFrameResize({height:h})}}catch(e){}}
+new ResizeObserver(()=>requestAnimationFrame(()=>meret())).observe(document.documentElement);   // betűtöltés, szélességváltozás
 /* ---- Megjelenítés ---- */
 const el=(t,a={},...g)=>{const e=document.createElement(t);for(const k in a)k=='onclick'?e.onclick=a[k]:a[k]!==false&&e.setAttribute(k,a[k]);e.append(...g);return e};
 function idotabla(t,nev){
@@ -176,7 +178,7 @@ async function frissit(){const n=++fut;await tolt();if(n==fut)rajz()}
 rajz();alrajz();
 let kezdve=false;const kezd=()=>{if(!kezdve){kezdve=true;frissit()}};
 if(api&&api.subscribe){
-  api.subscribe('ready',d=>{try{const s=api.getWidgetSetting('TablaAzonosito');if(s&&/^[\w-]{20,}$/.test(s)&&s!=TABLA){TABLA=s;adat=null;kezdve=false}}catch(e){}vissza(d&&d.value);rajz();alrajz();kezd()});
+  api.subscribe('ready',d=>{try{const s=api.getWidgetSetting('TablaAzonosito');if(s&&/^[\w-]{20,}$/.test(s)&&s!=TABLA){TABLA=s;adat=null;kezdve=false}}catch(e){}vissza(d&&d.value);rajz();alrajz();meret(true);kezd()});
   api.subscribe('submit',async()=>{
     const kep=()=>JSON.stringify(kulcsok().map(k=>val[k]??null)),elott=kep();await tolt();hiba='';
     if(!jo(be()))hiba='add';else{rendez();if(elott!=kep())hiba='valt';else if(!kesz())hiba='hiany';else hiba=alhiba()}
