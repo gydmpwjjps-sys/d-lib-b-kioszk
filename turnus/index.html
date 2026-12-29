@@ -26,12 +26,17 @@ button small{display:block;font-size:13px}
 .nap b{padding-top:10px}.cim{display:none;font-size:14px;color:var(--szurke)}
 .var{grid-column:1/-1}.kozos{padding:10px;background:var(--homok)}
 #uz{margin-top:12px}
+#idok{margin-top:18px;background:var(--homok);padding:12px 14px}#idok table{border-collapse:collapse;width:100%;font-size:15px}#idok caption{text-align:left;font-weight:700;padding-bottom:6px}#idok th{font-weight:400;text-align:left;color:var(--szurke);padding:3px 8px 3px 0}#idok td{padding:3px 8px 3px 0;white-space:nowrap}#idok tbody th{color:var(--bb)}
+.elt{margin-top:14px;border:1px solid var(--arany);padding:10px 14px;background:#fff}.elt ul{margin:4px 0 0;padding-left:20px}
+details{margin-top:16px;border-top:1px solid var(--arany);border-bottom:1px solid var(--arany)}summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:'+';width:16px;font-size:22px;line-height:1}details[open]>summary::before{content:'–'}
+#szekek{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;min-height:44px}#szekek label{display:flex;gap:10px;align-items:center}#szek{width:22px;height:22px;min-height:0;flex:none;accent-color:var(--bb)}#db{width:auto}[hidden]{display:none!important}
 @media(max-width:600px){.be{grid-template-columns:1fr 1fr}.be label:first-child{grid-column:1/-1}.nap{grid-template-columns:1fr 1fr;gap:8px 12px}.nap b{grid-column:1/-1;padding:0}.cim{display:block}.fej{display:none!important}}
 @media(max-width:380px){.nap,.mind{grid-template-columns:1fr}}
 </style></head><body>
 <div id="top"><select id="ny" aria-label="Nyelv / Language"><option value="hu">Magyar</option><option value="en">English</option><option value="de">Deutsch</option><option value="pl">Polski</option><option value="es">Español</option></select></div>
 <div class="be"><label><span data-t="erk"></span><input type="date" id="erk"></label><label><span data-t="ejj"></span><input type="number" id="ejj" min="1" max="21" inputmode="numeric"></label><label><span data-t="fo"></span><input type="number" id="fo" min="1" max="20" inputmode="numeric"></label></div>
-<div id="ki"></div><p id="uz" role="status"></p>
+<div id="idok"></div><div id="ki"></div>
+<div id="szekek"><label><input type="checkbox" id="szek"><span data-t="szek"></span></label><label id="dbl" hidden><span data-t="db"></span><select id="db"><option>1</option><option>2</option><option>3</option><option>4</option></select></label></div><p id="uz" role="status"></p>
 <script src="https://js.jotform.com/JotFormCustomWidget.min.js"></script>
 <script>
 {
@@ -42,13 +47,13 @@ const LAP='Szabad helyek';
 const IDO={R:[['07:00–08:30','08:30–10:00'],['07:00–08:45','08:45–10:30']],V:[['18:00–19:30','19:30–21:00'],['18:00–19:30','19:30–21:00']]}; // [hétköznap, hétvége]
 /* ---- Szövegek ---- */
 const T={
-hu:{erk:'Érkezés',ejj:'Éjszakák száma',fo:'Vendégek összlétszáma',R:'Reggeli',V:'Vacsora',mind:'Az egész tartózkodásra',napi:'Naponta módosítható',tn:'I. turnus|II. turnus',sz:n=>n+' szabad hely',bt:'betelt',var:'Várólistát kérek',be:'Szabad helyek betöltése…',add:'Adja meg az érkezést, az éjszakák számát és a létszámot.',nincs:'A szabad helyeket most nem tudjuk megjeleníteni. Válasszon turnust, kollégáink visszaigazolják.',hiany:'Minden étkezéshez válasszon turnust.',valt:'Közben betelt egy választott turnus. Kérjük, válasszon újra.',varu:'A várólistára tett étkezések ügyében kollégáink jelentkeznek.',kozos:'Közös étkezés, nem kell turnust választani.',zart:'nincs étkezés',egy:'a recepció visszaigazolja',kesz:'várólista'},
-en:{erk:'Arrival',ejj:'Number of nights',fo:'Total number of guests',R:'Breakfast',V:'Dinner',mind:'For your whole stay',napi:'Change individual days',tn:'1st sitting|2nd sitting',sz:n=>n+(n==1?' seat left':' seats left'),bt:'full',var:'Join the waiting list',be:'Loading availability…',add:'Please enter your arrival date, number of nights and number of guests.',nincs:'Availability cannot be shown right now. Please choose a sitting and our team will confirm it.',hiany:'Please choose a sitting for every meal.',valt:'A sitting you chose has just filled up. Please choose again.',varu:'Our team will contact you about the meals on the waiting list.',kozos:'One shared sitting, no choice needed.',zart:'no meal served',egy:'to be confirmed by reception',kesz:'waiting list'},
-de:{erk:'Anreise',ejj:'Anzahl der Nächte',fo:'Gesamtzahl der Gäste',R:'Frühstück',V:'Abendessen',mind:'Für den gesamten Aufenthalt',napi:'Einzelne Tage ändern',tn:'1. Durchgang|2. Durchgang',sz:n=>n+(n==1?' freier Platz':' freie Plätze'),bt:'ausgebucht',var:'Auf die Warteliste',be:'Freie Plätze werden geladen…',add:'Bitte geben Sie Anreise, Anzahl der Nächte und Gästezahl ein.',nincs:'Die freien Plätze können gerade nicht angezeigt werden. Bitte wählen Sie einen Durchgang, unser Team bestätigt ihn.',hiany:'Bitte wählen Sie für jede Mahlzeit einen Durchgang.',valt:'Ein gewählter Durchgang ist inzwischen ausgebucht. Bitte wählen Sie erneut.',varu:'Wegen der Mahlzeiten auf der Warteliste melden wir uns bei Ihnen.',kozos:'Gemeinsames Essen, keine Auswahl nötig.',zart:'keine Mahlzeit',egy:'wird von der Rezeption bestätigt',kesz:'Warteliste'},
-pl:{erk:'Przyjazd',ejj:'Liczba nocy',fo:'Łączna liczba gości',R:'Śniadanie',V:'Kolacja',mind:'Na cały pobyt',napi:'Zmiana w poszczególne dni',tn:'I tura|II tura',sz:n=>'wolne miejsca: '+n,bt:'brak miejsc',var:'Lista oczekujących',be:'Wczytywanie wolnych miejsc…',add:'Podaj datę przyjazdu, liczbę nocy i liczbę gości.',nincs:'Nie możemy teraz pokazać wolnych miejsc. Wybierz turę, a nasz zespół ją potwierdzi.',hiany:'Wybierz turę dla każdego posiłku.',valt:'Wybrana tura właśnie się zapełniła. Wybierz ponownie.',varu:'Skontaktujemy się w sprawie posiłków z listy oczekujących.',kozos:'Wspólny posiłek, wybór nie jest potrzebny.',zart:'brak posiłku',egy:'potwierdzi recepcja',kesz:'lista oczekujących'},
-es:{erk:'Llegada',ejj:'Número de noches',fo:'Número total de huéspedes',R:'Desayuno',V:'Cena',mind:'Para toda la estancia',napi:'Cambiar días concretos',tn:'1.er turno|2.º turno',sz:n=>n+(n==1?' plaza libre':' plazas libres'),bt:'completo',var:'Lista de espera',be:'Cargando disponibilidad…',add:'Indique la llegada, el número de noches y el número de huéspedes.',nincs:'Ahora no podemos mostrar las plazas libres. Elija un turno y nuestro equipo lo confirmará.',hiany:'Elija un turno para cada comida.',valt:'Un turno elegido acaba de completarse. Elija de nuevo.',varu:'Le contactaremos sobre las comidas en lista de espera.',kozos:'Comida conjunta, no hace falta elegir.',zart:'sin servicio',egy:'lo confirmará recepción',kesz:'lista de espera'}};
+hu:{erk:'Érkezés',ejj:'Éjszakák száma',fo:'Vendégek összlétszáma',R:'Reggeli',V:'Vacsora',mind:'Az egész tartózkodásra',idok:'A turnusok időpontjai',hk:'Hétköznap',hv:'Hétvége',mn:'Minden nap',mszab:'minden nap van hely',nbt:n=>n+' napon betelt',elt:'Ezeken a napokon eltér',napi:'Más turnust szeretnék egyes napokon',szek:'Gyermek-etetőszéket kérünk',db:'Etetőszékek száma',tn:'I. turnus|II. turnus',sz:n=>n+' szabad hely',bt:'betelt',var:'Várólistát kérek',be:'Szabad helyek betöltése…',add:'Adja meg az érkezést, az éjszakák számát és a létszámot.',nincs:'A szabad helyeket most nem tudjuk megjeleníteni. Válasszon turnust, kollégáink visszaigazolják.',hiany:'Minden étkezéshez válasszon turnust.',valt:'Közben betelt egy választott turnus. Kérjük, válasszon újra.',varu:'A várólistára tett étkezések ügyében kollégáink jelentkeznek.',kozos:'Közös étkezés, nem kell turnust választani.',zart:'nincs étkezés',egy:'a recepció visszaigazolja',kesz:'várólista'},
+en:{erk:'Arrival',ejj:'Number of nights',fo:'Total number of guests',R:'Breakfast',V:'Dinner',mind:'For your whole stay',idok:'Sitting times',hk:'Weekdays',hv:'Weekends',mn:'Every day',mszab:'available every day',nbt:n=>'full on '+n+(n==1?' day':' days'),elt:'Different on these days',napi:'Choose a different sitting on some days',szek:'We need a high chair',db:'Number of high chairs',tn:'1st sitting|2nd sitting',sz:n=>n+(n==1?' seat left':' seats left'),bt:'full',var:'Join the waiting list',be:'Loading availability…',add:'Please enter your arrival date, number of nights and number of guests.',nincs:'Availability cannot be shown right now. Please choose a sitting and our team will confirm it.',hiany:'Please choose a sitting for every meal.',valt:'A sitting you chose has just filled up. Please choose again.',varu:'Our team will contact you about the meals on the waiting list.',kozos:'One shared sitting, no choice needed.',zart:'no meal served',egy:'to be confirmed by reception',kesz:'waiting list'},
+de:{erk:'Anreise',ejj:'Anzahl der Nächte',fo:'Gesamtzahl der Gäste',R:'Frühstück',V:'Abendessen',mind:'Für den gesamten Aufenthalt',idok:'Zeiten der Durchgänge',hk:'Werktags',hv:'Wochenende',mn:'Täglich',mszab:'an allen Tagen frei',nbt:n=>'an '+n+(n==1?' Tag':' Tagen')+' ausgebucht',elt:'Abweichend an diesen Tagen',napi:'An einzelnen Tagen einen anderen Durchgang wählen',szek:'Wir benötigen einen Kinderhochstuhl',db:'Anzahl der Hochstühle',tn:'1. Durchgang|2. Durchgang',sz:n=>n+(n==1?' freier Platz':' freie Plätze'),bt:'ausgebucht',var:'Auf die Warteliste',be:'Freie Plätze werden geladen…',add:'Bitte geben Sie Anreise, Anzahl der Nächte und Gästezahl ein.',nincs:'Die freien Plätze können gerade nicht angezeigt werden. Bitte wählen Sie einen Durchgang, unser Team bestätigt ihn.',hiany:'Bitte wählen Sie für jede Mahlzeit einen Durchgang.',valt:'Ein gewählter Durchgang ist inzwischen ausgebucht. Bitte wählen Sie erneut.',varu:'Wegen der Mahlzeiten auf der Warteliste melden wir uns bei Ihnen.',kozos:'Gemeinsames Essen, keine Auswahl nötig.',zart:'keine Mahlzeit',egy:'wird von der Rezeption bestätigt',kesz:'Warteliste'},
+pl:{erk:'Przyjazd',ejj:'Liczba nocy',fo:'Łączna liczba gości',R:'Śniadanie',V:'Kolacja',mind:'Na cały pobyt',idok:'Godziny posiłków',hk:'Dni powszednie',hv:'Weekend',mn:'Codziennie',mszab:'miejsca każdego dnia',nbt:n=>'brak miejsc, liczba dni: '+n,elt:'Inaczej w tych dniach',napi:'Chcę wybrać inną turę w niektóre dni',szek:'Potrzebujemy krzesełka dla dziecka',db:'Liczba krzesełek',tn:'I tura|II tura',sz:n=>'wolne miejsca: '+n,bt:'brak miejsc',var:'Lista oczekujących',be:'Wczytywanie wolnych miejsc…',add:'Podaj datę przyjazdu, liczbę nocy i liczbę gości.',nincs:'Nie możemy teraz pokazać wolnych miejsc. Wybierz turę, a nasz zespół ją potwierdzi.',hiany:'Wybierz turę dla każdego posiłku.',valt:'Wybrana tura właśnie się zapełniła. Wybierz ponownie.',varu:'Skontaktujemy się w sprawie posiłków z listy oczekujących.',kozos:'Wspólny posiłek, wybór nie jest potrzebny.',zart:'brak posiłku',egy:'potwierdzi recepcja',kesz:'lista oczekujących'},
+es:{erk:'Llegada',ejj:'Número de noches',fo:'Número total de huéspedes',R:'Desayuno',V:'Cena',mind:'Para toda la estancia',idok:'Horarios de los turnos',hk:'Entre semana',hv:'Fin de semana',mn:'Todos los días',mszab:'libre todos los días',nbt:n=>'completo '+n+(n==1?' día':' días'),elt:'Cambia en estos días',napi:'Quiero otro turno algunos días',szek:'Necesitamos una trona',db:'Número de tronas',tn:'1.er turno|2.º turno',sz:n=>n+(n==1?' plaza libre':' plazas libres'),bt:'completo',var:'Lista de espera',be:'Cargando disponibilidad…',add:'Indique la llegada, el número de noches y el número de huéspedes.',nincs:'Ahora no podemos mostrar las plazas libres. Elija un turno y nuestro equipo lo confirmará.',hiany:'Elija un turno para cada comida.',valt:'Un turno elegido acaba de completarse. Elija de nuevo.',varu:'Le contactaremos sobre las comidas en lista de espera.',kozos:'Comida conjunta, no hace falta elegir.',zart:'sin servicio',egy:'lo confirmará recepción',kesz:'lista de espera'}};
 const $=i=>document.getElementById(i);
-let L='hu',adat=null,allapot='be',val={},fut=0,hiba='';
+let L='hu',adat=null,allapot='be',val={},fut=0,hiba='',pref={},nyitva=false;
 const api=window.JFCustomWidget;
 /* ---- Dátumok (UTC, hogy az időzóna ne tolja el) ---- */
 const nap=(s,i)=>new Date(Date.parse(s+'T00:00:00Z')+i*864e5).toISOString().slice(0,10);
@@ -76,20 +81,23 @@ const szabad=(k,t)=>adat[D(k)][M(k)][t-1];
 const fer=(k,t)=>mod(k)=='?'||szabad(k,t)>=be().f;
 const kell=k=>mod(k)!='zárva'&&mod(k)!='közös';
 function rendez(){for(const k of kulcsok()){if(mod(k)=='közös')val[k]=szabad(k,1)>=be().f?1:0;else if(mod(k)=='zárva')delete val[k];else if(val[k]>0&&!fer(k,val[k]))delete val[k]}}
-function mindre(m,t){for(const k of kulcsok())if(M(k)==m&&kell(k))val[k]=fer(k,t)?t:fer(k,3-t)?3-t:0}
+function mindre(m,t){pref[m]=t;for(const k of kulcsok())if(M(k)==m&&kell(k))val[k]=fer(k,t)?t:fer(k,3-t)?3-t:0}
 /* ---- Érték a Jotformnak: olvasható szöveg + kódsor, a táblázat a kódsorból számol ---- */
 function ertek(){const b=be(),ks=kulcsok();if(!ks.length)return'';
   const t=T.hu,nev=t.tn.split('|');
   const sor=ks.filter(k=>k in val).map(k=>`${D(k)} ${t[M(k)].toLowerCase()}: ${val[k]==0?t.kesz:mod(k)=='közös'?'közös étkezés':nev[val[k]-1]+(mod(k)=='?'?' ('+t.egy+')':'')}`);
-  return`${b.f} fő, érkezés: ${b.e}, ${b.n} éj | ${sor.join('; ')} | KÓD: ${ks.filter(k=>k in val).map(k=>k+val[k]).join(' ')}`}
+  return`${b.f} fő, érkezés: ${b.e}, ${b.n} éj | ${sor.join('; ')}${$('szek').checked?' | etetőszék: '+$('db').value:''} | KÓD: ${ks.filter(k=>k in val).map(k=>k+val[k]).join(' ')}`}
 const kesz=()=>{const ks=kulcsok();return ks.length>0&&ks.every(k=>mod(k)=='zárva'||k in val)};
 function kuld(){try{api&&api.sendData&&api.sendData({value:kesz()?ertek():''})}catch(e){}}
 function meret(){try{api&&api.requestFrameResize&&api.requestFrameResize({height:document.documentElement.offsetHeight+24})}catch(e){}}
 /* ---- Megjelenítés ---- */
 const el=(t,a={},...g)=>{const e=document.createElement(t);for(const k in a)k=='onclick'?e.onclick=a[k]:a[k]!==false&&e.setAttribute(k,a[k]);e.append(...g);return e};
+function idotabla(t,nev){
+  const sor=(m)=>[0,1].map(n=>{const a=IDO[m][0][n],b=IDO[m][1][n];return el('tr',{},el('th',{scope:'row'},t[m]+', '+nev[n]),a==b?el('td',{colspan:'2'},a+' ('+t.mn.toLowerCase()+')'):el('td',{},a),...(a==b?[]:[el('td',{},b)]))});
+  $('idok').replaceChildren(el('table',{},el('caption',{},t.idok),el('thead',{},el('tr',{},el('td'),el('th',{scope:'col'},t.hk),el('th',{scope:'col'},t.hv))),el('tbody',{},...sor('R'),...sor('V'))))}
 function rajz(){
   const t=T[L],nev=t.tn.split('|'),ki=$('ki'),fk=document.activeElement&&document.activeElement.id;
-  document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);ki.textContent='';
+  document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);ki.textContent='';idotabla(t,nev);
   const ks=kulcsok(),uz=$('uz');uz.className='';uz.textContent='';
   if(allapot=='be')uz.textContent=t.be;else if(!ks.length)uz.textContent=t.add;
   else{
@@ -97,8 +105,14 @@ function rajz(){
     if(allapot=='nincs')ki.append(el('p',{class:'s',style:'margin-top:14px'},t.nincs));
     ki.append(el('h2',{},t.mind));const g=el('div',{class:'mind'});
     for(const m of'RV'){const v=ks.filter(k=>M(k)==m&&kell(k));if(!v.length)continue;
-      g.append(el('div',{},el('p',{class:'s'},t[m]),el('div',{class:'par'},...[1,2].map(n=>el('button',{type:'button',id:'m'+m+n,'aria-pressed':String(v.every(k=>val[k]==n)),'aria-label':t[m]+' '+nev[n-1],onclick(){hiba='';mindre(m,n);rajz()}},nev[n-1])))))}
-    ki.append(g,el('h2',{},t.napi),el('div',{class:'nap s fej',style:'border:0;padding:0 0 4px'},el('span'),el('span',{},t.R),el('span',{},t.V)));
+      g.append(el('div',{},el('p',{class:'s'},t[m]),el('div',{class:'par'},...[1,2].map(n=>el('button',{type:'button',id:'m'+m+n,'aria-pressed':String(pref[m]===n),onclick(){hiba='';mindre(m,n);rajz()}},nev[n-1],el('small',{},v.some(k=>mod(k)=='?')?'':v.every(k=>fer(k,n))?t.mszab:t.nbt(v.filter(k=>!fer(k,n)).length)))))))}
+    ki.append(g);
+    // Csukott napi résznél is látszódjon minden, ami a választott turnustól eltér
+    const elt=ks.filter(k=>k in val&&(mod(k)=='közös'||val[k]===0||(pref[M(k)]&&val[k]!=pref[M(k)])));
+    if(elt.length)ki.append(el('div',{class:'elt'},el('b',{},t.elt),el('ul',{},...elt.map(k=>el('li',{},kiir(D(k))+', '+(L=='de'?t[M(k)]:t[M(k)].toLowerCase())+': ',el('b',{},val[k]===0?t.kesz:mod(k)=='közös'?(adat[D(k)].m||t[M(k)]):nev[val[k]-1]+', '+IDO[M(k)][hv(D(k))][val[k]-1]))))));
+    if(hiba=='valt'||(hiba=='hiany'&&['R','V'].every(m=>pref[m]||!ks.some(k=>M(k)==m&&kell(k)))))nyitva=true;
+    const nr=el('details',nyitva?{open:''}:{},el('summary',{id:'napis'},t.napi));nr.addEventListener('toggle',()=>{nyitva=nr.open;meret()});ki.append(nr);
+    nr.append(el('div',{class:'nap s fej',style:'border:0;padding:8px 0 4px'},el('span'),el('span',{},t.R),el('span',{},t.V)));
     for(const d of[...new Set(ks.map(D))]){
       const s=el('div',{class:'nap'},el('b',{},kiir(d)));
       for(const m of'RV'){const k=d+m;if(!ks.includes(k)){s.append(el('span'));continue}
@@ -110,13 +124,14 @@ function rajz(){
           if(!fer(k,1)&&!fer(k,2))p.append(el('button',{type:'button',id:'b'+k+0,class:'var','aria-pressed':String(val[k]===0),onclick(){hiba='';val[k]=0;rajz()}},t.var));
           c.append(p)}
         s.append(c)}
-      ki.append(s)}
+      nr.append(s)}
     if(hiba){uz.textContent=t[hiba];uz.className='err'}else if(ks.some(k=>val[k]===0))uz.textContent=t.varu
   }
   if(fk&&$(fk))$(fk).focus({preventScroll:true});kuld();meret()}
 /* ---- Indulás ---- */
-function vissza(v){const m=/^(\d+) fő, érkezés: (\S+), (\d+) éj/.exec(v||'');if(!m)return;$('fo').value=m[1];$('erk').value=m[2];$('ejj').value=m[3];for(const x of v.match(/\d{4}-\d\d-\d\d[RV][012]/g)||[])val[x.slice(0,11)]=+x[11]}
+function vissza(v){const m=/^(\d+) fő, érkezés: (\S+), (\d+) éj/.exec(v||'');if(!m)return;$('fo').value=m[1];$('erk').value=m[2];$('ejj').value=m[3];for(const x of v.match(/\d{4}-\d\d-\d\d[RV][012]/g)||[])val[x.slice(0,11)]=+x[11];for(const m2 of'RV'){const v2=Object.keys(val).filter(k=>M(k)==m2&&val[k]>0).map(k=>val[k]);if(v2.length)pref[m2]=v2.filter(x=>x==1).length*2>=v2.length?1:2}const e=/etetőszék: (\d)/.exec(v);if(e){$('szek').checked=true;$('db').value=e[1];$('dbl').hidden=false}}
 for(const i of['erk','ejj','fo'])$(i).addEventListener('input',()=>{hiba='';rajz()});
+$('szek').addEventListener('change',()=>{$('dbl').hidden=!$('szek').checked;kuld();meret()});$('db').addEventListener('change',kuld);
 $('ny').addEventListener('change',e=>{L=e.target.value;rajz()});
 // sorrend: ?nyelv= > a vendég böngészőjének nyelve > a Jotform által átadott űrlapnyelv > angol
 L=[Q.get('nyelv'),navigator.language,Q.get('lang')].map(x=>(x||'').slice(0,2).toLowerCase()).find(x=>T[x])||'en';$('ny').value=L;
