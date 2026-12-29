@@ -9,6 +9,8 @@ A Google-táblázat „Szabad helyek” lapjáról. Ehhez a táblázatnak megtek
 
 **Éles használatnál külön, nyilvános táblázat kell, amelyben csak ezek a számok vannak.** A foglalásokat (név, allergén) tartalmazó táblázatot nem szabad megosztani.
 
+A vendég csak azt látja, hogy van-e hely, számot nem. A nyilvános lap legfeljebb 20-at mutat, így a valódi foglaltság onnan sem olvasható ki. A pontos számok a személyzet zárt táblázatában vannak.
+
 Oszlopok: `Datum` (szöveg, éééé-hh-nn), `R1`, `R2`, `Rmod`, `V1`, `V2`, `Vmod`, `Megjegyzes`. A mód: `két turnus`, `közös` vagy `zárva`.
 
 ## Beállítás a Jotformban
