@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Étkezési turnusválasztó – Hotel Délibáb</title>
+<!-- Jotform-widget. Leírás: OLVASSEL.md ebben a mappában. Titkos adat NEM kerülhet ide, a tárhely nyilvános. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@400;700&display=swap">
+<style>
+:root{--bb:#24191c;--homok:#efeae3;--krem:#f4f1ec;--arany:#c8a15a;--szurke:#6a615c;--hiba:#9b2c1f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--krem);color:var(--bb);font:16px/1.5 Lato,Arial,sans-serif;padding:2px}
+h2{font:500 22px/1.2 'Playfair Display',Georgia,serif;letter-spacing:.03em;margin:22px 0 4px}
+p{margin:0}.s{font-size:14px;color:var(--szurke)}.err{color:var(--hiba);font-weight:700}
+label{display:grid;gap:4px}
+input,select,button{font:inherit;color:inherit;min-height:44px;border:1px solid var(--arany);border-radius:0;background:#fff;padding:8px 10px;width:100%}
+button{cursor:pointer;line-height:1.25}
+:focus-visible{outline:2px solid var(--bb);outline-offset:2px}
+#top{display:flex;justify-content:flex-end;margin-bottom:8px}#ny{width:auto;font-size:14px}
+.be{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mind,.nap{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+button[aria-pressed=true]{background:var(--bb);color:var(--krem);border-color:var(--bb)}
+button:disabled{background:var(--homok);color:var(--szurke);border-color:#d9cfc2;cursor:not-allowed}
+button small{display:block;font-size:13px}
+.nap{grid-template-columns:120px 1fr 1fr;border-top:1px solid var(--arany);padding:12px 0;align-items:start}
+.nap b{padding-top:10px}.cim{display:none;font-size:14px;color:var(--szurke)}
+.var{grid-column:1/-1}.kozos{padding:10px;background:var(--homok)}
+#uz{margin-top:12px}
+@media(max-width:600px){.be{grid-template-columns:1fr 1fr}.be label:first-child{grid-column:1/-1}.nap{grid-template-columns:1fr 1fr;gap:8px 12px}.nap b{grid-column:1/-1;padding:0}.cim{display:block}.fej{display:none!important}}
+@media(max-width:380px){.nap,.mind{grid-template-columns:1fr}}
+</style></head><body>
+<div id="top"><select id="ny" aria-label="Nyelv / Language"><option value="hu">Magyar</option><option value="en">English</option><option value="de">Deutsch</option><option value="pl">Polski</option><option value="es">Español</option></select></div>
+<div class="be"><label><span data-t="erk"></span><input type="date" id="erk"></label><label><span data-t="ejj"></span><input type="number" id="ejj" min="1" max="21" inputmode="numeric"></label><label><span data-t="fo"></span><input type="number" id="fo" min="1" max="20" inputmode="numeric"></label></div>
+<div id="ki"></div><p id="uz" role="status"></p>
+<script src="https://js.jotform.com/JotFormCustomWidget.min.js"></script>
+<script>
+{
+/* ---- Beállítások ---- */
+const Q=new URLSearchParams(location.search);
+let TABLA='1T6p3b-ZbCr8K5MAKU5c1vun10YBF0oNPwHbeOqGLrG8';   // próbatáblázat; felülírható a "TablaAzonosito" widget-beállítással
+const LAP='Szabad helyek';
+const IDO={R:[['07:00–08:30','08:30–10:00'],['07:00–08:45','08:45–10:30']],V:[['18:00–19:30','19:30–21:00'],['18:00–19:30','19:30–21:00']]}; // [hétköznap, hétvége]
+/* ---- Szövegek ---- */
+const T={
+hu:{erk:'Érkezés',ejj:'Éjszakák száma',fo:'Vendégek összlétszáma',R:'Reggeli',V:'Vacsora',mind:'Az egész tartózkodásra',napi:'Naponta módosítható',tn:'I. turnus|II. turnus',sz:n=>n+' szabad hely',bt:'betelt',var:'Várólistát kérek',be:'Szabad helyek betöltése…',add:'Adja meg az érkezést, az éjszakák számát és a létszámot.',nincs:'A szabad helyeket most nem tudjuk megjeleníteni. Válasszon turnust, kollégáink visszaigazolják.',hiany:'Minden étkezéshez válasszon turnust.',valt:'Közben betelt egy választott turnus. Kérjük, válasszon újra.',varu:'A várólistára tett étkezések ügyében kollégáink jelentkeznek.',kozos:'Közös étkezés, nem kell turnust választani.',zart:'nincs étkezés',egy:'a recepció visszaigazolja',kesz:'várólista'},
+en:{erk:'Arrival',ejj:'Number of nights',fo:'Total number of guests',R:'Breakfast',V:'Dinner',mind:'For your whole stay',napi:'Change individual days',tn:'1st sitting|2nd sitting',sz:n=>n+(n==1?' seat left':' seats left'),bt:'full',var:'Join the waiting list',be:'Loading availability…',add:'Please enter your arrival date, number of nights and number of guests.',nincs:'Availability cannot be shown right now. Please choose a sitting and our team will confirm it.',hiany:'Please choose a sitting for every meal.',valt:'A sitting you chose has just filled up. Please choose again.',varu:'Our team will contact you about the meals on the waiting list.',kozos:'One shared sitting, no choice needed.',zart:'no meal served',egy:'to be confirmed by reception',kesz:'waiting list'},
+de:{erk:'Anreise',ejj:'Anzahl der Nächte',fo:'Gesamtzahl der Gäste',R:'Frühstück',V:'Abendessen',mind:'Für den gesamten Aufenthalt',napi:'Einzelne Tage ändern',tn:'1. Durchgang|2. Durchgang',sz:n=>n+(n==1?' freier Platz':' freie Plätze'),bt:'ausgebucht',var:'Auf die Warteliste',be:'Freie Plätze werden geladen…',add:'Bitte geben Sie Anreise, Anzahl der Nächte und Gästezahl ein.',nincs:'Die freien Plätze können gerade nicht angezeigt werden. Bitte wählen Sie einen Durchgang, unser Team bestätigt ihn.',hiany:'Bitte wählen Sie für jede Mahlzeit einen Durchgang.',valt:'Ein gewählter Durchgang ist inzwischen ausgebucht. Bitte wählen Sie erneut.',varu:'Wegen der Mahlzeiten auf der Warteliste melden wir uns bei Ihnen.',kozos:'Gemeinsames Essen, keine Auswahl nötig.',zart:'keine Mahlzeit',egy:'wird von der Rezeption bestätigt',kesz:'Warteliste'},
+pl:{erk:'Przyjazd',ejj:'Liczba nocy',fo:'Łączna liczba gości',R:'Śniadanie',V:'Kolacja',mind:'Na cały pobyt',napi:'Zmiana w poszczególne dni',tn:'I tura|II tura',sz:n=>'wolne miejsca: '+n,bt:'brak miejsc',var:'Lista oczekujących',be:'Wczytywanie wolnych miejsc…',add:'Podaj datę przyjazdu, liczbę nocy i liczbę gości.',nincs:'Nie możemy teraz pokazać wolnych miejsc. Wybierz turę, a nasz zespół ją potwierdzi.',hiany:'Wybierz turę dla każdego posiłku.',valt:'Wybrana tura właśnie się zapełniła. Wybierz ponownie.',varu:'Skontaktujemy się w sprawie posiłków z listy oczekujących.',kozos:'Wspólny posiłek, wybór nie jest potrzebny.',zart:'brak posiłku',egy:'potwierdzi recepcja',kesz:'lista oczekujących'},
+es:{erk:'Llegada',ejj:'Número de noches',fo:'Número total de huéspedes',R:'Desayuno',V:'Cena',mind:'Para toda la estancia',napi:'Cambiar días concretos',tn:'1.er turno|2.º turno',sz:n=>n+(n==1?' plaza libre':' plazas libres'),bt:'completo',var:'Lista de espera',be:'Cargando disponibilidad…',add:'Indique la llegada, el número de noches y el número de huéspedes.',nincs:'Ahora no podemos mostrar las plazas libres. Elija un turno y nuestro equipo lo confirmará.',hiany:'Elija un turno para cada comida.',valt:'Un turno elegido acaba de completarse. Elija de nuevo.',varu:'Le contactaremos sobre las comidas en lista de espera.',kozos:'Comida conjunta, no hace falta elegir.',zart:'sin servicio',egy:'lo confirmará recepción',kesz:'lista de espera'}};
+const $=i=>document.getElementById(i);
+let L='hu',adat=null,allapot='be',val={},fut=0,hiba='';
+const api=window.JFCustomWidget;
+/* ---- Dátumok (UTC, hogy az időzóna ne tolja el) ---- */
+const nap=(s,i)=>new Date(Date.parse(s+'T00:00:00Z')+i*864e5).toISOString().slice(0,10);
+const hv=s=>[0,6].includes(new Date(s+'T00:00:00Z').getUTCDay())?1:0;
+const kiir=(s,l=L)=>new Intl.DateTimeFormat(l,{month:'short',day:'numeric',weekday:'short',timeZone:'UTC'}).format(new Date(s+'T00:00:00Z'));
+/* ---- Szabad helyek ---- */
+async function tolt(){
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),7000);
+  try{
+    const r=await fetch(`https://docs.google.com/spreadsheets/d/${encodeURIComponent(TABLA)}/gviz/tq?tqx=out:json&headers=1&sheet=${encodeURIComponent(LAP)}&_=${Date.now()}`,{signal:c.signal,credentials:'omit'});
+    const x=await r.text(),j=JSON.parse(x.slice(x.indexOf('{'),x.lastIndexOf('}')+1)),u={};
+    if(j.status!='ok')throw 0;
+    for(const s of j.table.rows){const v=s.c.map(q=>q&&q.v!=null?q.v:'');if(/^\d{4}-\d\d-\d\d$/.test(v[0]))u[v[0]]={R:[+v[1]||0,+v[2]||0],Rm:String(v[3]),V:[+v[4]||0,+v[5]||0],Vm:String(v[6]),m:String(v[7])}}
+    if(!Object.keys(u).length)throw 0;
+    adat=u;allapot='ok';return true
+  }catch(e){allapot=adat?'ok':'nincs';return false}finally{clearTimeout(t)}
+}
+/* ---- Állapot ---- */
+const be=()=>({e:$('erk').value,n:+$('ejj').value,f:+$('fo').value});
+const jo=b=>/^\d{4}-\d\d-\d\d$/.test(b.e)&&b.n>=1&&b.n<=21&&b.n%1==0&&b.f>=1&&b.f<=20&&b.f%1==0;
+function kulcsok(){const b=be(),o=[];if(!jo(b))return o;for(let i=0;i<=b.n;i++){if(i>0)o.push(nap(b.e,i)+'R');if(i<b.n)o.push(nap(b.e,i)+'V')}return o}
+const D=k=>k.slice(0,10),M=k=>k[10];
+const mod=k=>{const a=adat&&adat[D(k)];return a?a[M(k)+'m']:'?'};           // '?' = nincs adat a naphoz
+const szabad=(k,t)=>adat[D(k)][M(k)][t-1];
+const fer=(k,t)=>mod(k)=='?'||szabad(k,t)>=be().f;
+const kell=k=>mod(k)!='zárva'&&mod(k)!='közös';
+function rendez(){for(const k of kulcsok()){if(mod(k)=='közös')val[k]=szabad(k,1)>=be().f?1:0;else if(mod(k)=='zárva')delete val[k];else if(val[k]>0&&!fer(k,val[k]))delete val[k]}}
+function mindre(m,t){for(const k of kulcsok())if(M(k)==m&&kell(k))val[k]=fer(k,t)?t:fer(k,3-t)?3-t:0}
+/* ---- Érték a Jotformnak: olvasható szöveg + kódsor, a táblázat a kódsorból számol ---- */
+function ertek(){const b=be(),ks=kulcsok();if(!ks.length)return'';
+  const t=T.hu,nev=t.tn.split('|');
+  const sor=ks.filter(k=>k in val).map(k=>`${D(k)} ${t[M(k)].toLowerCase()}: ${val[k]==0?t.kesz:mod(k)=='közös'?'közös étkezés':nev[val[k]-1]+(mod(k)=='?'?' ('+t.egy+')':'')}`);
+  return`${b.f} fő, érkezés: ${b.e}, ${b.n} éj | ${sor.join('; ')} | KÓD: ${ks.filter(k=>k in val).map(k=>k+val[k]).join(' ')}`}
+const kesz=()=>{const ks=kulcsok();return ks.length>0&&ks.every(k=>mod(k)=='zárva'||k in val)};
+function kuld(){try{api&&api.sendData&&api.sendData({value:kesz()?ertek():''})}catch(e){}}
+function meret(){try{api&&api.requestFrameResize&&api.requestFrameResize({height:document.documentElement.offsetHeight+24})}catch(e){}}
+/* ---- Megjelenítés ---- */
+const el=(t,a={},...g)=>{const e=document.createElement(t);for(const k in a)k=='onclick'?e.onclick=a[k]:a[k]!==false&&e.setAttribute(k,a[k]);e.append(...g);return e};
+function rajz(){
+  const t=T[L],nev=t.tn.split('|'),ki=$('ki'),fk=document.activeElement&&document.activeElement.id;
+  document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);ki.textContent='';
+  const ks=kulcsok(),uz=$('uz');uz.className='';uz.textContent='';
+  if(allapot=='be')uz.textContent=t.be;else if(!ks.length)uz.textContent=t.add;
+  else{
+    rendez();
+    if(allapot=='nincs')ki.append(el('p',{class:'s',style:'margin-top:14px'},t.nincs));
+    ki.append(el('h2',{},t.mind));const g=el('div',{class:'mind'});
+    for(const m of'RV'){const v=ks.filter(k=>M(k)==m&&kell(k));if(!v.length)continue;
+      g.append(el('div',{},el('p',{class:'s'},t[m]),el('div',{class:'par'},...[1,2].map(n=>el('button',{type:'button',id:'m'+m+n,'aria-pressed':String(v.every(k=>val[k]==n)),'aria-label':t[m]+' '+nev[n-1],onclick(){hiba='';mindre(m,n);rajz()}},nev[n-1])))))}
+    ki.append(g,el('h2',{},t.napi),el('div',{class:'nap s fej',style:'border:0;padding:0 0 4px'},el('span'),el('span',{},t.R),el('span',{},t.V)));
+    for(const d of[...new Set(ks.map(D))]){
+      const s=el('div',{class:'nap'},el('b',{},kiir(d)));
+      for(const m of'RV'){const k=d+m;if(!ks.includes(k)){s.append(el('span'));continue}
+        const c=el('div',{},el('span',{class:'cim'},t[m]));
+        if(mod(k)=='zárva')c.append(el('p',{class:'kozos'},t.zart));
+        else if(mod(k)=='közös')c.append(el('p',{class:'kozos'},el('b',{},m=='V'&&adat[d].m||t[m]),el('br'),el('span',{class:'s'},val[k]?t.kozos:t.kesz)));
+        else{const p=el('div',{class:'par'});
+          for(const n of[1,2]){const van=fer(k,n);p.append(el('button',{type:'button',id:'b'+k+n,'aria-pressed':String(val[k]===n),disabled:van?false:'',title:nev[n-1],onclick(){hiba='';val[k]=n;rajz()}},IDO[m][hv(d)][n-1],mod(k)=='?'?'':el('small',{},van?t.sz(szabad(k,n)):szabad(k,n)?t.sz(szabad(k,n)):t.bt)))}
+          if(!fer(k,1)&&!fer(k,2))p.append(el('button',{type:'button',id:'b'+k+0,class:'var','aria-pressed':String(val[k]===0),onclick(){hiba='';val[k]=0;rajz()}},t.var));
+          c.append(p)}
+        s.append(c)}
+      ki.append(s)}
+    if(hiba){uz.textContent=t[hiba];uz.className='err'}else if(ks.some(k=>val[k]===0))uz.textContent=t.varu
+  }
+  if(fk&&$(fk))$(fk).focus({preventScroll:true});kuld();meret()}
+/* ---- Indulás ---- */
+function vissza(v){const m=/^(\d+) fő, érkezés: (\S+), (\d+) éj/.exec(v||'');if(!m)return;$('fo').value=m[1];$('erk').value=m[2];$('ejj').value=m[3];for(const x of v.match(/\d{4}-\d\d-\d\d[RV][012]/g)||[])val[x.slice(0,11)]=+x[11]}
+for(const i of['erk','ejj','fo'])$(i).addEventListener('input',()=>{hiba='';rajz()});
+$('ny').addEventListener('change',e=>{L=e.target.value;rajz()});
+const ind=(Q.get('nyelv')||navigator.language||'hu').slice(0,2);L=T[ind]?ind:(Q.get('nyelv')||!navigator.language?'hu':'en');$('ny').value=L;
+async function frissit(){const n=++fut;await tolt();if(n==fut)rajz()}
+rajz();
+let kezdve=false;const kezd=()=>{if(!kezdve){kezdve=true;frissit()}};
+if(api&&api.subscribe){
+  api.subscribe('ready',d=>{try{const s=api.getWidgetSetting('TablaAzonosito');if(s&&/^[\w-]{20,}$/.test(s)&&s!=TABLA){TABLA=s;adat=null;kezdve=false}}catch(e){}vissza(d&&d.value);rajz();kezd()});
+  api.subscribe('submit',async()=>{
+    const elott=JSON.stringify(val);await tolt();hiba='';
+    if(!jo(be()))hiba='add';else{rendez();if(!kesz())hiba=elott!=JSON.stringify(val)?'valt':'hiany'}
+    rajz();const jo2=!hiba;if(!jo2&&hiba=='add'){$('uz').className='err'}
+    api.sendSubmit({valid:jo2,value:jo2?ertek():''})})
+}
+setTimeout(kezd,api&&window.parent!==window?1200:0);
+setInterval(()=>{if(!document.hidden&&kezdve)frissit()},60000);
+}
+</script></body></html>

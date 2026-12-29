@@ -1,0 +1,26 @@
+# Étkezési turnusválasztó (Jotform-widget) – próbaváltozat
+
+Cím: `https://gydmpwjjps-sys.github.io/d-lib-b-kioszk/turnus/`
+
+A vendég megadja az érkezést, az éjszakákat és a létszámot, majd naponta látja a szabad helyeket, és turnust választ. A mappa a kioszktól független, annak fájljait nem használja.
+
+## Honnan jönnek a szabad helyek?
+A Google-táblázat „Szabad helyek” lapjáról. Ehhez a táblázatnak megtekinthetőnek kell lennie a link birtokában.
+
+**Éles használatnál külön, nyilvános táblázat kell, amelyben csak ezek a számok vannak.** A foglalásokat (név, allergén) tartalmazó táblázatot nem szabad megosztani.
+
+Oszlopok: `Datum` (szöveg, éééé-hh-nn), `R1`, `R2`, `Rmod`, `V1`, `V2`, `Vmod`, `Megjegyzes`. A mód: `két turnus`, `közös` vagy `zárva`.
+
+## Beállítás a Jotformban
+- Típus: iFrame Widget, URL: a fenti cím.
+- Nem kötelező paraméter: `TablaAzonosito` – másik táblázat azonosítója. Ha üres, a próbatáblázatot olvassa.
+- Nyelv: a böngésző nyelve, vagy az URL végén `?nyelv=de` (hu, en, de, pl, es).
+
+## Mit ad vissza?
+Olvasható szöveget és egy kódsort, például:
+`3 fő, érkezés: 2027-02-10, 2 éj | … | KÓD: 2027-02-10V1 2027-02-11R2 2027-02-11V1 2027-02-12R2`
+R = reggeli, V = vacsora, 1/2 = turnus, 0 = várólista. A táblázat ebből számolja a foglaltságot.
+
+## Ha valami nem működik
+- Ha a táblázat nem érhető el, a widget turnusválasztást enged szabad helyek nélkül, „a recepció visszaigazolja” megjegyzéssel.
+- A turnusidőpontok az `index.html` elején, az `IDO` sorban módosíthatók.
