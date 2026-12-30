@@ -45,7 +45,7 @@ A program bármilyen felbontásra arányosan méreteződik, de 1920×1080-ra ké
 
 ## Egyéb
 - 90 másodperc érintés nélkül → visszaáll a magyar nyelvű főoldalra.
-- A nyitvatartást, a masszázsok időpontjait (most 10:00–19:00) és a többi paramétert a `config.js`-ben lehet módosítani. A szövegek és az árak az `index.html` elején, a `MASSAGES` és `L` blokkban vannak.
+- A nyitvatartást, a masszázsok időpontjait (most 10:00–19:00) és a többi paramétert a `config.js`-ben lehet módosítani. A szövegek és az árak az `index.html` elején, a `MASSAGES` és `L` blokkban vannak. A Concierge masszázslistája (név, perc, ár, rövid leírás 7 nyelven) a `concierge/index.html` `MASSAGES` blokkjában van, forrása a hoteldelibab.hu/delibab-wellness oldal; az `ig` dátummal megadott ajánlat a határnap után magától eltűnik.
 
 ## Concierge (3D makettes kezdőképernyő) – próbaváltozat
 - Cím: `…/concierge/` (a mappában: `index.html`, `makett.js`, `walls.js`, `three.min.js`). Az éles kioszk a gyökérben lévő `index.html`, ezt a próbaváltozat nem módosítja.

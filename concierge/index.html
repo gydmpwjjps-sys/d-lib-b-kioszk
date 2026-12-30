@@ -485,12 +485,27 @@ const DEMO = !(C.teamup.apiKey && C.teamup.calendarKey);
 const PHONE = {reception:"+36 52 360 366",booking:"+36 21 3500 777",mirage:"+36 52 898 150"};
 
 /* ---------------- content ---------------- */
+// forrás: hoteldelibab.hu/delibab-wellness; ig: az ajánlat utolsó napja, utána magától eltűnik
 const MASSAGES = [
-  {cat:"fresh",items:[["Calm Harmony Ritual",60,18900],["Deep Release Complete Ritual",45,14900],["Deep Release Focus Ritual",25,9500],["Power Detox Ritual",25,10900],["Velvet Touch Ritual",25,9900],["Sole Energy Ritual",20,7900]]},
-  {cat:"charge",items:[["Eternal Glow Ritual",30,11900],["Zenface Ritual",25,9900]]},
-  {cat:"aroma",items:[["Citrus Vital Ritual",20,8500]]},
-  {cat:"pamper",items:[["Mirage Dream Ritual",80,25900],["Choco Dream Ritual",30,11900],["Ultra Nourish Ritual",45,15900]]}
+  {cat:"honap",items:[
+    {n:"Ünnepi Varázslat",perc:30,ar:12500,ig:"2027-01-05",d:{hu:"Hát, nyak, kar: ellazulás",en:"Back, neck, arms: relaxation",de:"Rücken, Nacken, Arme: Entspannung",pl:"Plecy, kark, ramiona: relaks",sk:"Chrbát, šija, ruky: uvoľnenie",ro:"Spate, gât, brațe: relaxare",uk:"Спина, шия, руки: розслаблення"}}]},
+  {cat:"izom",items:[
+    {n:"Deep Release Focus Ritual",perc:30,ar:10500,d:{hu:"Hát, váll, kar: izomlazítás",en:"Back, shoulders, arms: muscle relief",de:"Rücken, Schultern, Arme: Muskellockerung",pl:"Plecy, barki, ramiona: rozluźnienie mięśni",sk:"Chrbát, ramená, ruky: uvoľnenie svalov",ro:"Spate, umeri, brațe: relaxare musculară",uk:"Спина, плечі, руки: розслаблення м'язів"}},
+    {n:"Deep Release Focus Ritual",perc:50,ar:17900,d:{hu:"Teljes test: izomregenerálás",en:"Full body: muscle recovery",de:"Ganzkörper: Muskelregeneration",pl:"Całe ciało: regeneracja mięśni",sk:"Celé telo: regenerácia svalov",ro:"Tot corpul: regenerare musculară",uk:"Усе тіло: відновлення м'язів"}},
+    {n:"Power Release Ritual",perc:40,ar:14900,d:{hu:"Hát, karok, lábak: erős izomlazítás",en:"Back, arms, legs: deep muscle release",de:"Rücken, Arme, Beine: intensive Muskellockerung",pl:"Plecy, ręce, nogi: mocne rozluźnienie mięśni",sk:"Chrbát, ruky, nohy: intenzívne uvoľnenie svalov",ro:"Spate, brațe, picioare: relaxare musculară intensă",uk:"Спина, руки, ноги: глибоке розслаблення м'язів"}}]},
+  {cat:"relax",items:[
+    {n:"Calm Harmony Ritual",perc:50,ar:19500,d:{hu:"Teljes test: illatos stresszoldás",en:"Full body: aromatic stress relief",de:"Ganzkörper: aromatischer Stressabbau",pl:"Całe ciało: aromatyczne odprężenie",sk:"Celé telo: aromatické uvoľnenie stresu",ro:"Tot corpul: relaxare aromatică",uk:"Усе тіло: ароматичне зняття напруги"}},
+    {n:"Délibáb Signature Dream Ritual",perc:80,ar:29000,d:{hu:"Test, arc, talp: mély relaxáció",en:"Body, face, feet: deep relaxation",de:"Körper, Gesicht, Füße: Tiefenentspannung",pl:"Ciało, twarz, stopy: głęboki relaks",sk:"Telo, tvár, chodidlá: hlboká relaxácia",ro:"Corp, față, tălpi: relaxare profundă",uk:"Тіло, обличчя, стопи: глибокий релакс"}},
+    {n:"Délibáb Serenity Ritual",perc:60,ar:22500,d:{hu:"Test és arc: gyengéd megnyugvás",en:"Body and face: gentle calm",de:"Körper und Gesicht: sanfte Ruhe",pl:"Ciało i twarz: łagodne wyciszenie",sk:"Telo a tvár: jemné upokojenie",ro:"Corp și față: liniștire blândă",uk:"Тіло й обличчя: ніжний спокій"}}]},
+  {cat:"celzott",items:[
+    {n:"Sole Energy Ritual",perc:20,ar:8000,d:{hu:"Talp, lábfej: fáradt lábra",en:"Soles and feet: for tired feet",de:"Fußsohlen, Füße: für müde Füße",pl:"Stopy: ulga dla zmęczonych nóg",sk:"Chodidlá: osvieženie unavených nôh",ro:"Tălpi: pentru picioare obosite",uk:"Стопи: для втомлених ніг"}},
+    {n:"Ultra Nourish Ritual",perc:20,ar:8000,d:{hu:"Kar, kézfej: lazítás, bőrápolás",en:"Arms, hands: relaxation, skin care",de:"Arme, Hände: Entspannung, Hautpflege",pl:"Ręce, dłonie: relaks, pielęgnacja skóry",sk:"Ruky, dlane: uvoľnenie, starostlivosť o pokožku",ro:"Brațe, mâini: relaxare, îngrijirea pielii",uk:"Руки, долоні: релакс, догляд за шкірою"}},
+    {n:"Eternal Glow Ritual",perc:30,ar:11500,d:{hu:"Hát: felfrissülés, bőrápolás",en:"Back: refreshment, skin care",de:"Rücken: Erfrischung, Hautpflege",pl:"Plecy: odświeżenie, pielęgnacja skóry",sk:"Chrbát: osvieženie, starostlivosť o pokožku",ro:"Spate: revigorare, îngrijirea pielii",uk:"Спина: свіжість, догляд за шкірою"}}]}
 ];
+const mKulcs = m => m.n+"|"+m.perc;
+const mVege = m => m.ig ? new Date(m.ig+"T23:59:59") : null;
+const masszazsok = () => MASSAGES.map(g=>({cat:g.cat,items:g.items.filter(m=>!m.ig||mVege(m)>=new Date())})).filter(g=>g.items.length);
+const mGomb = (m,attr,cls,veg) => `<button class="tr${cls}" ${attr} data-treat="${esc(mKulcs(m))}"><span class="n">${esc(m.n)}<span class="d">${esc(m.d[lang]||m.d.hu)}</span></span><span class="d">${m.perc} ${t("min")}</span><span class="p">${ft(m.ar)}</span>${veg}</button>`;
 const LANGS = ["hu","en","de","pl","sk","ro","uk"];
 // kijelzett nyelvkód (az ukránnál UKR, hogy ne keverjék össze az Egyesült Királysággal)
 const LCODE = {hu:"HU",en:"EN",de:"DE",pl:"PL",sk:"SK",ro:"RO",uk:"UKR"};
@@ -501,7 +516,7 @@ w_intro:"Saját gyógyvíz két hőfokon, élménymedence és szaunavilág – k
 p1:"Élménymedence",p1d:"Nyakzuhany, masszázsfúvókák, pezsgőágy, sodrófolyosó",p2:"Gyógyvizes medence",p2d:"Két hőfokú részre osztva",p3:"Babapancsoló",p3d:"6 éves korig",p4:"Merülőmedence",p4d:"Szauna után",
 s1:"Finn szauna",s2:"Bioszauna",s3:"Gőzkamra",s4:"Pihenőkamra",s4d:"Sótéglákkal",people:"fő",wellness:"Wellness",quiet:"Csendes wellness",
 r1:"A medencéket zárás előtt 30 perccel kérjük elhagyni.",r2:"Orvosi vizsgálat nélkül a gyógyvízben legfeljebb 20 percet ajánlunk.",r3:"Fürdőruha és papucs kötelező, utcai cipő nem viselhető.",
-m_intro:"Válasszon rituálét és szabad időpontot – a foglalás azonnal bekerül a wellness naptárába.",cat_fresh:"Frissítő",cat_charge:"Feltöltő",cat_aroma:"Aromaterápiás",cat_pamper:"Kényeztető",min:"perc",book:"Foglalás",
+m_intro:"Válasszon rituálét és szabad időpontot – a foglalás azonnal bekerül a wellness naptárába.",cat_honap:"A hónap masszázsa",cat_izom:"Izomlazítás és regeneráció",cat_relax:"Relaxáció és kényeztetés",cat_celzott:"Célzott feltöltődés",min:"perc",book:"Foglalás",
 m_rule:"14 év alatt és várandósság esetén masszázs nem vehető igénybe; 14–18 év között szülői hozzájárulás szükséges. Érkezzen fürdőruhában vagy köntösben, ékszer nélkül.",
 mi_intro:"Prémium steakek, kézműves pizzák és kreatív fogások a nyitott show-konyhából, a szálloda szívében.",seats:"férőhely",bookTable:"Asztalt foglalok",bookMassage:"Időpontot foglalok",
 d1:"Délibáb Étterem",d1d:"A szálloda főétterme: bőséges reggeli, klasszikus ebédek, magyar és nemzetközi vacsora.",breakfast:"Reggeli (svédasztal)",lunch:"Ebéd (à la carte)",dinner:"Vacsora (svédasztal)",
@@ -522,7 +537,7 @@ w_intro:"Our own medicinal thermal water at two temperatures, an adventure pool 
 p1:"Adventure pool",p1d:"Neck shower, massage jets, bubble bed, current channel",p2:"Thermal pool",p2d:"Split into two temperature zones",p3:"Baby pool",p3d:"Up to age 6",p4:"Plunge pool",p4d:"After the sauna",
 s1:"Finnish sauna",s2:"Bio sauna",s3:"Steam room",s4:"Relaxation room",s4d:"With salt bricks",people:"people",wellness:"Wellness",quiet:"Quiet wellness",
 r1:"Please leave the pools 30 minutes before closing.",r2:"Without a medical check-up we recommend at most 20 minutes in the thermal water.",r3:"Swimwear and slippers are required; no street shoes.",
-m_intro:"Choose a ritual and a free time – your booking goes straight into the wellness calendar.",cat_fresh:"Refreshing",cat_charge:"Revitalising",cat_aroma:"Aromatherapy",cat_pamper:"Pampering",min:"min",book:"Book",
+m_intro:"Choose a ritual and a free time – your booking goes straight into the wellness calendar.",cat_honap:"Massage of the month",cat_izom:"Muscle relief and recovery",cat_relax:"Relaxation and pampering",cat_celzott:"Targeted recharge",min:"min",book:"Book",
 m_rule:"Massages are not available under 14 or during pregnancy; ages 14–18 need parental consent. Please come in swimwear or a bathrobe, without jewellery.",
 mi_intro:"Premium steaks, artisan pizzas and creative dishes from the open show kitchen, in the heart of the hotel.",seats:"seats",bookTable:"Book a table",bookMassage:"Book a time",
 d1:"Délibáb Restaurant",d1d:"The hotel's main restaurant: rich breakfast, classic lunches, Hungarian and international dinners.",breakfast:"Breakfast (buffet)",lunch:"Lunch (à la carte)",dinner:"Dinner (buffet)",
@@ -543,7 +558,7 @@ w_intro:"Eigenes Heilwasser in zwei Temperaturen, Erlebnisbecken und Saunawelt �
 p1:"Erlebnisbecken",p1d:"Nackendusche, Massagedüsen, Sprudelliege, Strömungskanal",p2:"Heilwasserbecken",p2d:"In zwei Temperaturbereiche geteilt",p3:"Babybecken",p3d:"Bis 6 Jahre",p4:"Tauchbecken",p4d:"Nach der Sauna",
 s1:"Finnische Sauna",s2:"Biosauna",s3:"Dampfbad",s4:"Ruheraum",s4d:"Mit Salzziegeln",people:"Pers.",wellness:"Wellness",quiet:"Ruhiges Wellness",
 r1:"Bitte verlassen Sie die Becken 30 Minuten vor Schließung.",r2:"Ohne ärztliche Untersuchung empfehlen wir höchstens 20 Minuten im Heilwasser.",r3:"Badebekleidung und Badeschuhe sind Pflicht, keine Straßenschuhe.",
-m_intro:"Wählen Sie ein Ritual und eine freie Zeit – die Buchung landet sofort im Wellness-Kalender.",cat_fresh:"Erfrischend",cat_charge:"Belebend",cat_aroma:"Aromatherapie",cat_pamper:"Verwöhnend",min:"Min.",book:"Buchen",
+m_intro:"Wählen Sie ein Ritual und eine freie Zeit – die Buchung landet sofort im Wellness-Kalender.",cat_honap:"Massage des Monats",cat_izom:"Muskellockerung und Regeneration",cat_relax:"Entspannung und Verwöhnung",cat_celzott:"Gezielte Erholung",min:"Min.",book:"Buchen",
 m_rule:"Keine Massagen unter 14 Jahren und in der Schwangerschaft; von 14 bis 18 Jahren mit Zustimmung der Eltern. Bitte in Badekleidung oder Bademantel und ohne Schmuck kommen.",
 mi_intro:"Premium-Steaks, handgemachte Pizzen und kreative Gerichte aus der offenen Showküche, im Herzen des Hotels.",seats:"Plätze",bookTable:"Tisch reservieren",bookMassage:"Termin buchen",
 d1:"Restaurant Délibáb",d1d:"Das Hauptrestaurant: reichhaltiges Frühstück, klassische Mittagsgerichte, ungarisches und internationales Abendessen.",breakfast:"Frühstück (Buffet)",lunch:"Mittagessen (à la carte)",dinner:"Abendessen (Buffet)",
@@ -564,7 +579,7 @@ w_intro:"Własna woda lecznicza w dwóch temperaturach, basen rekreacyjny i saun
 p1:"Basen rekreacyjny",p1d:"Prysznic karkowy, dysze masujące, leżanka bąbelkowa, kanał z prądem",p2:"Basen z wodą leczniczą",p2d:"Podzielony na dwie strefy temperatur",p3:"Brodzik",p3d:"Do 6 lat",p4:"Basen schładzający",p4d:"Po saunie",
 s1:"Sauna fińska",s2:"Biosauna",s3:"Łaźnia parowa",s4:"Pokój relaksu",s4d:"Z cegłami solnymi",people:"os.",wellness:"Wellness",quiet:"Cichy wellness",
 r1:"Prosimy opuścić baseny 30 minut przed zamknięciem.",r2:"Bez badania lekarskiego zalecamy maksymalnie 20 minut w wodzie leczniczej.",r3:"Strój kąpielowy i klapki są obowiązkowe; bez obuwia ulicznego.",
-m_intro:"Wybierz rytuał i wolny termin – rezerwacja trafi od razu do kalendarza wellness.",cat_fresh:"Odświeżające",cat_charge:"Regenerujące",cat_aroma:"Aromaterapia",cat_pamper:"Relaksujące",min:"min",book:"Rezerwuj",
+m_intro:"Wybierz rytuał i wolny termin – rezerwacja trafi od razu do kalendarza wellness.",cat_honap:"Masaż miesiąca",cat_izom:"Rozluźnienie i regeneracja mięśni",cat_relax:"Relaks i przyjemność",cat_celzott:"Ukierunkowana odnowa",min:"min",book:"Rezerwuj",
 m_rule:"Masaże nie są dostępne dla osób poniżej 14 lat ani dla kobiet w ciąży; w wieku 14–18 lat wymagana zgoda rodzica. Prosimy przyjść w stroju kąpielowym lub szlafroku, bez biżuterii.",
 mi_intro:"Steki premium, pizza rzemieślnicza i kreatywne dania z otwartej kuchni, w sercu hotelu.",seats:"miejsc",bookTable:"Zarezerwuj stolik",bookMassage:"Zarezerwuj termin",
 d1:"Restauracja Délibáb",d1d:"Główna restauracja hotelu: obfite śniadanie, klasyczne obiady, kolacje węgierskie i międzynarodowe.",breakfast:"Śniadanie (bufet)",lunch:"Obiad (à la carte)",dinner:"Kolacja (bufet)",
@@ -585,7 +600,7 @@ w_intro:"Vlastná liečivá voda v dvoch teplotách, zážitkový bazén a sauny
 p1:"Zážitkový bazén",p1d:"Šijová sprcha, masážne trysky, perličkové lôžko, protiprúd",p2:"Bazén s liečivou vodou",p2d:"Rozdelený na dve teplotné časti",p3:"Detský bazénik",p3d:"Do 6 rokov",p4:"Ochladzovací bazén",p4d:"Po saune",
 s1:"Fínska sauna",s2:"Biosauna",s3:"Parná kabína",s4:"Relaxačná miestnosť",s4d:"So soľnými tehlami",people:"os.",wellness:"Wellness",quiet:"Tichý wellness",
 r1:"Bazény prosím opustite 30 minút pred zatvorením.",r2:"Bez lekárskej prehliadky odporúčame v liečivej vode najviac 20 minút.",r3:"Plavky a šľapky sú povinné, bez vychádzkovej obuvi.",
-m_intro:"Vyberte si rituál a voľný termín – rezervácia sa hneď zapíše do wellness kalendára.",cat_fresh:"Osviežujúce",cat_charge:"Revitalizačné",cat_aroma:"Aromaterapia",cat_pamper:"Hýčkajúce",min:"min",book:"Rezervovať",
+m_intro:"Vyberte si rituál a voľný termín – rezervácia sa hneď zapíše do wellness kalendára.",cat_honap:"Masáž mesiaca",cat_izom:"Uvoľnenie a regenerácia svalov",cat_relax:"Relaxácia a rozmaznávanie",cat_celzott:"Cielené načerpanie síl",min:"min",book:"Rezervovať",
 m_rule:"Masáže nie sú určené pre osoby mladšie ako 14 rokov ani pre tehotné ženy; od 14 do 18 rokov je potrebný súhlas rodiča. Príďte v plavkách alebo v župane, bez šperkov.",
 mi_intro:"Prémiové steaky, remeselné pizze a kreatívne jedlá z otvorenej show kuchyne v srdci hotela.",seats:"miest",bookTable:"Rezervovať stôl",bookMassage:"Rezervovať termín",
 d1:"Reštaurácia Délibáb",d1d:"Hlavná reštaurácia hotela: bohaté raňajky, klasické obedy, maďarské a medzinárodné večere.",breakfast:"Raňajky (bufet)",lunch:"Obed (à la carte)",dinner:"Večera (bufet)",
@@ -606,7 +621,7 @@ w_intro:"Apă termală proprie la două temperaturi, piscină de agrement și sa
 p1:"Piscină de agrement",p1d:"Duș cervical, jeturi de masaj, pat cu bule, canal cu curent",p2:"Piscină cu apă termală",p2d:"Împărțită în două zone de temperatură",p3:"Piscină pentru bebeluși",p3d:"Până la 6 ani",p4:"Bazin de răcire",p4d:"După saună",
 s1:"Saună finlandeză",s2:"Biosaună",s3:"Baie de aburi",s4:"Cameră de relaxare",s4d:"Cu cărămizi de sare",people:"pers.",wellness:"Wellness",quiet:"Wellness în liniște",
 r1:"Vă rugăm să părăsiți piscinele cu 30 de minute înainte de închidere.",r2:"Fără consult medical recomandăm cel mult 20 de minute în apa termală.",r3:"Costumul de baie și papucii sunt obligatorii; fără încălțăminte de stradă.",
-m_intro:"Alegeți un ritual și o oră liberă – rezervarea intră imediat în calendarul wellness.",cat_fresh:"Revigorante",cat_charge:"Energizante",cat_aroma:"Aromaterapie",cat_pamper:"Răsfăț",min:"min",book:"Rezervă",
+m_intro:"Alegeți un ritual și o oră liberă – rezervarea intră imediat în calendarul wellness.",cat_honap:"Masajul lunii",cat_izom:"Relaxare și regenerare musculară",cat_relax:"Relaxare și răsfăț",cat_celzott:"Revigorare țintită",min:"min",book:"Rezervă",
 m_rule:"Masajele nu sunt disponibile sub 14 ani și în timpul sarcinii; între 14 și 18 ani este necesar acordul părinților. Veniți în costum de baie sau halat, fără bijuterii.",
 mi_intro:"Steak-uri premium, pizza artizanală și preparate creative din bucătăria deschisă, în inima hotelului.",seats:"locuri",bookTable:"Rezervă o masă",bookMassage:"Rezervă o oră",
 d1:"Restaurantul Délibáb",d1d:"Restaurantul principal: mic dejun bogat, prânzuri clasice, cine maghiare și internaționale.",breakfast:"Mic dejun (bufet)",lunch:"Prânz (à la carte)",dinner:"Cină (bufet)",
@@ -627,7 +642,7 @@ w_intro:"Власна лікувальна термальна вода двох 
 p1:"Розважальний басейн",p1d:"Душ для шиї, масажні форсунки, бульбашкове ложе, канал з течією",p2:"Басейн з лікувальною водою",p2d:"Поділений на дві температурні зони",p3:"Дитячий басейн",p3d:"До 6 років",p4:"Басейн для занурення",p4d:"Після сауни",
 s1:"Фінська сауна",s2:"Біосауна",s3:"Парова кімната",s4:"Кімната відпочинку",s4d:"Із соляними цеглинами",people:"ос.",wellness:"Велнес",quiet:"Тихий велнес",
 r1:"Будь ласка, залиште басейни за 30 хвилин до закриття.",r2:"Без медичного огляду рекомендуємо не більше 20 хвилин у лікувальній воді.",r3:"Купальний одяг і капці обов'язкові; вуличне взуття заборонене.",
-m_intro:"Оберіть ритуал і вільний час – бронювання одразу потрапить до велнес-календаря.",cat_fresh:"Освіжаючі",cat_charge:"Відновлювальні",cat_aroma:"Ароматерапія",cat_pamper:"Релакс",min:"хв",book:"Забронювати",
+m_intro:"Оберіть ритуал і вільний час – бронювання одразу потрапить до велнес-календаря.",cat_honap:"Масаж місяця",cat_izom:"Розслаблення та відновлення м'язів",cat_relax:"Релакс і насолода",cat_celzott:"Цільове відновлення",min:"хв",book:"Забронювати",
 m_rule:"Масаж не проводиться дітям до 14 років і вагітним; з 14 до 18 років потрібна згода батьків. Приходьте в купальнику або халаті, без прикрас.",
 mi_intro:"Преміальні стейки, піца ручної роботи та креативні страви з відкритої кухні в серці готелю.",seats:"місць",bookTable:"Забронювати столик",bookMassage:"Забронювати час",
 d1:"Ресторан Délibáb",d1d:"Головний ресторан готелю: щедрий сніданок, класичні обіди, угорські та міжнародні вечері.",breakfast:"Сніданок (шведський стіл)",lunch:"Обід (à la carte)",dinner:"Вечеря (шведський стіл)",
@@ -1153,7 +1168,7 @@ const PAGES = {
     <h3>${t("hours")}</h3><dl class="hours"><dt>${t("wellness")}</dt><dd>${t("daily")} 08:00–20:00</dd><dt>${t("quiet")}</dt><dd>08:00–09:00 · 18:30–20:00</dd></dl>
     <h3>${t("rules")}</h3><ul class="rules"><li>${t("r1")}</li><li>${t("r2")}</li><li>${t("r3")}</li></ul>`},
   massage:{img:"masszazs2",cta:()=>`<button class="btn big gold" data-book="massage">${t("bookMassage")} →</button>`,body:()=>`<p class="lead">${t("m_intro")}</p>
-    ${MASSAGES.map(g=>`<h3>${t("cat_"+g.cat)}</h3>`+g.items.map(m=>`<button class="tr" data-book="massage" data-treat="${esc(m[0])}"><span class="n">${esc(m[0])}</span><span class="d">${m[1]} ${t("min")}</span><span class="p">${ft(m[2])}</span><span class="go">${t("book")}</span></button>`).join("")).join("")}
+    ${masszazsok().map(g=>`<h3>${t("cat_"+g.cat)}</h3>`+g.items.map(m=>mGomb(m,'data-book="massage"',"",`<span class="go">${t("book")}</span>`)).join("")).join("")}
     <p class="note">${t("m_rule")}</p>`},
   mirage:{img:"steak",cta:()=>`<button class="btn big gold" data-book="table">${t("bookTable")} →</button>`,body:()=>`<p class="lead">${t("mi_intro")}</p>
     ${MENU?`<div class="ugras"><button class="btn gold" data-ugras="mSef">${t("me_sef")} ↓</button><button class="btn" data-ugras="mLap">${t("me_lap")} ↓</button></div>`:""}
@@ -1318,9 +1333,9 @@ async function slotsFor(b){
   }
   const M=C.massage, ids = M.therapists.length ? M.therapists.map(x=>x.id) : [0];
   const ev=await events(b.day,ids,"massage"), out=[];
-  for(let m=hm(M.open); m+b.treat[1] <= hm(M.close); m+=M.step){
+  for(let m=hm(M.open); m+b.treat.perc <= hm(M.close); m+=M.step){
     // átállási idő mindkét oldalon: a meglévő események előtt és után is legyen M.buffer perc szünet
-    const s=at(b.day,m), sb=at(b.day,m-M.buffer), e=at(b.day,m+b.treat[1]+M.buffer);
+    const s=at(b.day,m), sb=at(b.day,m-M.buffer), e=at(b.day,m+b.treat.perc+M.buffer);
     const free = ids.find(id=>!ev.some(x=>(x.subcalendar_ids||[]).includes(id) && overlaps(x,sb,e)));
     out.push({m, ok: leadOk(s) && free!==undefined, therapist: free});
   }
@@ -1330,12 +1345,12 @@ async function submit(b){
   const fresh = await slotsFor(b), sl = fresh.find(x=>x.m===b.time);
   if (!sl || !sl.ok) return "taken";
   const s=at(b.day,b.time), isT=b.kind==="table";
-  const dur = isT ? C.restaurant.duration : b.treat[1];
+  const dur = isT ? C.restaurant.duration : b.treat.perc;
   const notes = `<p>Szoba: ${esc(b.room||"-")}<br>Telefon: ${esc(b.phone||"-")}<br>Nyelv: ${LCODE[lang]}${b.note?`<br>Megjegyzés: ${esc(b.note)}`:""}<br><i>Kioszkról foglalva</i></p>`;
   const body = {
     subcalendar_ids:[isT ? C.restaurant.subcalendarId : sl.therapist],
     start_dt: localISO(s), end_dt: localISO(new Date(s.getTime()+dur*60000)), tz: C.teamup.tz, all_day:false,
-    title: isT ? `${b.party} fő${seats().length>1&&b.seat==="terrace"?" (terasz)":""} – ${b.name}${b.room?` (${b.room})`:""}` : `${b.treat[0]} – ${b.name}${b.room?` (${b.room})`:""}`,
+    title: isT ? `${b.party} fő${seats().length>1&&b.seat==="terrace"?" (terasz)":""} – ${b.name}${b.room?` (${b.room})`:""}` : `${b.treat.n} (${b.treat.perc} perc) – ${b.name}${b.room?` (${b.room})`:""}`,
     who: b.name, location: isT ? "Mirage à la carte" : "Wellness", notes
   };
   if (DEMO){ console.log("DEMO TeamUp POST", body); await new Promise(r=>setTimeout(r,600)); return "ok"; }
@@ -1347,8 +1362,9 @@ async function submit(b){
 let bk = null;
 const seats = () => C.restaurant.seating || ["inside"];
 const ALL = MASSAGES.flatMap(g=>g.items);
+const mKeres = k => ALL.find(m=>mKulcs(m)===k)||null;
 function openBook(kind, treatName){
-  const treat = treatName ? ALL.find(m=>m[0]===treatName) : null;
+  const treat = treatName ? mKeres(treatName) : null;
   bk = {kind, step:0, treat, party:2, seat:seats()[0], day:null, time:null, name:"", room:"", phone:"", note:"", consent:false, slots:null, msg:""};
   bk.steps = kind==="table" ? ["party","date","time","details"] : ["treat","date","time","details"];
   if (treat) bk.step = 1;
@@ -1358,14 +1374,14 @@ function openBook(kind, treatName){
 function closeBook(){ bk=null; $("#book").classList.remove("on"); if (mk && (!page || ($("#dtv") && mkLatszik()))) mk.fut(true); }
 function days(){
   const out=[], d0=new Date(); d0.setHours(0,0,0,0);
-  const open = bk.kind==="table" ? d=>!!mirageNap(d) : d=>C.massage.days.includes(d.getDay());
+  const open = bk.kind==="table" ? d=>!!mirageNap(d) : d=>C.massage.days.includes(d.getDay()) && !(bk.treat && bk.treat.ig && d>mVege(bk.treat));
   for(let i=0;i<C.bookingDaysAhead;i++){ const d=new Date(d0); d.setDate(d0.getDate()+i); out.push({d,i,open:open(d)}); }
   return out;
 }
 function stepLabel(s){
   const b=bk; let v="";
   if (s==="party" && b.step>0) v=b.party+" "+t("people")+(seats().length>1?" · "+t(b.seat==="terrace"?"seat_out":"seat_in"):"");
-  if (s==="treat" && b.treat) v=esc(b.treat[0]);
+  if (s==="treat" && b.treat) v=esc(`${b.treat.n}, ${b.treat.perc} ${t("min")}`);
   if (s==="date" && b.day) v=new Intl.DateTimeFormat(loc(),{month:"long",day:"numeric",weekday:"short"}).format(b.day);
   if (s==="time" && b.time!=null) v=hhmm(b.time);
   return v;
@@ -1384,7 +1400,7 @@ function renderBook(){
   if (b.done){
     h = `<div class="okbox">${ic("ok")}
       <div class="q" style="margin:0">${t("ok")}</div>
-      <dl class="sum">${b.kind==="table"?`<dt>${t("st_party")}</dt><dd>${stepLabel("party")}</dd>`:`<dt>${t("st_treat")}</dt><dd>${esc(b.treat[0])}</dd>`}
+      <dl class="sum">${b.kind==="table"?`<dt>${t("st_party")}</dt><dd>${stepLabel("party")}</dd>`:`<dt>${t("st_treat")}</dt><dd>${esc(b.treat.n)}, ${b.treat.perc} ${t("min")}</dd>`}
       <dt>${t("st_date")}</dt><dd>${stepLabel("date")}</dd><dt>${t("st_time")}</dt><dd>${hhmm(b.time)}</dd><dt>${t("f_name")}</dt><dd>${esc(b.name)}</dd></dl>
       <p class="msg" style="padding:0">${t("ok2")}</p></div>`;
     next.innerHTML = t("finish"); next.className="btn big dark"; next.disabled=false; clearTimeout(b.auto); b.auto=setTimeout(()=>{ if(bk===b){ closeBook(); show(null); } },25000);
@@ -1393,10 +1409,10 @@ function renderBook(){
       ${seats().length>1?`<div class="q" style="font-size:36px;margin:40px 0 20px">${t("seat_q")}</div><div class="choices" style="grid-template-columns:repeat(2,minmax(0,360px))">${seats().map(x=>`<button class="ch slot${b.seat===x?" sel":""}" data-seat="${x}">${t(x==="terrace"?"seat_out":"seat_in")}</button>`).join("")}</div>`:""}
       <p class="msg">${t("large",PHONE.mirage)}</p>`;
   } else if (s==="treat"){
-    h = `<div class="q">${t("q_treat")}</div>` + ALL.map(m=>`<button class="tr${b.treat===m?" sel":""}" data-treat="${esc(m[0])}"><span class="n">${esc(m[0])}</span><span class="d">${m[1]} ${t("min")}</span><span class="p">${ft(m[2])}</span></button>`).join("");
+    h = `<div class="q">${t("q_treat")}</div>` + masszazsok().flatMap(g=>g.items).map(m=>mGomb(m,"",b.treat===m?" sel":"","")).join("");
   } else if (s==="date"){
     const f = new Intl.DateTimeFormat(loc(),{weekday:"short"}), fm=new Intl.DateTimeFormat(loc(),{month:"short"});
-    h = `<div class="q">${t("q_date")}</div><div class="choices c7">${days().map(x=>`<button class="ch${b.day&&+b.day===+x.d?" sel":""}" data-day="${x.i}" ${x.open?"":"disabled"}><small>${x.i===0?t("today"):x.i===1?t("tomorrow"):esc(f.format(x.d))}</small><span class="dn">${x.d.getDate()}</span><small>${x.open?esc(fm.format(x.d)):t("closed")}</small></button>`).join("")}</div>`;
+    h = `<div class="q">${t("q_date")}</div><div class="choices c7">${days().map(x=>`<button class="ch${b.day&&+b.day===+x.d?" sel":""}" data-day="${x.i}" ${x.open?"":"disabled"}><small>${x.i===0?t("today"):x.i===1?t("tomorrow"):esc(f.format(x.d))}</small><span class="dn">${x.d.getDate()}</span><small>${x.open?esc(fm.format(x.d)):bk.kind==="table"?t("closed"):"–"}</small></button>`).join("")}</div>`;
   } else if (s==="time"){
     h = `<div class="q">${t("q_time")}</div>`;
     if (!b.slots) h += `<p class="msg">${b.msg||t("loading")}</p>`;
@@ -1573,7 +1589,7 @@ document.addEventListener("click", e=>{
   if (!bk) return;
   if (d.party){ bk.party=+d.party; renderBook(); }
   else if (d.seat){ bk.seat=d.seat; renderBook(); }
-  else if (d.treat){ bk.treat=ALL.find(m=>m[0]===d.treat); bk.slots=null; renderBook(); }
+  else if (d.treat){ bk.treat=mKeres(d.treat); if(bk.day && bk.treat && bk.treat.ig && bk.day>mVege(bk.treat)) bk.day=null; bk.time=null; bk.slots=null; renderBook(); }
   else if (d.day){ const dd=days()[+d.day]; bk.day=dd.d; bk.time=null; bk.slots=null; renderBook(); }
   else if (d.time){ bk.time=+d.time; bk.msg=""; renderBook(); }
 });
