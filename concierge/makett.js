@@ -156,7 +156,7 @@ const szintek = (p,alap,n) => { for(let i=0;i<=n;i++) kontur(p,alap+i*EM,alap+Ma
 }
 const elv = vonal(elek,KREM,.42); torony.add(elv);
 { const g = new THREE.BufferGeometry(); g.setAttribute("position",new THREE.Float32BufferAttribute(negy,3)); torony.add(new THREE.Mesh(g,ABLAK)); }
-const HALV = [[FAL,.13],[ABLAK,.5],[SAV,.2],[elv.material,.42]];
+const HALV = [[FAL,.19],[ABLAK,.6],[SAV,.28],[elv.material,.56]];
 
 /* ---- liftaknák: a szárnyaknál erősebb, kiválasztáskor is jobban látszanak ---- */
 const AKNA = anyag(KREM,.3), aknaEl = [], aknak = new THREE.Group(); M.add(aknak);
@@ -233,7 +233,7 @@ function kep(most){
   const pihen = !lassu && !kiv && most-utolso>4000, th = all.th+(lassu||kiv?0:Math.sin(most/9000)*.22*(pihen?1:.25));
   M.position.y = lassu?0:Math.sin(most/1700)*.45;
   K.position.set(all.x+all.d*Math.sin(all.ph)*Math.sin(th),all.y+all.d*Math.cos(all.ph),all.z+all.d*Math.sin(all.ph)*Math.cos(th)); K.lookAt(all.x,all.y,all.z);
-  const cf = !emeletek?0:kiv?.16:1, ca = !emeletek?0:kiv?.5:1; halvany += (cf-halvany)*k; torony.visible = halvany>.01; HALV.forEach(a=>a[0].opacity=a[1]*halvany);
+  const cf = !emeletek?0:kiv?.22:1, ca = !emeletek?0:kiv?.5:1; halvany += (cf-halvany)*k; torony.visible = halvany>.01; HALV.forEach(a=>a[0].opacity=a[1]*halvany);
   akna += (ca-akna)*k; aknak.visible = akna>.01; AKNA.opacity = .3*akna; aknaVonal.material.opacity = .85*akna;
   if(kiv && utKesz<1){ utKesz = lassu?1:Math.min(1,utKesz+dt/1.4); szalag.geometry.setDrawRange(0,utKesz<1?Math.floor((utDb-3)*utKesz/6)*6:utDb); }
   const lu = lassu?.4:(most/1600)%1; gyuru.scale.setScalar(1+lu*3); gyuru.material.opacity = lassu?.6:1-lu;
