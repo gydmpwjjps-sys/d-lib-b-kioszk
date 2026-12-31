@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T04:40",
- "from": "2026-12-30",
- "to": "2027-01-09",
+ "updated": "2026-12-31T04:39",
+ "from": "2026-12-31",
+ "to": "2027-01-10",
  "events": [
   {
    "id": "nyh-forgatag",
@@ -115,119 +115,6 @@
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
    }
-  },
-  {
-   "id": "deb-csepelyi-tarlatvezetes",
-   "date": "2026-12-30",
-   "time": "16:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "MODEM Modern és Kortárs Művészeti Központ",
-   "ic": "info",
-   "free": false,
-   "url": "https://debreceniprogramok.com/hu/programok/csepelyi-adrienn-iro-ujsagiro-rendhagyo-tarlatvezetese-az-idovarras-cimu-kiallitason",
-   "t": {
-    "hu": "Csepelyi Adrienn tárlatvezetése az Idővarrás című kiállításon",
-    "en": "Guided tour by Adrienn Csepelyi of the exhibition Idővarrás",
-    "de": "Führung von Adrienn Csepelyi durch die Ausstellung Idővarrás",
-    "pl": "Oprowadzanie Adrienn Csepelyi po wystawie Idővarrás",
-    "sk": "Komentovaná prehliadka výstavy Idővarrás s Adrienn Csepelyi",
-    "ro": "Tur ghidat cu Adrienn Csepelyi în expoziția Idővarrás",
-    "uk": "Екскурсія виставкою Idővarrás з Адрієнн Чепеї"
-   },
-   "d": {
-    "hu": "Az író rendhagyó tárlatvezetése jelnyelvi tolmácsolással, a MODEM második emeletén.",
-    "en": "An unusual guided tour by the writer, in Hungarian with sign-language interpreting, on the MODEM's second floor.",
-    "de": "Besondere Führung der Schriftstellerin, auf Ungarisch mit Gebärdensprachdolmetschung, im 2. Stock des MODEM.",
-    "pl": "Nietypowe oprowadzanie pisarki, po węgiersku z tłumaczeniem na język migowy, na drugim piętrze MODEM.",
-    "sk": "Netradičná prehliadka so spisovateľkou, v maďarčine s tlmočením do posunkového jazyka, na 2. poschodí MODEM.",
-    "ro": "Tur neobișnuit cu scriitoarea, în maghiară cu interpretare în limbajul semnelor, la etajul doi al MODEM.",
-    "uk": "Незвичайна екскурсія письменниці угорською мовою з перекладом жестовою мовою, на другому поверсі MODEM."
-   }
-  },
-  {
-   "id": "nyh-kivilagos",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Móricz Zsigmond Színház",
-   "ic": "info",
-   "url": "https://www.nyiregyhaza.hu/post/az-oev-utolso-elmenyei-szilveszterezzen-nyiregyhazan-2026-12-28",
-   "t": {
-    "hu": "Kivilágos kivirradtig – színházi előadás",
-    "en": "Kivilágos kivirradtig (Till Dawn) – theatre performance",
-    "de": "Kivilágos kivirradtig (Bis zum Morgengrauen) – Theatervorstellung",
-    "pl": "Kivilágos kivirradtig (Do białego rana) – spektakl teatralny",
-    "sk": "Kivilágos kivirradtig (Až do svitania) – divadelné predstavenie",
-    "ro": "Kivilágos kivirradtig (Până în zori) – spectacol de teatru",
-    "uk": "Kivilágos kivirradtig (До світанку) – театральна вистава"
-   },
-   "d": {
-    "hu": "Móricz Zsigmond klasszikus műve a Móricz Zsigmond Színházban, magyar nyelven.",
-    "en": "Zsigmond Móricz's classic at the Móricz Zsigmond Theatre, in Hungarian.",
-    "de": "Klassiker von Zsigmond Móricz im Móricz-Zsigmond-Theater, auf Ungarisch.",
-    "pl": "Klasyka Zsigmonda Móricza w Teatrze im. Zsigmonda Móricza, po węgiersku.",
-    "sk": "Klasika Zsigmonda Móricza v Divadle Zsigmonda Móricza, v maďarčine.",
-    "ro": "Clasicul lui Zsigmond Móricz la Teatrul Móricz Zsigmond, în maghiară.",
-    "uk": "Класика Жиґмонда Моріца в Театрі імені Жиґмонда Моріца, угорською мовою."
-   }
-  },
-  {
-   "id": "nyh-orosz-gyuri",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Kodály Zoltán Általános Iskola",
-   "ic": "info",
-   "url": "https://www.nyiregyhaza.hu/post/az-oev-utolso-elmenyei-szilveszterezzen-nyiregyhazan-2026-12-28",
-   "t": {
-    "hu": "Orosz Gyuri: Az 1000 éves ember",
-    "en": "Gyuri Orosz: Az 1000 éves ember (The 1000-Year-Old Man)",
-    "de": "Gyuri Orosz: Az 1000 éves ember (Der 1000-jährige Mann)",
-    "pl": "Gyuri Orosz: Az 1000 éves ember (Człowiek tysiącletni)",
-    "sk": "Gyuri Orosz: Az 1000 éves ember (Tisícročný muž)",
-    "ro": "Gyuri Orosz: Az 1000 éves ember (Omul de 1000 de ani)",
-    "uk": "Дьюрі Орос: Az 1000 éves ember (Тисячолітня людина)"
-   },
-   "d": {
-    "hu": "A humorista előszilveszteri önálló estje, magyar nyelven.",
-    "en": "The comedian's pre-New Year's Eve solo show, in Hungarian.",
-    "de": "Vor-Silvester-Soloprogramm des Humoristen, auf Ungarisch.",
-    "pl": "Przedsylwestrowy występ solowy komika, po węgiersku.",
-    "sk": "Predsilvestrovský samostatný program humoristu, v maďarčine.",
-    "ro": "Spectacolul solo de dinainte de Revelion al umoristului, în maghiară.",
-    "uk": "Передноворічний сольний виступ гумориста, угорською мовою."
-   }
-  },
-  {
-   "id": "nyh-vilag-esze",
-   "date": "2026-12-30",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Dumaszínház, Continental Aréna",
-   "ic": "info",
-   "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-nyiregyhaza.html",
-   "t": {
-    "hu": "A világ esze – Hadházi László önálló estje",
-    "en": "A világ esze – solo show by László Hadházi",
-    "de": "A világ esze – Soloabend von László Hadházi",
-    "pl": "A világ esze – występ solowy László Hadháziego",
-    "sk": "A világ esze – samostatný večer Lászlóa Hadháziho",
-    "ro": "A világ esze – spectacolul solo al lui László Hadházi",
-    "uk": "A világ esze – сольний вечір Ласло Гадгазі"
-   },
-   "d": {
-    "hu": "Hadházi László humoros estje a Dumaszínházban, műsorvezető Lovász László.",
-    "en": "Comedy evening by László Hadházi in Hungarian, hosted by László Lovász.",
-    "de": "Humorabend von László Hadházi auf Ungarisch, Moderation: László Lovász.",
-    "pl": "Wieczór komediowy László Hadháziego po węgiersku, prowadzi László Lovász.",
-    "sk": "Humoristický večer Lászlóa Hadháziho v maďarčine, moderuje László Lovász.",
-    "ro": "Seară de umor cu László Hadházi, în maghiară, prezentator László Lovász.",
-    "uk": "Гумористичний вечір Ласло Гадгазі угорською мовою, ведучий Ласло Ловас."
-   },
-   "time": "20:00"
   },
   {
    "id": "csergetes",
@@ -573,6 +460,93 @@
     "sk": "Zborový koncert s Kodályovým zborom, dirigujú Jan Schumacher a Zoltán Kocsis-Holper.",
     "ro": "Concert coral cu Corul Kodály, dirijat de Jan Schumacher și Zoltán Kocsis-Holper.",
     "uk": "Хоровий концерт з хором Кодая, диригують Ян Шумахер і Золтан Кочиш-Голпер."
+   }
+  },
+  {
+   "id": "deb-santa-kacsa",
+   "date": "2027-01-10",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/ulrich-hub-santa-kacsa-vak-tyuk",
+   "t": {
+    "hu": "Ulrich Hub: Sánta kacsa, vak tyúk – bábelőadás",
+    "en": "Ulrich Hub: Sánta kacsa, vak tyúk (The Lame Duck and the Blind Hen) – puppet show",
+    "de": "Ulrich Hub: Sánta kacsa, vak tyúk (Die lahme Ente und das blinde Huhn) – Puppenspiel",
+    "pl": "Ulrich Hub: Sánta kacsa, vak tyúk (Kulawa kaczka i ślepa kura) – spektakl lalkowy",
+    "sk": "Ulrich Hub: Sánta kacsa, vak tyúk (Krivá kačica a slepá sliepka) – bábkové predstavenie",
+    "ro": "Ulrich Hub: Sánta kacsa, vak tyúk (Rața șchioapă și găina oarbă) – spectacol de păpuși",
+    "uk": "Ульріх Хуб: Sánta kacsa, vak tyúk (Кульгава качка і сліпа курка) – ляльковий виступ"
+   },
+   "d": {
+    "hu": "Bábelőadás egy sánta kacsa és egy vak tyúk közös kalandjáról, barátságról és önzetlenségről.",
+    "en": "A puppet show about the shared adventure of a lame duck and a blind hen, about friendship and kindness.",
+    "de": "Puppenspiel über das gemeinsame Abenteuer einer lahmen Ente und eines blinden Huhns, über Freundschaft.",
+    "pl": "Spektakl lalkowy o wspólnej przygodzie kulawej kaczki i ślepej kury, o przyjaźni i bezinteresowności.",
+    "sk": "Bábkové predstavenie o spoločnom dobrodružstve krivej kačice a slepej sliepky, o priateľstve.",
+    "ro": "Spectacol de păpuși despre aventura unei rațe șchioape și a unei găini oarbe, despre prietenie.",
+    "uk": "Лялькова вистава про спільну пригоду кульгавої качки та сліпої курки, про дружбу і доброту."
+   }
+  },
+  {
+   "id": "deb-fogodzo",
+   "date": "2027-01-10",
+   "time": "10:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Vojtina Bábszínház, Kálvin téri épület",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/fogodzo-1",
+   "t": {
+    "hu": "Fogódzó – babaszínház (3 hónapos kortól 3 éves korig)",
+    "en": "Fogódzó – theatre for babies (3 months to 3 years)",
+    "de": "Fogódzó – Babytheater (3 Monate bis 3 Jahre)",
+    "pl": "Fogódzó – teatr dla niemowląt (od 3 miesięcy do 3 lat)",
+    "sk": "Fogódzó – divadlo pre bábätká (od 3 mesiacov do 3 rokov)",
+    "ro": "Fogódzó – teatru pentru bebeluși (3 luni – 3 ani)",
+    "uk": "Fogódzó – театр для малюків (від 3 місяців до 3 років)"
+   },
+   "d": {
+    "hu": "Nonverbális, énekes előadás a legkisebbeknek; regisztráció: 06 52 418 160.",
+    "en": "A non-verbal performance with songs for the youngest; registration: +36 52 418 160.",
+    "de": "Nonverbale Vorstellung mit Gesang für die Kleinsten; Anmeldung: +36 52 418 160.",
+    "pl": "Niewerbalny spektakl z piosenkami dla najmłodszych; zapisy: +36 52 418 160.",
+    "sk": "Neverbálne predstavenie so spevom pre najmenších; registrácia: +36 52 418 160.",
+    "ro": "Spectacol nonverbal cu cântece pentru cei mai mici; înscriere: +36 52 418 160.",
+    "uk": "Невербальна вистава з піснями для найменших; реєстрація: +36 52 418 160."
+   }
+  },
+  {
+   "id": "deb-varazslat-mesterei",
+   "date": "2027-01-10",
+   "time": "10:30",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "VOKE Egyetértés Művelődési Központja",
+   "ic": "gyerek",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/a-varazslat-mesterei-nagy-buveszek-kicsiknek-debrecen",
+   "t": {
+    "hu": "A varázslat mesterei – Nagy bűvészek kicsiknek",
+    "en": "Masters of Magic – great magicians for little ones",
+    "de": "Meister der Magie – große Zauberer für Kinder",
+    "pl": "Mistrzowie magii – wielcy iluzjoniści dla najmłodszych",
+    "sk": "Majstri mágie – veľkí kúzelníci pre najmenších",
+    "ro": "Maeștrii magiei – mari iluzioniști pentru cei mici",
+    "uk": "Майстри магії – великі фокусники для малечі"
+   },
+   "d": {
+    "hu": "Interaktív bűvészshow gyerekeknek és szüleiknek Varázs Tamással, Magic Hajnival és Fülöp Tiborral.",
+    "en": "An interactive magic show for children and parents with Varázs Tamás, Magic Hajni and Fülöp Tibor.",
+    "de": "Interaktive Zaubershow für Kinder und Eltern mit Varázs Tamás, Magic Hajni und Fülöp Tibor.",
+    "pl": "Interaktywny pokaz iluzji dla dzieci i rodziców: Varázs Tamás, Magic Hajni i Fülöp Tibor.",
+    "sk": "Interaktívna kúzelnícka show pre deti a rodičov: Varázs Tamás, Magic Hajni a Fülöp Tibor.",
+    "ro": "Spectacol interactiv de magie pentru copii și părinți cu Varázs Tamás, Magic Hajni și Fülöp Tibor.",
+    "uk": "Інтерактивне шоу фокусів для дітей і батьків: Varázs Tamás, Magic Hajni та Fülöp Tibor."
    }
   }
  ]
