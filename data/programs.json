@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T04:39",
- "from": "2026-12-31",
- "to": "2027-01-10",
+ "updated": "2027-01-01T04:45",
+ "from": "2027-01-01",
+ "to": "2027-01-11",
  "events": [
   {
    "id": "nyh-forgatag",
@@ -114,178 +114,6 @@
     "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
-   }
-  },
-  {
-   "id": "csergetes",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Hősök tere",
-   "ic": "naptar",
-   "free": true,
-   "url": "https://hajduszoboszlo.hu/rendezveny/oevbucsuztato-szilveszteri-csergetes/",
-   "t": {
-    "hu": "Óévbúcsúztató szilveszteri csergetés",
-    "en": "New Year's Eve 'csergetés' – farewell to the old year",
-    "de": "Silvester-„Csergetés“ – Abschied vom alten Jahr",
-    "pl": "Sylwestrowy „csergetés” – pożegnanie starego roku",
-    "sk": "Silvestrovský „csergetés“ – rozlúčka so starým rokom",
-    "ro": "„Csergetés” de Revelion – rămas-bun de la anul vechi",
-    "uk": "Новорічний «черґетеш» – проводи старого року"
-   },
-   "d": {
-    "hu": "Hagyományos kolompolás 17 órakor, tűzijáték 17:45-kor, utána retró koncertek a főtéren.",
-    "en": "Traditional cowbell ringing at 17:00, fireworks at 17:45, followed by retro concerts on the main square.",
-    "de": "Traditionelles Glockenläuten um 17 Uhr, Feuerwerk um 17:45, danach Retro-Konzerte auf dem Hauptplatz.",
-    "pl": "Tradycyjne dzwonienie dzwonkami o 17:00, pokaz sztucznych ogni o 17:45, potem koncerty retro na rynku.",
-    "sk": "Tradičné zvonenie kravskými zvoncami o 17:00, ohňostroj o 17:45, potom retro koncerty na hlavnom námestí.",
-    "ro": "Tradiționalul sunat din tălăngi la ora 17:00, artificii la 17:45, apoi concerte retro în piața centrală.",
-    "uk": "Традиційне калатання дзвіночками о 17:00, феєрверк о 17:45, потім ретро-концерти на головній площі."
-   }
-  },
-  {
-   "id": "nyh-legenybucsu",
-   "date": "2026-12-31",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Móricz Zsigmond Színház, Nagyszínpad",
-   "ic": "info",
-   "url": "https://www.programturizmus.hu/ajanlat-moricz-zsigmond-szinhaz-szilveszter.html",
-   "t": {
-    "hu": "Legénybúcsú – szilveszteri előadás",
-    "en": "Legénybúcsú (Stag Night) – New Year's Eve performance",
-    "de": "Legénybúcsú (Junggesellenabschied) – Silvestervorstellung",
-    "pl": "Legénybúcsú (Wieczór kawalerski) – spektakl sylwestrowy",
-    "sk": "Legénybúcsú (Rozlúčka so slobodou) – silvestrovské predstavenie",
-    "ro": "Legénybúcsú (Burlăcia) – spectacol de Revelion",
-    "uk": "Legénybúcsú (Парубоцька вечірка) – новорічна вистава"
-   },
-   "d": {
-    "hu": "Szilveszteri színházi előadás a Móricz Zsigmond Színház nagyszínpadán, magyar nyelven.",
-    "en": "New Year's Eve theatre performance on the main stage of the Móricz Zsigmond Theatre, in Hungarian.",
-    "de": "Silvester-Theatervorstellung auf der Hauptbühne des Móricz-Zsigmond-Theaters, auf Ungarisch.",
-    "pl": "Sylwestrowy spektakl na dużej scenie Teatru im. Zsigmonda Móricza, w języku węgierskim.",
-    "sk": "Silvestrovské divadelné predstavenie na veľkej scéne Divadla Zsigmonda Móricza, v maďarčine.",
-    "ro": "Spectacol de teatru de Revelion pe scena mare a Teatrului Móricz Zsigmond, în limba maghiară.",
-    "uk": "Новорічна вистава на великій сцені Театру імені Жиґмонда Моріца, угорською мовою."
-   },
-   "time": "17:00"
-  },
-  {
-   "id": "deb-lovarda-szilveszter",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Lovarda",
-   "ic": "zene",
-   "free": false,
-   "url": "https://debreceniprogramok.com/hu/programok/lovarda-szilveszter-az-1980-as-evek-szilvesztere",
-   "t": {
-    "hu": "Lovarda Szilveszter – az 1980-as évek szilvesztere",
-    "en": "Lovarda New Year's Eve – back to the 1980s",
-    "de": "Silvester in der Lovarda – zurück in die 80er",
-    "pl": "Sylwester w Lovardzie – powrót do lat 80.",
-    "sk": "Silvester v Lovarde – návrat do 80. rokov",
-    "ro": "Revelion la Lovarda – înapoi în anii '80",
-    "uk": "Новий рік у Lovarda – назад у 1980-ті"
-   },
-   "d": {
-    "hu": "Retró szilveszteri est ABBA és Boney M. show-val, svédasztalos vacsorával.",
-    "en": "Retro New Year's Eve with an ABBA and Boney M. show and a buffet dinner.",
-    "de": "Retro-Silvesterabend mit ABBA- und Boney-M.-Show und Buffet.",
-    "pl": "Retro sylwester z pokazem ABBA i Boney M. oraz kolacją w formie bufetu.",
-    "sk": "Retro silvestrovský večer so show ABBA a Boney M. a švédskymi stolmi.",
-    "ro": "Seară retro de Revelion cu show ABBA și Boney M. și cină tip bufet.",
-    "uk": "Ретро-новорічний вечір із шоу ABBA та Boney M. і вечерею-фуршетом."
-   }
-  },
-  {
-   "id": "aqua-szilveszter",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "city": "Hajdúszoboszló",
-   "km": 0,
-   "place": "Hungarospa Aqua-Palace Élményfürdő",
-   "ic": "wellness",
-   "free": false,
-   "url": "https://hajduszoboszlo.hu/rendezveny/szilveszter-az-aqua-palace-elmenyfurdoben/",
-   "t": {
-    "hu": "Szilveszteri medenceparty az Aqua-Palace-ban",
-    "en": "New Year's Eve pool party at Aqua-Palace",
-    "de": "Silvester-Poolparty im Aqua-Palace",
-    "pl": "Sylwestrowa impreza basenowa w Aqua-Palace",
-    "sk": "Silvestrovská bazénová párty v Aqua-Palace",
-    "ro": "Petrecere de Revelion la piscină în Aqua-Palace",
-    "uk": "Новорічна вечірка в басейні Aqua-Palace"
-   },
-   "d": {
-    "hu": "Fürdőzés, táncshow, habparty és lézershow 20 órától hajnali 4-ig; felnőtt jegy 29 900 Ft-tól.",
-    "en": "Bathing, dance show, foam party and laser show from 20:00 to 04:00; adult tickets from 29,900 HUF.",
-    "de": "Baden, Tanzshow, Schaumparty und Lasershow von 20 bis 4 Uhr; Erwachsene ab 29 900 HUF.",
-    "pl": "Kąpiel, pokaz taneczny, piana i pokaz laserowy od 20:00 do 4:00; bilet dla dorosłych od 29 900 HUF.",
-    "sk": "Kúpanie, tanečná show, penová párty a laserová show od 20:00 do 4:00; dospelí od 29 900 HUF.",
-    "ro": "Baie, spectacol de dans, petrecere cu spumă și show laser între 20:00 și 04:00; adulți de la 29 900 HUF.",
-    "uk": "Купання, танцювальне шоу, пінна вечірка та лазерне шоу з 20:00 до 04:00; дорослий квиток від 29 900 HUF."
-   }
-  },
-  {
-   "id": "deb-buek",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Kossuth tér",
-   "ic": "zene",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/buek-debrecen",
-   "t": {
-    "hu": "BÚÉK Debrecen – szilveszteri utcabál",
-    "en": "BÚÉK Debrecen – New Year's Eve street party",
-    "de": "BÚÉK Debrecen – Silvester-Straßenfest",
-    "pl": "BÚÉK Debrecen – sylwestrowa zabawa uliczna",
-    "sk": "BÚÉK Debrecen – silvestrovská pouličná zábava",
-    "ro": "BÚÉK Debrecen – bal stradal de Revelion",
-    "uk": "BÚÉK Debrecen – новорічне вуличне свято"
-   },
-   "d": {
-    "hu": "Ingyenes szabadtéri utcabál az Abrakazabrával és DJ-kkel, éjféli koccintással.",
-    "en": "Free open-air street party with the band Abrakazabra and DJs, with a midnight toast.",
-    "de": "Kostenloses Straßenfest unter freiem Himmel mit Abrakazabra und DJs, Anstoßen um Mitternacht.",
-    "pl": "Bezpłatna zabawa pod gołym niebem z zespołem Abrakazabra i DJ-ami, toast o północy.",
-    "sk": "Bezplatná pouličná zábava pod holým nebom so skupinou Abrakazabra a DJ-mi, prípitok o polnoci.",
-    "ro": "Bal stradal gratuit în aer liber cu trupa Abrakazabra și DJ, toast la miezul nopții.",
-    "uk": "Безкоштовне вуличне свято просто неба з гуртом Abrakazabra та діджеями, тост опівночі."
-   }
-  },
-  {
-   "id": "nyh-utcabal",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Kossuth tér",
-   "ic": "zene",
-   "url": "https://www.nyiregyhaza.hu/post/szilveszteri-utcabal-kozosen-bucsuztatja-az-oevet-nyiregyhaza-2026-12-14",
-   "t": {
-    "hu": "Szilveszteri utcabál Nyíregyházán",
-    "en": "New Year's Eve street party in Nyíregyháza",
-    "de": "Silvester-Straßenfest in Nyíregyháza",
-    "pl": "Sylwestrowa zabawa uliczna w Nyíregyházie",
-    "sk": "Silvestrovská pouličná zábava v Nyíregyháze",
-    "ro": "Bal stradal de Revelion la Nyíregyháza",
-    "uk": "Новорічне вуличне свято в Ньїредьгазі"
-   },
-   "d": {
-    "hu": "Szabadtéri zenés-táncos óévbúcsúztató a főtéren a Mentha Projecttel és Pető Sanyival.",
-    "en": "Open-air music and dancing on the main square with Mentha Project and Pető Sanyi.",
-    "de": "Musik und Tanz unter freiem Himmel auf dem Hauptplatz mit Mentha Project und Pető Sanyi.",
-    "pl": "Muzyka i taniec pod gołym niebem na rynku z Mentha Project i Pető Sanyim.",
-    "sk": "Hudba a tanec pod holým nebom na hlavnom námestí s Mentha Project a Pető Sanyim.",
-    "ro": "Muzică și dans în aer liber în piața centrală cu Mentha Project și Pető Sanyi.",
-    "uk": "Музика й танці просто неба на головній площі з Mentha Project і Pető Sanyi."
    }
   },
   {
@@ -463,6 +291,34 @@
    }
   },
   {
+   "id": "hnp-ragadozomadar-feszkek",
+   "date": "2027-01-10",
+   "time": "09:00",
+   "city": "Debrecen",
+   "km": 20,
+   "ic": "info",
+   "free": false,
+   "url": "https://www.hnp.hu/hu/szervezeti-egyseg/turizmus/2355/januari-programok",
+   "t": {
+    "hu": "Ragadozómadarak fészkeinek feltérképezése Debrecenben",
+    "en": "Mapping birds of prey nests in Debrecen",
+    "de": "Kartierung von Greifvogelnestern in Debrecen",
+    "pl": "Mapowanie gniazd ptaków drapieżnych w Debreczynie",
+    "sk": "Mapovanie hniezd dravcov v Debrecíne",
+    "ro": "Cartografierea cuiburilor de păsări răpitoare la Debrețin",
+    "uk": "Картування гнізд хижих птахів у Дебрецені"
+   },
+   "d": {
+    "hu": "A Hortobágyi Nemzeti Park természetjáró programja, jelentkezés a hnp.hu oldalon.",
+    "en": "A nature programme of Hortobágy National Park; registration on hnp.hu.",
+    "de": "Naturprogramm des Nationalparks Hortobágy, Anmeldung über hnp.hu.",
+    "pl": "Program przyrodniczy Parku Narodowego Hortobágy, zapisy na hnp.hu.",
+    "sk": "Prírodovedný program Národného parku Hortobágy, prihlásenie na hnp.hu.",
+    "ro": "Program în natură al Parcului Național Hortobágy, înscriere pe hnp.hu.",
+    "uk": "Природнича програма Національного парку Гортобадь, реєстрація на hnp.hu."
+   }
+  },
+  {
    "id": "deb-santa-kacsa",
    "date": "2027-01-10",
    "time": "10:00",
@@ -547,6 +403,64 @@
     "sk": "Interaktívna kúzelnícka show pre deti a rodičov: Varázs Tamás, Magic Hajni a Fülöp Tibor.",
     "ro": "Spectacol interactiv de magie pentru copii și părinți cu Varázs Tamás, Magic Hajni și Fülöp Tibor.",
     "uk": "Інтерактивне шоу фокусів для дітей і батьків: Varázs Tamás, Magic Hajni та Fülöp Tibor."
+   }
+  },
+  {
+   "id": "deb-golden-voices-gospel",
+   "date": "2027-01-11",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Református Nagytemplom",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/the-original-golden-voices-of-gospel-debrecenben-1",
+   "t": {
+    "hu": "The Original Golden Voices of Gospel – újévköszöntő koncert",
+    "en": "The Original Golden Voices of Gospel – New Year concert",
+    "de": "The Original Golden Voices of Gospel – Neujahrskonzert",
+    "pl": "The Original Golden Voices of Gospel – koncert noworoczny",
+    "sk": "The Original Golden Voices of Gospel – novoročný koncert",
+    "ro": "The Original Golden Voices of Gospel – concert de Anul Nou",
+    "uk": "The Original Golden Voices of Gospel – новорічний концерт"
+   },
+   "d": {
+    "hu": "Kétórás gospelkoncert Dwight Robson vezetésével, többek között az „Oh, Happy Day” is felcsendül.",
+    "en": "Two-hour gospel concert led by Dwight Robson, including “Oh, Happy Day”.",
+    "de": "Zweistündiges Gospelkonzert unter Leitung von Dwight Robson, u. a. mit „Oh, Happy Day“.",
+    "pl": "Dwugodzinny koncert gospel pod kierunkiem Dwighta Robsona, m.in. „Oh, Happy Day”.",
+    "sk": "Dvojhodinový gospelový koncert pod vedením Dwighta Robsona, zaznie aj „Oh, Happy Day“.",
+    "ro": "Concert gospel de două ore condus de Dwight Robson, inclusiv „Oh, Happy Day”.",
+    "uk": "Двогодинний госпел-концерт під керівництвом Дуайта Робсона, зокрема «Oh, Happy Day»."
+   }
+  },
+  {
+   "id": "deb-es-romeo-es-julia",
+   "date": "2027-01-11",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Lovarda",
+   "ic": "info",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/es-romeo-es-julia",
+   "t": {
+    "hu": "És Rómeó és Júlia – színházi előadás",
+    "en": "And Romeo and Juliet – theatre performance",
+    "de": "Und Romeo und Julia – Theateraufführung",
+    "pl": "I Romeo, i Julia – spektakl teatralny",
+    "sk": "A Rómeo a Júlia – divadelné predstavenie",
+    "ro": "Și Romeo și Julieta – spectacol de teatru",
+    "uk": "І Ромео, і Джульєтта – театральна вистава"
+   },
+   "d": {
+    "hu": "Shakespeare-dráma két szereplővel: Nagy-Kálózy Eszter és Rudolf Péter, magyar nyelven.",
+    "en": "Shakespeare drama with two actors, Eszter Nagy-Kálózy and Péter Rudolf, in Hungarian.",
+    "de": "Shakespeare-Drama mit zwei Darstellern, Eszter Nagy-Kálózy und Péter Rudolf, auf Ungarisch.",
+    "pl": "Dramat Szekspira w wykonaniu dwojga aktorów, Eszter Nagy-Kálózy i Pétera Rudolfa, po węgiersku.",
+    "sk": "Shakespearova dráma s dvoma hercami, Eszter Nagy-Kálózy a Péter Rudolf, v maďarčine.",
+    "ro": "Dramă de Shakespeare cu doi actori, Eszter Nagy-Kálózy și Péter Rudolf, în limba maghiară.",
+    "uk": "Драма Шекспіра у виконанні двох акторів, Естер Надь-Калозі та Петера Рудольфа, угорською."
    }
   }
  ]
