@@ -1,23 +1,8 @@
 {
- "generated": "2027-01-01T04:37",
- "from": "2027-01-01",
- "to": "2027-01-11",
+ "generated": "2027-01-02T04:37",
+ "from": "2027-01-02",
+ "to": "2027-01-12",
  "events": [
-  {
-   "date": "2026-11-29",
-   "end": "2027-01-01",
-   "time": null,
-   "until": null,
-   "title": "Adventi forgatag Nyíregyházán",
-   "place": null,
-   "city": "Nyíregyháza",
-   "cat": null,
-   "free": false,
-   "details": "",
-   "url": "https://www.programturizmus.hu/ajanlat-adventi-forgatag-nyiregyhaza.html",
-   "source": "programturizmus.hu",
-   "km": 70
-  },
   {
    "date": "2026-12-04",
    "end": "2027-01-10",
@@ -62,53 +47,6 @@
    "url": "https://www.programturizmus.hu/ajanlat-sostoi-muzeumfalu-programok.html",
    "source": "programturizmus.hu",
    "km": 70
-  },
-  {
-   "date": "2026-12-31",
-   "end": "2027-01-01",
-   "time": "21:00",
-   "until": null,
-   "title": "New Year’s Eve @ Moszkva",
-   "place": "str. Moscovei 12., Oradea, Romania",
-   "city": "Nagyvárad",
-   "cat": "koncert",
-   "free": false,
-   "details": "Wanna do New Year’s Eve together again? Because we definitely do. 🪩 This year, we’re bringing you electronic, techno, alternative, rock, indie and everything in between, spread across different spaces, all under one roof. Come roam, dance, party, switch rooms, discover your new favourite sound and welcome 2027 with us. More details & the full lineup dropping very soon. Stay tuned! Entry: 50 RON MOSZKVA | Str. Moscovei nr. 12",
-   "url": "https://facebook.com/events/s/new-years-eve-moszkva/1168203895940108/",
-   "source": "nagyvárad.hu",
-   "note": "Románia – az időpont magyar idő szerint (helyi idő +1 óra)",
-   "km": 70
-  },
-  {
-   "date": "2026-12-31",
-   "end": "2027-01-01",
-   "time": "21:00",
-   "until": "02:00",
-   "title": "BÚÉK Debrecen",
-   "place": null,
-   "city": "Debrecen",
-   "cat": null,
-   "free": false,
-   "details": "",
-   "url": "https://www.programturizmus.hu/ajanlat-debreceni-szilveszter.html",
-   "source": "programturizmus.hu",
-   "km": 20
-  },
-  {
-   "date": "2027-01-01",
-   "end": null,
-   "time": "16:00",
-   "until": null,
-   "title": "A Kodály Filharmónia Újévi koncertje",
-   "place": "Református Nagytemplom",
-   "city": "Debrecen",
-   "cat": "művészet, zene, ingyenes",
-   "free": true,
-   "price": null,
-   "details": "Közreműködik: • Somogyi-Tóth Dániel – orgona • Bicskey Gábor – oboa • Szőnyi Levente Donát – trombita • Kodály Filharmonikusok rézfúvós együttese • Kodály Kórus (karigazgató: Kocsis-Holper Zoltán) Műsor: Kodály: Újesztendőt köszöntő Mendelssohn: 43. zsoltár (Richte mich, Gott) Mendelssohn: Am Neujahrstage, MWV B 44 (op. 79, no. 2) Schütz: Die Himmel erzählen die Ehre Gottes, SWV 386 Bach: g-moll fantázia és fúga BWV 542 Marcello: d-moll oboaverseny – adagio Byrd: Sing joyfully Orbán: 126. Zsoltár Tóth: O salutaris hostia Vulc: O Sapientia G.F. Telemann: Trois marches héroïques TWV 50 Bach: Jesus bleibet meine Freude – BWV 147 Vezényel: Benczédi Hunor és Tóth-Bartók Dániel A BELÉPÉS DÍJTALAN!",
-   "url": "https://debreceniprogramok.com/hu/programok/a-kodaly-filharmonia-ujevi-koncertje",
-   "source": "debreceniprogramok.com",
-   "km": 20
   },
   {
    "date": "2027-01-03",
@@ -330,6 +268,37 @@
    "url": "https://www.programturizmus.hu/ajanlat-debreceni-nagytemplom-programok.html",
    "source": "programturizmus.hu",
    "km": 20
+  },
+  {
+   "date": "2027-01-12",
+   "end": null,
+   "time": "19:00",
+   "until": null,
+   "title": "RÁNKI ÉS STRAVINSKY",
+   "place": "Kölcsey Központ",
+   "city": "Debrecen",
+   "cat": "művészet, zene, akadálymentes",
+   "free": false,
+   "price": null,
+   "details": "Műsor: Mozart: Don Giovanni – nyitány Mozart: A-dúr zongoraverseny K. 488 Stravinsky: Tavaszi áldozat (Le Sacre du Printemps) Közreműködik: Ránki Dezső – zongora / Kodály Filharmonikusok Vezényel: Kollár Imre Jegyár: 4500 Ft, 3500 Ft",
+   "url": "https://debreceniprogramok.com/hu/programok/ranki-es-stravinsky",
+   "source": "debreceniprogramok.com",
+   "km": 20
+  },
+  {
+   "date": "2027-01-12",
+   "end": null,
+   "time": null,
+   "until": null,
+   "title": "A diótörő",
+   "place": null,
+   "city": "Nyíregyháza",
+   "cat": null,
+   "free": false,
+   "details": "Continental Aréna",
+   "url": "https://www.programturizmus.hu/ajanlat-nyiregyhazi-programok.html",
+   "source": "programturizmus.hu",
+   "km": 70
   }
  ]
 }

@@ -1,36 +1,8 @@
 {
- "updated": "2027-01-01T04:45",
- "from": "2027-01-01",
- "to": "2027-01-11",
+ "updated": "2027-01-02T04:45",
+ "from": "2027-01-02",
+ "to": "2027-01-12",
  "events": [
-  {
-   "id": "nyh-forgatag",
-   "date": "2026-11-29",
-   "end": "2027-01-01",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Kossuth tér",
-   "ic": "naptar",
-   "url": "https://www.programturizmus.hu/ajanlat-adventi-forgatag-nyiregyhaza.html",
-   "t": {
-    "hu": "Adventi Forgatag Nyíregyházán",
-    "en": "Advent Festival in Nyíregyháza",
-    "de": "Adventstreiben in Nyíregyháza",
-    "pl": "Adwentowy festyn w Nyíregyházie",
-    "sk": "Adventný festival v Nyíregyháze",
-    "ro": "Festivalul de Advent din Nyíregyháza",
-    "uk": "Адвентський фестиваль у Ньїредьгазі"
-   },
-   "d": {
-    "hu": "Karácsonyi vásár és ünnepi programok a belvárosban.",
-    "en": "Christmas market and festive events in the city centre.",
-    "de": "Weihnachtsmarkt und festliche Programme in der Innenstadt.",
-    "pl": "Jarmark i świąteczne wydarzenia w centrum.",
-    "sk": "Vianočné trhy a sviatočné podujatia v centre.",
-    "ro": "Târg de Crăciun și programe festive în centru.",
-    "uk": "Різдвяний ярмарок і святкові заходи в центрі."
-   }
-  },
   {
    "id": "szemlelet",
    "date": "2026-12-04",
@@ -114,64 +86,6 @@
     "sk": "Dočasná výstava o dedinských Vianociach v minulom storočí so starými ozdobami a darčekmi, do 6. januára.",
     "ro": "Expoziție temporară despre Crăciunul la sat în secolul trecut, cu podoabe și daruri de altădată, până pe 6 ianuarie.",
     "uk": "Тимчасова виставка про сільське Різдво минулого століття зі старовинними прикрасами й подарунками, до 6 січня."
-   }
-  },
-  {
-   "id": "deb-kodaly-ujevi",
-   "date": "2027-01-01",
-   "time": "16:00",
-   "city": "Debrecen",
-   "km": 20,
-   "place": "Református Nagytemplom",
-   "ic": "zene",
-   "free": true,
-   "url": "https://debreceniprogramok.com/hu/programok/a-kodaly-filharmonia-ujevi-koncertje",
-   "t": {
-    "hu": "A Kodály Filharmónia újévi koncertje",
-    "en": "Kodály Philharmonic New Year's Concert",
-    "de": "Neujahrskonzert der Kodály Philharmonie",
-    "pl": "Noworoczny koncert Filharmonii Kodálya",
-    "sk": "Novoročný koncert Kodályovej filharmónie",
-    "ro": "Concertul de Anul Nou al Filarmonicii Kodály",
-    "uk": "Новорічний концерт Філармонії Кодая"
-   },
-   "d": {
-    "hu": "Ünnepi orgona-, kórus- és rézfúvós hangverseny a Nagytemplomban, a belépés díjtalan.",
-    "en": "Festive organ, choir and brass concert in the Great Church; admission is free.",
-    "de": "Festliches Orgel-, Chor- und Blechbläserkonzert in der Großen Kirche, Eintritt frei.",
-    "pl": "Uroczysty koncert organowy, chóralny i dęty w Wielkim Kościele, wstęp wolny.",
-    "sk": "Slávnostný organový, zborový a dychový koncert vo Veľkom kostole, vstup voľný.",
-    "ro": "Concert festiv de orgă, cor și alămuri în Marea Biserică; intrarea este gratuită.",
-    "uk": "Святковий концерт органа, хору й духових у Великій церкві, вхід вільний."
-   }
-  },
-  {
-   "id": "nyh-ujevi-koncert",
-   "date": "2027-01-01",
-   "time": "17:00",
-   "city": "Nyíregyháza",
-   "km": 70,
-   "place": "Continental Aréna",
-   "ic": "zene",
-   "free": false,
-   "url": "https://www.nyiregyhaza.hu/post/evkezdes-muzsikaval-harminckilencedik-alkalommal-csendul-fel-az-ujevi-koncert-2026-12-02",
-   "t": {
-    "hu": "39. újévi koncert – Szabolcsi Koncert Fúvószenekar",
-    "en": "39th New Year's Concert – Szabolcs Concert Wind Band",
-    "de": "39. Neujahrskonzert – Szabolcsi Koncert Fúvószenekar",
-    "pl": "39. Koncert Noworoczny – Szabolcsi Koncert Fúvószenekar",
-    "sk": "39. novoročný koncert – Szabolcsi Koncert Fúvószenekar",
-    "ro": "Al 39-lea concert de Anul Nou – Szabolcsi Koncert Fúvószenekar",
-    "uk": "39-й новорічний концерт – Szabolcsi Koncert Fúvószenekar"
-   },
-   "d": {
-    "hu": "Fúvószenei hangverseny majorette csoportokkal; jegy 2000 Ft, 14 éves kor alatt ingyenes.",
-    "en": "Wind band concert with majorette groups; tickets 2,000 HUF, free under 14.",
-    "de": "Blasmusikkonzert mit Majorettengruppen; Eintritt 2000 Ft, unter 14 Jahren frei.",
-    "pl": "Koncert orkiestry dętej z mażoretkami; bilet 2000 Ft, do 14 lat bezpłatnie.",
-    "sk": "Koncert dychovej hudby s mažoretkami; vstupné 2000 Ft, do 14 rokov zdarma.",
-    "ro": "Concert de fanfară cu majorete; bilet 2000 Ft, gratuit sub 14 ani.",
-    "uk": "Концерт духового оркестру з мажоретками; квиток 2000 Ft, до 14 років безкоштовно."
    }
   },
   {
@@ -461,6 +375,63 @@
     "sk": "Shakespearova dráma s dvoma hercami, Eszter Nagy-Kálózy a Péter Rudolf, v maďarčine.",
     "ro": "Dramă de Shakespeare cu doi actori, Eszter Nagy-Kálózy și Péter Rudolf, în limba maghiară.",
     "uk": "Драма Шекспіра у виконанні двох акторів, Естер Надь-Калозі та Петера Рудольфа, угорською."
+   }
+  },
+  {
+   "id": "deb-ranki-stravinsky",
+   "date": "2027-01-12",
+   "time": "19:00",
+   "city": "Debrecen",
+   "km": 20,
+   "place": "Kölcsey Központ",
+   "ic": "zene",
+   "free": false,
+   "url": "https://debreceniprogramok.com/hu/programok/ranki-es-stravinsky",
+   "t": {
+    "hu": "Ránki és Stravinsky – a Kodály Filharmonikusok hangversenye",
+    "en": "Ránki and Stravinsky – Kodály Philharmonic concert",
+    "de": "Ránki und Strawinsky – Konzert der Kodály Philharmoniker",
+    "pl": "Ránki i Strawiński – koncert Filharmonii im. Kodálya",
+    "sk": "Ránki a Stravinskij – koncert Kodályovej filharmónie",
+    "ro": "Ránki și Stravinski – concertul Filarmonicii Kodály",
+    "uk": "Ранкі та Стравінський – концерт Філармонії імені Кодая"
+   },
+   "d": {
+    "hu": "Mozart és Stravinsky művei, zongorán Ránki Dezső; jegy 4500 és 3500 Ft.",
+    "en": "Works by Mozart and Stravinsky with pianist Dezső Ránki; tickets 4,500 and 3,500 HUF.",
+    "de": "Werke von Mozart und Strawinsky, am Klavier Dezső Ránki; Karten 4.500 und 3.500 Ft.",
+    "pl": "Utwory Mozarta i Strawińskiego, przy fortepianie Dezső Ránki; bilety 4500 i 3500 Ft.",
+    "sk": "Diela Mozarta a Stravinského, na klavíri Dezső Ránki; vstupenky 4 500 a 3 500 Ft.",
+    "ro": "Lucrări de Mozart și Stravinski, la pian Dezső Ránki; bilete 4500 și 3500 Ft.",
+    "uk": "Твори Моцарта і Стравінського, фортепіано – Дежьо Ранкі; квитки 4500 і 3500 форинтів."
+   }
+  },
+  {
+   "id": "nyh-diotoro",
+   "date": "2027-01-12",
+   "city": "Nyíregyháza",
+   "km": 70,
+   "place": "Continental Aréna",
+   "ic": "zene",
+   "free": false,
+   "url": "https://www.programturizmus.hu/ajanlat-nyiregyhazi-programok.html",
+   "t": {
+    "hu": "A diótörő",
+    "en": "The Nutcracker",
+    "de": "Der Nussknacker",
+    "pl": "Dziadek do orzechów",
+    "sk": "Luskáčik",
+    "ro": "Spărgătorul de nuci",
+    "uk": "Лускунчик"
+   },
+   "d": {
+    "hu": "A diótörő előadás a nyíregyházi Continental Arénában.",
+    "en": "A performance of The Nutcracker at the Continental Aréna in Nyíregyháza.",
+    "de": "Aufführung des Nussknackers in der Continental Aréna in Nyíregyháza.",
+    "pl": "Spektakl „Dziadek do orzechów” w Continental Aréna w Nyíregyházie.",
+    "sk": "Predstavenie Luskáčik v Continental Aréne v Nyíregyháze.",
+    "ro": "Spectacolul Spărgătorul de nuci la Continental Aréna din Nyíregyháza.",
+    "uk": "Вистава «Лускунчик» у Continental Aréna в Ньїредьгазі."
    }
   }
  ]
